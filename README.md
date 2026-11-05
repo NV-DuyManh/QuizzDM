@@ -1,15 +1,15 @@
 # CMU SE433CIS — Software Process and Quality Management
 
-Trang ôn tập **40 câu trắc nghiệm** môn **Quy trình phần mềm và quản lý chất lượng**, mã **CMU SE433CIS**.
+Trang ôn tập **79 câu trắc nghiệm** môn **Quy trình phần mềm và quản lý chất lượng**, mã **CMU SE433CIS**.
 
-Nguồn: file CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx do người dùng cung cấp. Giữ nguyên câu hỏi, thứ tự và bốn lựa chọn tiếng Anh; đáp án lấy đúng phương án in đậm trong Word. Không đưa tài liệu Word gốc vào Git.
+Bộ đề giữ nguyên 40 câu gốc và bổ sung 39 câu về CMMI, ITIL và COBIT từ file CMU_SE433CIS_45_cau_trac_nghiem_CMMI_ITIL_COBIT.docx. Sáu câu trùng kiến thức đã được lọc; bảng đối chiếu nằm trong [ANSWERS.md](ANSWERS.md#câu-đã-lọc-trùng). Câu hỏi và bốn lựa chọn giữ nguyên tiếng Anh; đáp án lấy theo phương án in đậm trong Word. Không đưa file Word gốc vào Git.
 
 ## Sử dụng
 
 Mở index.html bằng trình duyệt hoặc Live Server. Không cần backend, cài thư viện hay bước build. questions.js chứa bộ đề; index.html có bản dự phòng tương ứng để vẫn chạy khi tệp dữ liệu không tải được.
 
 - Luyện tập chấm ngay và có giải thích, mẹo nhớ bằng tiếng Việt.
-- Thi thử 60 phút, xáo thứ tự câu hỏi, ẩn lời giải đến khi nộp; chấm trên 40 câu.
+- Thi thử 60 phút, xáo thứ tự câu hỏi, ẩn lời giải đến khi nộp; chấm trên 79 câu.
 - Tìm kiếm câu hỏi, danh sách điều hướng, lưu câu ôn tập, lịch sử điểm.
 - Chế độ sáng/tối, âm thanh, sao lưu và khôi phục JSON.
 - Hỗ trợ điện thoại.

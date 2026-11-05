@@ -1,6 +1,6 @@
 # Đáp án CMU SE433CIS
 
-Môn Software Process and Quality Management. Giữ nguyên 40 câu và các phương án tiếng Anh trong file `CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx`. Đáp án lấy từ phương án in đậm trong từng câu, không tự thay đáp án. Giải thích và mẹo nhớ tiếng Việt do trợ lý bổ sung để ôn tập.
+Môn Software Process and Quality Management. Giữ nguyên 40 câu từ `CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx` và bổ sung 39 câu không trùng từ `CMU_SE433CIS_45_cau_trac_nghiem_CMMI_ITIL_COBIT.docx` (tổng cộng 79 câu). Câu hỏi và phương án tiếng Anh lấy nguyên văn từ các file nguồn. Đáp án lấy từ phương án in đậm trong từng câu, không tự thay đáp án. Giải thích và mẹo nhớ tiếng Việt do trợ lý bổ sung để ôn tập.
 
 | Câu | ID | Đáp án | Nội dung đúng trong file |
 | --- | --- | --- | --- |
@@ -44,6 +44,45 @@ Môn Software Process and Quality Management. Giữ nguyên 40 câu và các ph�
 | 38 | se433cis-038 | A | A concrete step toward the Product Goal that meets the Definition of Done |
 | 39 | se433cis-039 | B | Sprint Review |
 | 40 | se433cis-040 | A | Immediately after the previous Sprint concludes |
+| 41 | se433cis-041 | B | Capability Maturity Model Integration |
+| 42 | se433cis-042 | C | To improve organizational processes and performance |
+| 43 | se433cis-043 | C | Five |
+| 44 | se433cis-044 | A | Level 1 – Initial |
+| 45 | se433cis-045 | B | Level 2 – Managed |
+| 46 | se433cis-046 | C | Processes are documented, standardized, and organization-wide |
+| 47 | se433cis-047 | D | Continuous process improvement and optimization |
+| 48 | se433cis-048 | C | To maintain the integrity and control of work products |
+| 49 | se433cis-049 | B | Risk Management |
+| 50 | se433cis-050 | B | To objectively evaluate processes and work products against applicable standards |
+| 51 | se433cis-051 | B | Verification checks whether products meet specifications, while Validation checks whether they meet intended use |
+| 52 | se433cis-052 | B | Information Technology Infrastructure Library |
+| 53 | se433cis-053 | C | To provide best practices for IT service management |
+| 54 | se433cis-054 | B | Information Technology Service Management |
+| 55 | se433cis-055 | B | Service Value System |
+| 56 | se433cis-056 | D | Seven |
+| 57 | se433cis-057 | B | Focus on value |
+| 58 | se433cis-058 | B | To restore normal service operation as quickly as possible |
+| 59 | se433cis-059 | C | To reduce the likelihood and impact of incidents by identifying causes |
+| 60 | se433cis-060 | B | To maximize successful changes by assessing risks and authorizing changes |
+| 61 | se433cis-061 | B | A documented agreement between a service provider and a customer |
+| 62 | se433cis-062 | C | Service Desk |
+| 63 | se433cis-063 | C | To continually align and improve services and practices with changing business needs |
+| 64 | se433cis-064 | B | Organizations and People |
+| 65 | se433cis-065 | B | Incident Management restores services, while Problem Management addresses underlying causes |
+| 66 | se433cis-066 | B | Control Objectives for Information and Related Technologies |
+| 67 | se433cis-067 | C | To provide a framework for enterprise governance and management of information and technology |
+| 68 | se433cis-068 | C | ISACA |
+| 69 | se433cis-069 | D | COBIT 2019 |
+| 70 | se433cis-070 | A | Evaluate, Direct and Monitor (EDM) |
+| 71 | se433cis-071 | B | APO |
+| 72 | se433cis-072 | B | Building, acquiring, and implementing information and technology solutions |
+| 73 | se433cis-073 | D | DSS |
+| 74 | se433cis-074 | C | Monitor, Evaluate and Assess |
+| 75 | se433cis-075 | B | To ensure that information and technology support enterprise objectives and deliver value |
+| 76 | se433cis-076 | B | Organizational structures |
+| 77 | se433cis-077 | C | To identify, assess, and manage information and technology-related risks |
+| 78 | se433cis-078 | D | MEA |
+| 79 | se433cis-079 | B | COBIT focuses on enterprise governance and management of information and technology, while ITIL focuses on IT service management |
 
 ## Giải thích và mẹo nhớ
 
@@ -287,9 +326,335 @@ Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc, tạo nhịp
 
 Mẹo: New Sprint → immediately after previous Sprint.
 
+### Câu 41
+
+CMMI viết tắt của Capability Maturity Model Integration, một mô hình giúp tổ chức đánh giá và cải thiện năng lực thực hiện.
+
+Mẹo: Nhớ bốn chữ: Capability → Maturity → Model → Integration.
+
+Nguồn: CMMI, câu 1 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 42
+
+CMMI hướng tới cải thiện cách tổ chức thực hiện công việc và kết quả đo được, chẳng hạn chất lượng hoặc khả năng dự đoán tiến độ.
+
+Mẹo: CMMI → cải tiến quy trình và hiệu suất tổ chức.
+
+Nguồn: CMMI, câu 2 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 43
+
+Cách phân mức trưởng thành truyền thống được hỏi ở đây có năm mức từ 1 đến 5. Tài liệu CMMI hiện hành còn mô tả Maturity Level 0 (Incomplete), nên cần chú ý chữ traditional trong câu hỏi.
+
+Mẹo: Traditional staged → 1 đến 5.
+
+Nguồn: CMMI, câu 3 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 44
+
+Level 1 (Initial) mô tả quy trình thiếu ổn định, khó dự đoán và thường xử lý khi vấn đề đã phát sinh.
+
+Mẹo: Unpredictable và reactive → Level 1.
+
+Nguồn: CMMI, câu 4 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 45
+
+Level 2 (Managed) tập trung lập kế hoạch, theo dõi và kiểm soát công việc ở cấp dự án. Chuẩn hóa quy trình toàn tổ chức là dấu hiệu của Level 3.
+
+Mẹo: Project level → 2; organization-wide → 3.
+
+Nguồn: CMMI, câu 5 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 46
+
+Level 3 (Defined) sử dụng chuẩn quy trình cấp tổ chức. Từng dự án có thể điều chỉnh chuẩn đó theo quy tắc và nhu cầu của mình.
+
+Mẹo: Standardized across projects → Level 3.
+
+Nguồn: CMMI, câu 6 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 47
+
+Level 5 (Optimizing) tập trung cải tiến liên tục để nâng hiệu suất và thích ứng với thay đổi. Level 4 nhấn mạnh quản lý bằng định lượng.
+
+Mẹo: 4 = định lượng; 5 = tối ưu liên tục.
+
+Nguồn: CMMI, câu 8 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 48
+
+Configuration Management giữ tính toàn vẹn của sản phẩm công việc bằng cách nhận diện các hạng mục, quản lý phiên bản và kiểm soát thay đổi.
+
+Mẹo: Integrity + version/change control → Configuration Management.
+
+Nguồn: CMMI, câu 10 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 49
+
+Risk Management xác định và đánh giá vấn đề có thể xảy ra, rồi lên cách ứng phó trước khi chúng trở thành sự cố.
+
+Mẹo: Potential problems before they occur → Risk Management.
+
+Nguồn: CMMI, câu 11 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 50
+
+PPQA đánh giá khách quan cả quy trình và sản phẩm công việc theo chuẩn áp dụng, giúp phát hiện điểm không phù hợp cần xử lý.
+
+Mẹo: Objectively evaluate processes and work products → PPQA.
+
+Nguồn: CMMI, câu 12 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 51
+
+Verification đối chiếu sản phẩm với đặc tả. Validation xác nhận sản phẩm phù hợp với nhu cầu và mục đích sử dụng thực tế.
+
+Mẹo: Verification → đúng đặc tả; Validation → đúng nhu cầu sử dụng.
+
+Nguồn: CMMI, câu 13 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 52
+
+ITIL là tên viết tắt có nguồn gốc từ Information Technology Infrastructure Library. Đây là tên khung hướng dẫn quản lý dịch vụ CNTT.
+
+Mẹo: ITIL có chữ Infrastructure Library ở cuối.
+
+Nguồn: ITIL, câu 16 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 53
+
+ITIL cung cấp hướng dẫn thực hành để quản lý, cung cấp và cải tiến dịch vụ CNTT. Nó không phải phương pháp lập trình.
+
+Mẹo: ITIL → thực hành quản lý dịch vụ CNTT.
+
+Nguồn: ITIL, câu 17 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 54
+
+ITSM là Information Technology Service Management, tức quản lý dịch vụ công nghệ thông tin. ITIL là một khung hướng dẫn áp dụng trong ITSM.
+
+Mẹo: ITSM → Service Management; ITIL → khung hướng dẫn.
+
+Nguồn: ITIL, câu 18 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 55
+
+Service Value System mô tả cách các thành phần và hoạt động phối hợp để tạo giá trị thông qua dịch vụ.
+
+Mẹo: Các thành phần phối hợp tạo giá trị → SVS.
+
+Nguồn: ITIL, câu 19 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 56
+
+ITIL 4 có bảy nguyên tắc định hướng. Đừng nhầm với bốn chiều của quản lý dịch vụ.
+
+Mẹo: 7 guiding principles; 4 dimensions.
+
+Nguồn: ITIL, câu 20 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 57
+
+Focus on value hướng quyết định về giá trị mà công việc mang lại cho khách hàng và các bên liên quan.
+
+Mẹo: Guiding principle → Focus on value.
+
+Nguồn: ITIL, câu 21 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 58
+
+Incident Management ưu tiên khôi phục dịch vụ sớm nhất có thể, đôi khi bằng cách xử lý tạm thời. Ví dụ, người dùng mất quyền truy cập email thì ưu tiên khôi phục truy cập.
+
+Mẹo: Incident → khôi phục ngay; Problem → tìm nguyên nhân.
+
+Nguồn: ITIL, câu 22 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 59
+
+Problem Management xác định và quản lý nguyên nhân của các sự cố để giảm khả năng tái diễn hoặc giảm tác động của chúng.
+
+Mẹo: Underlying causes → Problem Management.
+
+Nguồn: ITIL, câu 23 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 60
+
+Change Enablement giúp tăng khả năng thay đổi thành công bằng cách đánh giá rủi ro, phê duyệt phù hợp và quản lý lịch thay đổi.
+
+Mẹo: Assess risk + authorize changes → Change Enablement.
+
+Nguồn: ITIL, câu 24 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 61
+
+SLA là thỏa thuận được ghi lại giữa nhà cung cấp và khách hàng về dịch vụ và mức dịch vụ kỳ vọng, ví dụ thời gian phản hồi.
+
+Mẹo: SLA → thỏa thuận mức dịch vụ.
+
+Nguồn: ITIL, câu 25 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 62
+
+Service Desk là điểm liên hệ để người dùng trao đổi với nhà cung cấp dịch vụ, chẳng hạn báo sự cố hoặc gửi yêu cầu hỗ trợ.
+
+Mẹo: Point of contact with users → Service Desk.
+
+Nguồn: ITIL, câu 26 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 63
+
+Continual Improvement giúp dịch vụ và thực hành liên tục được đánh giá, điều chỉnh để theo kịp nhu cầu kinh doanh.
+
+Mẹo: Changing business needs → Continual Improvement.
+
+Nguồn: ITIL, câu 27 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 64
+
+Organizations and People là một chiều của ITIL 4, cùng với thông tin và công nghệ, đối tác và nhà cung cấp, dòng giá trị và quy trình.
+
+Mẹo: Four dimensions → Organizations and People.
+
+Nguồn: ITIL, câu 28 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 65
+
+Incident Management xử lý gián đoạn để dịch vụ hoạt động lại; Problem Management tìm nguyên nhân để hạn chế sự cố tái diễn hoặc giảm tác động.
+
+Mẹo: Incident = khôi phục; Problem = xử lý nguyên nhân.
+
+Nguồn: ITIL, câu 30 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 66
+
+Theo cách gọi gốc trong đề, COBIT là Control Objectives for Information and Related Technologies. Trong tài liệu COBIT 2019, ISACA sử dụng COBIT như tên của khung.
+
+Mẹo: Câu hỏi có originally → chọn tên đầy đủ lịch sử.
+
+Nguồn: COBIT, câu 31 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 67
+
+COBIT là khung giúp doanh nghiệp quản trị và quản lý thông tin, công nghệ để hỗ trợ mục tiêu kinh doanh.
+
+Mẹo: Enterprise governance and management of I&T → COBIT.
+
+Nguồn: COBIT, câu 32 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 68
+
+ISACA là tổ chức phát triển và duy trì COBIT. IEEE, ISO và ACM không phải đáp án của câu này.
+
+Mẹo: COBIT ↔ ISACA.
+
+Nguồn: COBIT, câu 33 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 69
+
+Mô hình lõi COBIT 2019 có 40 mục tiêu quản trị và quản lý. Con số 37 thường gắn với các quy trình của COBIT 5.
+
+Mẹo: COBIT 2019 → 40 objectives.
+
+Nguồn: COBIT, câu 34 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 70
+
+EDM là miền quản trị: đánh giá nhu cầu và lựa chọn, định hướng thực hiện, rồi giám sát kết quả. Bốn miền còn lại thuộc quản lý.
+
+Mẹo: Governance → EDM (Evaluate, Direct and Monitor).
+
+Nguồn: COBIT, câu 36 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 71
+
+APO bao gồm các mục tiêu về định hướng và tổ chức quản lý CNTT, trong đó có việc gắn chiến lược CNTT với mục tiêu doanh nghiệp.
+
+Mẹo: Align strategy → APO.
+
+Nguồn: COBIT, câu 37 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 72
+
+BAI bao gồm việc xây dựng hoặc mua sắm giải pháp thông tin và công nghệ rồi đưa giải pháp vào sử dụng.
+
+Mẹo: Build, Acquire and Implement → BAI.
+
+Nguồn: COBIT, câu 38 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 73
+
+DSS tập trung vào vận hành, cung cấp và hỗ trợ dịch vụ CNTT, bao gồm xử lý sự cố và yêu cầu dịch vụ.
+
+Mẹo: Deliver, Service and Support → DSS.
+
+Nguồn: COBIT, câu 39 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 74
+
+MEA là Monitor, Evaluate and Assess: theo dõi, đánh giá và thẩm định hiệu suất, kiểm soát và tuân thủ.
+
+Mẹo: MEA → Monitor, Evaluate, Assess.
+
+Nguồn: COBIT, câu 40 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 75
+
+Quản trị giúp hoạt động thông tin và công nghệ đi cùng mục tiêu doanh nghiệp và tạo giá trị; quản trị rủi ro không đồng nghĩa loại bỏ hoàn toàn rủi ro.
+
+Mẹo: Governance outcome → enterprise objectives + value.
+
+Nguồn: COBIT, câu 41 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 76
+
+Cơ cấu tổ chức là một thành phần của hệ thống quản trị COBIT: nó xác định trách nhiệm và quyền ra quyết định.
+
+Mẹo: Governance system component → organizational structures.
+
+Nguồn: COBIT, câu 42 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 77
+
+Quản lý rủi ro CNTT gồm nhận diện, đánh giá và xử lý rủi ro liên quan đến thông tin và công nghệ, để chúng nằm trong mức chấp nhận được.
+
+Mẹo: Risk management → identify, assess, manage.
+
+Nguồn: COBIT, câu 43 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 78
+
+MEA là miền phù hợp khi theo dõi và đánh giá việc tuân thủ chính sách hoặc quy định; trong COBIT 2019, MEA03 tập trung vào yêu cầu bên ngoài.
+
+Mẹo: Compliance assessment → MEA.
+
+Nguồn: COBIT, câu 44 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+### Câu 79
+
+COBIT tập trung quản trị và quản lý thông tin, công nghệ ở cấp doanh nghiệp; ITIL tập trung thực hành quản lý dịch vụ CNTT. Hai khung có thể bổ trợ nhau.
+
+Mẹo: COBIT → governance; ITIL → service management.
+
+Nguồn: COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+
+## Câu đã lọc trùng
+
+| Câu trong file 45 câu | Câu giữ trên web | Lý do |
+| --- | --- | --- |
+| 7 | 26 | Cùng hỏi mức trưởng thành CMMI quản lý theo định lượng (Level 4). |
+| 9 | 28 | Cùng kiểm tra quản lý yêu cầu và kiểm soát thay đổi yêu cầu. |
+| 14 | 46 | Cùng nhận diện Level 3 qua quy trình chuẩn hóa trên toàn tổ chức. |
+| 15 | 21 | Cùng hỏi lợi ích của cải tiến quy trình: nâng năng lực và kết quả thực tế. |
+| 29 | 58 | Cùng kiểm tra vai trò khôi phục dịch vụ của Incident Management; câu 29 chỉ thêm tình huống email. |
+| 35 | 69 | Cùng kiểm tra mối liên hệ giữa COBIT 2019 và 40 mục tiêu; câu 35 đảo chiều hỏi. |
+
 ## Tài liệu đối chiếu thêm
 
 - [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html): giải thích các câu 31–40.
 - [CMMI Levels of Capability and Performance](https://cmmiinstitute.com/learning/appraisals/levels): phân biệt các mức trưởng thành, đặc biệt Level 4 ở câu 26.
+
+- [PeopleCert ITIL 4 Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) và [ITIL 4 Practices](https://www.peoplecert.org/ITIL4-practices).
+- [ISACA — COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks).
 
 Các tài liệu đối chiếu không thay thế đáp án in đậm trong file nguồn.
