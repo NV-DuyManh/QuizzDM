@@ -1420,6 +1420,600 @@ const quizData = [
         "explanation": "COBIT tập trung quản trị và quản lý thông tin, công nghệ ở cấp doanh nghiệp; ITIL tập trung thực hành quản lý dịch vụ CNTT. Hai khung có thể bổ trợ nhau.",
         "tip": "COBIT → governance; ITIL → service management.",
         "sourceNote": "COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
+    },
+    {
+        "id": "se433cis-080",
+        "q": "What is the primary scope and focus of the COBIT 2019 framework?",
+        "code": "",
+        "o": [
+            "Hardware manufacturing and chip design",
+            "Governance and management of enterprise I&T",
+            "End-user software programming and unit testing",
+            "Telecommunications physical cabling standards"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "COBIT 2019 tập trung vào quản trị và quản lý thông tin cùng công nghệ (enterprise I&T) trên phạm vi toàn doanh nghiệp, định hướng tạo ra giá trị kinh doanh.",
+        "tip": "Scope of COBIT 2019 → Governance and management of enterprise I&T.",
+        "sourceNote": "COBIT 2019, câu 3 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-081",
+        "q": "In COBIT 2019, how is a governance objective defined?",
+        "code": "",
+        "o": [
+            "A mandatory daily coding schedule for developers",
+            "An intended outcome of governance activities",
+            "A technical specification for computer servers",
+            "A financial penalty applied to non-compliant employees"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Mục tiêu quản trị (governance objective) trong COBIT 2019 là kết quả dự kiến (intended outcome) mà các hoạt động quản trị của tổ chức hướng tới.",
+        "tip": "Governance objective → An intended outcome of governance activities.",
+        "sourceNote": "COBIT 2019, câu 9 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-082",
+        "q": "Which component of a COBIT 2019 governance system describes organized sets of practices and activities to achieve specific objectives?",
+        "code": "",
+        "o": [
+            "Processes",
+            "Source code compilers",
+            "Display monitor resolutions",
+            "Network bandwidth limits"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Trong COBIT 2019, thành phần Quy trình (Processes) mô tả tập hợp các thực hành và hoạt động có tổ chức nhằm đạt được các mục tiêu quản trị và quản lý.",
+        "tip": "Organized activities to achieve objectives → Processes.",
+        "sourceNote": "COBIT 2019, câu 10 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-083",
+        "q": "What is the primary purpose of applying design factors in COBIT 2019?",
+        "code": "",
+        "o": [
+            "Enforce identical governance rules across all industries",
+            "Tailor the governance system to their context",
+            "Eliminate the need for human management and oversight",
+            "Replace national laws and regulatory mandates"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Các yếu tố thiết kế (design factors) giúp doanh nghiệp tùy biến (tailor) hệ thống quản trị sao cho phù hợp nhất với bối cảnh, chiến lược, hồ sơ rủi ro và quy mô thực tế.",
+        "tip": "Design factors → Tailor the governance system to their context.",
+        "sourceNote": "COBIT 2019, câu 11 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-084",
+        "q": "What does the COBIT 2019 Goals Cascade translate and connect?",
+        "code": "",
+        "o": [
+            "Business needs to alignment and governance/management objectives",
+            "Software source code directly to CPU machine instructions",
+            "Customer invoices directly to warehouse inventory records",
+            "Network device firmware to hardware warranty certificates"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Chuỗi mục tiêu (Goals Cascade) chuyển dịch nhu cầu kinh doanh (business needs) thành các mục tiêu gắn kết (alignment goals) và mục tiêu quản trị/quản lý (governance/management objectives).",
+        "tip": "Goals Cascade connects → Business needs to alignment and governance/management objectives.",
+        "sourceNote": "COBIT 2019, câu 12 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-085",
+        "q": "What is the primary purpose of evaluating processes using COBIT 2019 performance management?",
+        "code": "",
+        "o": [
+            "Measure capability and maturity",
+            "Calculate employee overtime bonuses",
+            "Determine hardware replacement warranties",
+            "Replace independent external financial tax audits"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đánh giá quy trình theo COBIT 2019 (thang 0-5 dựa trên mô hình CMMI) dùng để đo lường năng lực và độ trưởng thành (capability and maturity) của các quy trình I&T.",
+        "tip": "COBIT performance management → Measure capability and maturity.",
+        "sourceNote": "COBIT 2019, câu 13 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-086",
+        "q": "What is the fundamental distinction between governance and management in COBIT 2019?",
+        "code": "",
+        "o": [
+            "Governance evaluates, directs, and monitors; management plans, builds, runs, and monitors",
+            "Governance writes source code; management conducts unit and integration testing",
+            "Governance applies only to non-profit entities; management applies to commercial firms",
+            "Governance buys hardware devices; management installs operating systems"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Quản trị (Governance - EDM) đánh giá, định hướng và giám sát; Quản lý (Management - PBRM: APO, BAI, DSS, MEA) lập kế hoạch, xây dựng, vận hành và theo dõi hoạt động.",
+        "tip": "Governance vs Management → Governance evaluates, directs, monitors; management plans, builds, runs, monitors.",
+        "sourceNote": "COBIT 2019, câu 14 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-087",
+        "q": "In COBIT 2019, what is the core outcome that benefits delivery and IT governance aim to achieve?",
+        "code": "",
+        "o": [
+            "Value from I&T",
+            "Zero technology spending",
+            "Eliminating all software vendors",
+            "Unrestricted software development without controls"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Mục tiêu hàng đầu của quản trị và chuyển giao lợi ích (EDM02) là tạo ra giá trị từ thông tin và công nghệ (Value from I&T) phục vụ mục tiêu doanh nghiệp.",
+        "tip": "Benefits delivery outcome → Value from I&T.",
+        "sourceNote": "COBIT 2019, câu 15 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-088",
+        "q": "Which COBIT 2019 principle requires the governance system to adapt whenever enterprise strategy or context changes?",
+        "code": "",
+        "o": [
+            "Dynamic governance system",
+            "Static governance system",
+            "Rigid regulatory model",
+            "Uncontrolled operating system"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Nguyên tắc Dynamic governance system yêu cầu hệ thống quản trị phải linh hoạt điều chỉnh khi có sự thay đổi về chiến lược hoặc các yếu tố thiết kế.",
+        "tip": "Adapts to changes in strategy/context → Dynamic governance system.",
+        "sourceNote": "COBIT 2019, câu 16 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-089",
+        "q": "Which of the following scenarios represents an information security incident requiring an IT governance and operational response?",
+        "code": "",
+        "o": [
+            "Unauthorized access to customer data",
+            "Scheduled software security patching during maintenance window",
+            "Purchasing certified enterprise server equipment",
+            "Upgrading software development tools to the latest release"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Truy cập trái phép vào dữ liệu khách hàng (unauthorized access to customer data) là sự cố an ninh nghiêm trọng đòi hỏi ứng phó vận hành và đánh giá quản trị rủi ro.",
+        "tip": "Security incident example → Unauthorized access to customer data.",
+        "sourceNote": "COBIT 2019, câu 17 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-090",
+        "q": "Why is establishing clear organizational structures and decision rights critical in a COBIT governance system?",
+        "code": "",
+        "o": [
+            "It clarifies responsibility for decisions and outcomes",
+            "It eliminates the need for organizational oversight",
+            "It ensures software projects never experience delays",
+            "It removes the need for documented policies and procedures"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Cơ cấu tổ chức rõ ràng phân định rành mạch thẩm quyền ra quyết định và trách nhiệm giải trình đối với các kết quả (clarifies responsibility for decisions and outcomes).",
+        "tip": "Organizational structures benefit → It clarifies responsibility for decisions and outcomes.",
+        "sourceNote": "COBIT 2019, câu 18 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-091",
+        "q": "What is the primary objective of the COBIT 2019 process DSS02?",
+        "code": "",
+        "o": [
+            "Managed service requests and incidents",
+            "Managed corporate mergers and acquisitions",
+            "Managed physical building infrastructure",
+            "Managed warehouse inventory replenishment"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "DSS02 trong COBIT 2019 là Managed Service Requests and Incidents, chuyên trách tiếp nhận và xử lý nhanh chóng các yêu cầu dịch vụ và sự cố vận hành.",
+        "tip": "COBIT DSS02 → Managed service requests and incidents.",
+        "sourceNote": "COBIT 2019, câu 19 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-092",
+        "q": "What is the primary organizational benefit of implementing the COBIT 2019 Goals Cascade?",
+        "code": "",
+        "o": [
+            "Better alignment of I&T with enterprise goals",
+            "Total elimination of all project operational expenditures",
+            "Automated software development without software engineers",
+            "Immediate exemption from all government compliance inspections"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Goals Cascade giúp gắn kết tốt hơn giữa các mục tiêu thông tin - công nghệ và mục tiêu chiến lược của doanh nghiệp (Better alignment of I&T with enterprise goals).",
+        "tip": "Goals Cascade primary benefit → Better alignment of I&T with enterprise goals.",
+        "sourceNote": "COBIT 2019, câu 20 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-093",
+        "q": "What is the official English name of the organization designated by the universal short name ISO?",
+        "code": "",
+        "o": [
+            "International Software Operations",
+            "International Organization for Standardization",
+            "Information Systems Organization",
+            "Internal Standards Office"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Tên chính thức bằng tiếng Anh của tổ chức là International Organization for Standardization. ISO là tên gọi ngắn gọn phổ quát (từ tiếng Hy Lạp isos).",
+        "tip": "ISO English name → International Organization for Standardization.",
+        "sourceNote": "ISO Standards, câu 21 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-094",
+        "q": "What type of management systems does the ISO 9001 standard specify requirements for?",
+        "code": "",
+        "o": [
+            "Quality management systems",
+            "Environmental management systems",
+            "Occupational health and safety systems",
+            "Energy performance management systems"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "ISO 9001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý Chất lượng (Quality Management System - QMS).",
+        "tip": "ISO 9001 → Quality management systems.",
+        "sourceNote": "ISO Standards, câu 22 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-095",
+        "q": "What are the two core objectives consistently emphasized throughout the ISO 9001 standard?",
+        "code": "",
+        "o": [
+            "Customer satisfaction and continual improvement",
+            "Maximizing short-term profit and reducing technical staff",
+            "Replacing human software developers completely with AI",
+            "Eliminating all documentation and formal procedures"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Trọng tâm của ISO 9001 là nâng cao sự hài lòng của khách hàng (customer satisfaction) và duy trì cải tiến liên tục (continual improvement) trong hoạt động.",
+        "tip": "ISO 9001 core objectives → Customer satisfaction and continual improvement.",
+        "sourceNote": "ISO Standards, câu 23 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-096",
+        "q": "Which management cycle provides the operating framework for process control and continual improvement across ISO standards such as ISO 9001?",
+        "code": "",
+        "o": [
+            "Plan-Do-Check-Act",
+            "Extreme Programming",
+            "Big Bang deployment",
+            "Ad-hoc troubleshooting"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Chu trình Plan-Do-Check-Act (PDCA) kết hợp cùng tư duy dựa trên rủi ro là nền tảng vận hành của các hệ thống quản lý theo tiêu chuẩn ISO.",
+        "tip": "ISO operating framework → Plan-Do-Check-Act.",
+        "sourceNote": "ISO Standards, câu 24 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-097",
+        "q": "Which international standard specifies requirements for establishing, implementing, maintaining, and continually improving an Information Security Management System (ISMS)?",
+        "code": "",
+        "o": [
+            "ISO 9001",
+            "ISO/IEC 27001",
+            "ISO 14001",
+            "ISO 45001"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "ISO/IEC 27001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý An toàn Thông tin (Information Security Management System - ISMS).",
+        "tip": "ISMS standard → ISO/IEC 27001.",
+        "sourceNote": "ISO Standards, câu 25 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-098",
+        "q": "Which international standard defines a quality model comprising characteristics and sub-characteristics for evaluating software product quality?",
+        "code": "",
+        "o": [
+            "ISO/IEC 25010",
+            "ISO/IEC 20000",
+            "ISO 31000",
+            "ISO 50001"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "ISO/IEC 25010 định nghĩa mô hình chất lượng sản phẩm phần mềm với 8 đặc tính: chức năng, hiệu năng, tương thích, khả năng sử dụng, độ tin cậy, bảo mật, bảo trì và khả chuyển.",
+        "tip": "Software product quality model → ISO/IEC 25010.",
+        "sourceNote": "ISO Standards, câu 26 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-099",
+        "q": "Which standard provides a comprehensive common framework for systems and software engineering software life cycle processes?",
+        "code": "",
+        "o": [
+            "ISO/IEC/IEEE 12207",
+            "ISO 9001",
+            "ISO/IEC 27002",
+            "ISO 22000"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "ISO/IEC/IEEE 12207 là tiêu chuẩn quốc tế thiết lập khung quy trình vòng đời phần mềm (software life cycle processes) chuẩn mực cho ngành công nghệ.",
+        "tip": "Software life cycle processes → ISO/IEC/IEEE 12207.",
+        "sourceNote": "ISO Standards, câu 27 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-100",
+        "q": "What is the primary purpose of conducting internal audits in an ISO 9001 quality management system?",
+        "code": "",
+        "o": [
+            "Conformity and effectiveness of the management system",
+            "To punish individual software developers for minor code defects",
+            "To determine commercial product pricing for international clients",
+            "To replace external statutory corporate tax filings"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đánh giá nội bộ kiểm tra tính phù hợp và hiệu lực của hệ thống quản lý chất lượng (conformity and effectiveness of the management system) so với các yêu cầu đã cam kết.",
+        "tip": "Internal audit purpose → Conformity and effectiveness of the management system.",
+        "sourceNote": "ISO Standards, câu 28 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-101",
+        "q": "According to ISO 9000, how is a nonconformity formally defined?",
+        "code": "",
+        "o": [
+            "Failure to fulfill a requirement",
+            "A critical defect discovered exclusively in production deployment",
+            "An unexpected expansion in customer order volume",
+            "A request by management for additional software features"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Theo từ vựng tiêu chuẩn ISO 9000, sự không phù hợp (nonconformity) là sự không đáp ứng hay không thỏa mãn một yêu cầu (failure to fulfill a requirement).",
+        "tip": "Nonconformity definition → Failure to fulfill a requirement.",
+        "sourceNote": "ISO Standards, câu 29 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-102",
+        "q": "In an ISO 9001 quality management system, what is the main objective of taking corrective action?",
+        "code": "",
+        "o": [
+            "Eliminate the cause of a nonconformity to prevent recurrence",
+            "Temporarily mask application defects from external end users",
+            "Terminate the employment of engineers involved in the error",
+            "Redeploy the unmodified software package immediately"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Hành động khắc phục (corrective action) xử lý nguyên nhân gốc rễ để ngăn chặn sự không phù hợp tái diễn (eliminate cause to prevent recurrence).",
+        "tip": "Corrective action objective → Eliminate the cause of a nonconformity to prevent recurrence.",
+        "sourceNote": "ISO Standards, câu 30 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-103",
+        "q": "Which of the following is recognized as one of the seven foundational quality management principles in ISO 9001?",
+        "code": "",
+        "o": [
+            "Evidence-based decision making",
+            "Intuition-based decision making",
+            "Maximizing administrative paperwork",
+            "Individual heroism in defect fixing"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Ra quyết định dựa trên bằng chứng (Evidence-based decision making) là một trong 7 nguyên tắc quản lý chất lượng nền tảng của bộ tiêu chuẩn ISO 9000/9001.",
+        "tip": "ISO 9001 principle → Evidence-based decision making.",
+        "sourceNote": "ISO Standards, câu 31 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-104",
+        "q": "What is the central concept of risk-based thinking introduced in ISO 9001:2015?",
+        "code": "",
+        "o": [
+            "Identifying and addressing risks and opportunities",
+            "Avoiding all software projects that have strict delivery deadlines",
+            "Halting all software updates to prevent introducing new bugs",
+            "Outsourcing all project accountability to external insurance firms"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Tư duy dựa trên rủi ro trong ISO 9001 yêu cầu tổ chức chủ động nhận diện và xử lý cả rủi ro lẫn cơ hội (identifying and addressing risks and opportunities).",
+        "tip": "Risk-based thinking → Identifying and addressing risks and opportunities.",
+        "sourceNote": "ISO Standards, câu 32 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-105",
+        "q": "Which of the following serves as an example of controlled documented information required for operational process control in software quality?",
+        "code": "",
+        "o": [
+            "An approved test procedure",
+            "An informal transient instant chat message between two developers",
+            "An unverified casual assumption regarding customer requirements",
+            "A handwritten scrap of paper discarded after a meeting"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Quy trình kiểm thử được phê duyệt (An approved test procedure) là ví dụ điển hình về thông tin dạng văn bản được kiểm soát nhằm đảm bảo tính lặp lại và chất lượng.",
+        "tip": "Documented information example → An approved test procedure.",
+        "sourceNote": "ISO Standards, câu 33 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-106",
+        "q": "What is the primary purpose of top management conducting a management review under ISO 9001?",
+        "code": "",
+        "o": [
+            "Evaluate the continuing suitability, adequacy, and effectiveness of the QMS",
+            "Inspect daily Git commit messages of individual software developers",
+            "Bargain for supplier price cuts on office utility bills",
+            "Organize annual company recreational social events"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Xem xét của lãnh đạo (management review) định kỳ đánh giá sự phù hợp, thỏa đáng và hiệu lực liên tục của QMS (suitability, adequacy, and effectiveness).",
+        "tip": "Management review purpose → Evaluate the continuing suitability, adequacy, and effectiveness of the QMS.",
+        "sourceNote": "ISO Standards, câu 34 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-107",
+        "q": "Which of the following is one of the eight product quality characteristics defined in the ISO/IEC 25010 quality model?",
+        "code": "",
+        "o": [
+            "Maintainability",
+            "Marketability",
+            "Profitability",
+            "Affordability"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Khả năng bảo trì (Maintainability) là một trong 8 đặc tính chất lượng của ISO/IEC 25010; các yếu tố thương mại như Marketability hay Profitability không thuộc mô hình này.",
+        "tip": "ISO/IEC 25010 characteristic → Maintainability.",
+        "sourceNote": "ISO Standards, câu 35 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-108",
+        "q": "In software defect management aligned with continual improvement, what action is necessary to prevent defect recurrence?",
+        "code": "",
+        "o": [
+            "Analyzing defects and taking improvement actions",
+            "Closing bug tickets immediately without conducting root cause analysis",
+            "Disciplining front-line support staff whenever defects are reported",
+            "Disabling system logging to hide application error messages"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Để cải tiến liên tục và ngăn lỗi tái phát, cần phân tích nguyên nhân lỗi và triển khai các hành động cải tiến tương ứng (Analyzing defects and taking improvement actions).",
+        "tip": "Prevent defect recurrence → Analyzing defects and taking improvement actions.",
+        "sourceNote": "ISO Standards, câu 36 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-109",
+        "q": "What does the acronym ISMS stand for in the context of ISO/IEC 27001?",
+        "code": "",
+        "o": [
+            "Information Security Management System",
+            "Integrated Software Monitoring Suite",
+            "Internal Security Measurement Standard",
+            "International System Maintenance Service"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "ISMS là viết tắt của Information Security Management System (Hệ thống Quản lý An toàn Thông tin theo ISO/IEC 27001).",
+        "tip": "ISMS → Information Security Management System.",
+        "sourceNote": "ISO Standards, câu 37 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-110",
+        "q": "In ISO/IEC 27001, what is the primary purpose of selecting and implementing security controls?",
+        "code": "",
+        "o": [
+            "Select measures to address assessed information security risks",
+            "Impose arbitrary technical restrictions on all employee communications",
+            "Mandate the immediate replacement of all software development frameworks",
+            "Require all developers to work continuous overtime shifts"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Mục đích của việc chọn các biện pháp kiểm soát là xử lý các rủi ro an toàn thông tin đã được đánh giá (Select measures to address assessed information security risks).",
+        "tip": "Security controls purpose → Select measures to address assessed information security risks.",
+        "sourceNote": "ISO Standards, câu 38 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-111",
+        "q": "Why does an organization establish measurable quality objectives at relevant functions under ISO 9001?",
+        "code": "",
+        "o": [
+            "To track progress and evaluate performance",
+            "To fulfill purely decorative public relations marketing goals",
+            "To prevent development teams from adapting to any customer feedback",
+            "To automatically generate quarterly tax exemption forms"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Mục tiêu chất lượng có thể đo lường được nhằm theo dõi tiến độ và đánh giá kết quả thực hiện (To track progress and evaluate performance) của hệ thống.",
+        "tip": "Quality objectives purpose → To track progress and evaluate performance.",
+        "sourceNote": "ISO Standards, câu 39 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
+    },
+    {
+        "id": "se433cis-112",
+        "q": "What is the primary objective of a third-party certification audit against ISO management system standards?",
+        "code": "",
+        "o": [
+            "Assess conformity against certifiable standard requirements",
+            "Advise the company on competitor pricing and sales strategies",
+            "Acquire majority ownership of the audited business entity",
+            "Guarantee that the software product will be 100% bug-free"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đánh giá chứng nhận nhằm xác nhận độc lập sự phù hợp của hệ thống quản lý với các yêu cầu của tiêu chuẩn (Assess conformity against certifiable standard requirements).",
+        "tip": "Certification audit objective → Assess conformity against certifiable standard requirements.",
+        "sourceNote": "ISO Standards, câu 40 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     }
 ];
 

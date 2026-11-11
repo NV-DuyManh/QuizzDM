@@ -1,6 +1,6 @@
 # Đáp án CMU SE433CIS
 
-Môn Software Process and Quality Management. Giữ nguyên 40 câu từ `CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx` và bổ sung 39 câu không trùng từ `CMU_SE433CIS_45_cau_trac_nghiem_CMMI_ITIL_COBIT.docx` (tổng cộng 79 câu). Câu hỏi và phương án tiếng Anh lấy nguyên văn từ các file nguồn. Đáp án lấy từ phương án in đậm trong từng câu, không tự thay đáp án. Giải thích và mẹo nhớ tiếng Việt do trợ lý bổ sung để ôn tập.
+Môn Software Process and Quality Management. Tổng cộng 112 câu trắc nghiệm chuẩn hóa: 40 câu từ `CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx`, 39 câu không trùng từ `CMU_SE433CIS_45_cau_trac_nghiem_CMMI_ITIL_COBIT.docx`, và 33 câu không trùng từ bảng Answer Key 40 câu COBIT 2019 & ISO Standards (đã lọc 7 câu COBIT trùng). Câu hỏi và phương án tiếng Anh chuẩn hóa theo tài liệu học phần. Đáp án lấy từ phương án in đậm / Answer Key nguồn. Giải thích và mẹo nhớ tiếng Việt do trợ lý bổ sung để ôn tập.
 
 | Câu | ID | Đáp án | Nội dung đúng trong file |
 | --- | --- | --- | --- |
@@ -83,6 +83,39 @@ Môn Software Process and Quality Management. Giữ nguyên 40 câu từ `CMU_SE
 | 77 | se433cis-077 | C | To identify, assess, and manage information and technology-related risks |
 | 78 | se433cis-078 | D | MEA |
 | 79 | se433cis-079 | B | COBIT focuses on enterprise governance and management of information and technology, while ITIL focuses on IT service management |
+| 80 | se433cis-080 | B | Governance and management of enterprise I&T |
+| 81 | se433cis-081 | B | An intended outcome of governance activities |
+| 82 | se433cis-082 | A | Processes |
+| 83 | se433cis-083 | B | Tailor the governance system to their context |
+| 84 | se433cis-084 | A | Business needs to alignment and governance/management objectives |
+| 85 | se433cis-085 | A | Measure capability and maturity |
+| 86 | se433cis-086 | A | Governance evaluates, directs, and monitors; management plans, builds, runs, and monitors |
+| 87 | se433cis-087 | A | Value from I&T |
+| 88 | se433cis-088 | A | Dynamic governance system |
+| 89 | se433cis-089 | A | Unauthorized access to customer data |
+| 90 | se433cis-090 | A | It clarifies responsibility for decisions and outcomes |
+| 91 | se433cis-091 | A | Managed service requests and incidents |
+| 92 | se433cis-092 | A | Better alignment of I&T with enterprise goals |
+| 93 | se433cis-093 | B | International Organization for Standardization |
+| 94 | se433cis-094 | A | Quality management systems |
+| 95 | se433cis-095 | A | Customer satisfaction and continual improvement |
+| 96 | se433cis-096 | A | Plan-Do-Check-Act |
+| 97 | se433cis-097 | B | ISO/IEC 27001 |
+| 98 | se433cis-098 | A | ISO/IEC 25010 |
+| 99 | se433cis-099 | A | ISO/IEC/IEEE 12207 |
+| 100 | se433cis-100 | A | Conformity and effectiveness of the management system |
+| 101 | se433cis-101 | A | Failure to fulfill a requirement |
+| 102 | se433cis-102 | A | Eliminate the cause of a nonconformity to prevent recurrence |
+| 103 | se433cis-103 | A | Evidence-based decision making |
+| 104 | se433cis-104 | A | Identifying and addressing risks and opportunities |
+| 105 | se433cis-105 | A | An approved test procedure |
+| 106 | se433cis-106 | A | Evaluate the continuing suitability, adequacy, and effectiveness of the QMS |
+| 107 | se433cis-107 | A | Maintainability |
+| 108 | se433cis-108 | A | Analyzing defects and taking improvement actions |
+| 109 | se433cis-109 | A | Information Security Management System |
+| 110 | se433cis-110 | A | Select measures to address assessed information security risks |
+| 111 | se433cis-111 | A | To track progress and evaluate performance |
+| 112 | se433cis-112 | A | Assess conformity against certifiable standard requirements |
 
 ## Giải thích và mẹo nhớ
 
@@ -638,8 +671,273 @@ Mẹo: COBIT → governance; ITIL → service management.
 
 Nguồn: COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
 
+### Câu 80
+
+COBIT 2019 tập trung vào quản trị và quản lý thông tin cùng công nghệ (enterprise I&T) trên phạm vi toàn doanh nghiệp, định hướng tạo ra giá trị kinh doanh.
+
+Mẹo: Scope of COBIT 2019 → Governance and management of enterprise I&T.
+
+Nguồn: COBIT 2019, câu 3 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 81
+
+Mục tiêu quản trị (governance objective) trong COBIT 2019 là kết quả dự kiến (intended outcome) mà các hoạt động quản trị của tổ chức hướng tới.
+
+Mẹo: Governance objective → An intended outcome of governance activities.
+
+Nguồn: COBIT 2019, câu 9 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 82
+
+Trong COBIT 2019, thành phần Quy trình (Processes) mô tả tập hợp các thực hành và hoạt động có tổ chức nhằm đạt được các mục tiêu quản trị và quản lý.
+
+Mẹo: Organized activities to achieve objectives → Processes.
+
+Nguồn: COBIT 2019, câu 10 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 83
+
+Các yếu tố thiết kế (design factors) giúp doanh nghiệp tùy biến (tailor) hệ thống quản trị sao cho phù hợp nhất với bối cảnh, chiến lược, hồ sơ rủi ro và quy mô thực tế.
+
+Mẹo: Design factors → Tailor the governance system to their context.
+
+Nguồn: COBIT 2019, câu 11 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 84
+
+Chuỗi mục tiêu (Goals Cascade) chuyển dịch nhu cầu kinh doanh (business needs) thành các mục tiêu gắn kết (alignment goals) và mục tiêu quản trị/quản lý (governance/management objectives).
+
+Mẹo: Goals Cascade connects → Business needs to alignment and governance/management objectives.
+
+Nguồn: COBIT 2019, câu 12 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 85
+
+Đánh giá quy trình theo COBIT 2019 (thang 0-5 dựa trên mô hình CMMI) dùng để đo lường năng lực và độ trưởng thành (capability and maturity) của các quy trình I&T.
+
+Mẹo: COBIT performance management → Measure capability and maturity.
+
+Nguồn: COBIT 2019, câu 13 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 86
+
+Quản trị (Governance - EDM) đánh giá, định hướng và giám sát; Quản lý (Management - PBRM: APO, BAI, DSS, MEA) lập kế hoạch, xây dựng, vận hành và theo dõi hoạt động.
+
+Mẹo: Governance vs Management → Governance evaluates, directs, monitors; management plans, builds, runs, monitors.
+
+Nguồn: COBIT 2019, câu 14 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 87
+
+Mục tiêu hàng đầu của quản trị và chuyển giao lợi ích (EDM02) là tạo ra giá trị từ thông tin và công nghệ (Value from I&T) phục vụ mục tiêu doanh nghiệp.
+
+Mẹo: Benefits delivery outcome → Value from I&T.
+
+Nguồn: COBIT 2019, câu 15 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 88
+
+Nguyên tắc Dynamic governance system yêu cầu hệ thống quản trị phải linh hoạt điều chỉnh khi có sự thay đổi về chiến lược hoặc các yếu tố thiết kế.
+
+Mẹo: Adapts to changes in strategy/context → Dynamic governance system.
+
+Nguồn: COBIT 2019, câu 16 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 89
+
+Truy cập trái phép vào dữ liệu khách hàng (unauthorized access to customer data) là sự cố an ninh nghiêm trọng đòi hỏi ứng phó vận hành và đánh giá quản trị rủi ro.
+
+Mẹo: Security incident example → Unauthorized access to customer data.
+
+Nguồn: COBIT 2019, câu 17 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 90
+
+Cơ cấu tổ chức rõ ràng phân định rành mạch thẩm quyền ra quyết định và trách nhiệm giải trình đối với các kết quả (clarifies responsibility for decisions and outcomes).
+
+Mẹo: Organizational structures benefit → It clarifies responsibility for decisions and outcomes.
+
+Nguồn: COBIT 2019, câu 18 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 91
+
+DSS02 trong COBIT 2019 là Managed Service Requests and Incidents, chuyên trách tiếp nhận và xử lý nhanh chóng các yêu cầu dịch vụ và sự cố vận hành.
+
+Mẹo: COBIT DSS02 → Managed service requests and incidents.
+
+Nguồn: COBIT 2019, câu 19 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 92
+
+Goals Cascade giúp gắn kết tốt hơn giữa các mục tiêu thông tin - công nghệ và mục tiêu chiến lược của doanh nghiệp (Better alignment of I&T with enterprise goals).
+
+Mẹo: Goals Cascade primary benefit → Better alignment of I&T with enterprise goals.
+
+Nguồn: COBIT 2019, câu 20 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 93
+
+Tên chính thức bằng tiếng Anh của tổ chức là International Organization for Standardization. ISO là tên gọi ngắn gọn phổ quát (từ tiếng Hy Lạp isos).
+
+Mẹo: ISO English name → International Organization for Standardization.
+
+Nguồn: ISO Standards, câu 21 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 94
+
+ISO 9001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý Chất lượng (Quality Management System - QMS).
+
+Mẹo: ISO 9001 → Quality management systems.
+
+Nguồn: ISO Standards, câu 22 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 95
+
+Trọng tâm của ISO 9001 là nâng cao sự hài lòng của khách hàng (customer satisfaction) và duy trì cải tiến liên tục (continual improvement) trong hoạt động.
+
+Mẹo: ISO 9001 core objectives → Customer satisfaction and continual improvement.
+
+Nguồn: ISO Standards, câu 23 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 96
+
+Chu trình Plan-Do-Check-Act (PDCA) kết hợp cùng tư duy dựa trên rủi ro là nền tảng vận hành của các hệ thống quản lý theo tiêu chuẩn ISO.
+
+Mẹo: ISO operating framework → Plan-Do-Check-Act.
+
+Nguồn: ISO Standards, câu 24 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 97
+
+ISO/IEC 27001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý An toàn Thông tin (Information Security Management System - ISMS).
+
+Mẹo: ISMS standard → ISO/IEC 27001.
+
+Nguồn: ISO Standards, câu 25 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 98
+
+ISO/IEC 25010 định nghĩa mô hình chất lượng sản phẩm phần mềm với 8 đặc tính: chức năng, hiệu năng, tương thích, khả năng sử dụng, độ tin cậy, bảo mật, bảo trì và khả chuyển.
+
+Mẹo: Software product quality model → ISO/IEC 25010.
+
+Nguồn: ISO Standards, câu 26 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 99
+
+ISO/IEC/IEEE 12207 là tiêu chuẩn quốc tế thiết lập khung quy trình vòng đời phần mềm (software life cycle processes) chuẩn mực cho ngành công nghệ.
+
+Mẹo: Software life cycle processes → ISO/IEC/IEEE 12207.
+
+Nguồn: ISO Standards, câu 27 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 100
+
+Đánh giá nội bộ kiểm tra tính phù hợp và hiệu lực của hệ thống quản lý chất lượng (conformity and effectiveness of the management system) so với các yêu cầu đã cam kết.
+
+Mẹo: Internal audit purpose → Conformity and effectiveness of the management system.
+
+Nguồn: ISO Standards, câu 28 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 101
+
+Theo từ vựng tiêu chuẩn ISO 9000, sự không phù hợp (nonconformity) là sự không đáp ứng hay không thỏa mãn một yêu cầu (failure to fulfill a requirement).
+
+Mẹo: Nonconformity definition → Failure to fulfill a requirement.
+
+Nguồn: ISO Standards, câu 29 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 102
+
+Hành động khắc phục (corrective action) xử lý nguyên nhân gốc rễ để ngăn chặn sự không phù hợp tái diễn (eliminate cause to prevent recurrence).
+
+Mẹo: Corrective action objective → Eliminate the cause of a nonconformity to prevent recurrence.
+
+Nguồn: ISO Standards, câu 30 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 103
+
+Ra quyết định dựa trên bằng chứng (Evidence-based decision making) là một trong 7 nguyên tắc quản lý chất lượng nền tảng của bộ tiêu chuẩn ISO 9000/9001.
+
+Mẹo: ISO 9001 principle → Evidence-based decision making.
+
+Nguồn: ISO Standards, câu 31 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 104
+
+Tư duy dựa trên rủi ro trong ISO 9001 yêu cầu tổ chức chủ động nhận diện và xử lý cả rủi ro lẫn cơ hội (identifying and addressing risks and opportunities).
+
+Mẹo: Risk-based thinking → Identifying and addressing risks and opportunities.
+
+Nguồn: ISO Standards, câu 32 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 105
+
+Quy trình kiểm thử được phê duyệt (An approved test procedure) là ví dụ điển hình về thông tin dạng văn bản được kiểm soát nhằm đảm bảo tính lặp lại và chất lượng.
+
+Mẹo: Documented information example → An approved test procedure.
+
+Nguồn: ISO Standards, câu 33 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 106
+
+Xem xét của lãnh đạo (management review) định kỳ đánh giá sự phù hợp, thỏa đáng và hiệu lực liên tục của QMS (suitability, adequacy, and effectiveness).
+
+Mẹo: Management review purpose → Evaluate the continuing suitability, adequacy, and effectiveness of the QMS.
+
+Nguồn: ISO Standards, câu 34 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 107
+
+Khả năng bảo trì (Maintainability) là một trong 8 đặc tính chất lượng của ISO/IEC 25010; các yếu tố thương mại như Marketability hay Profitability không thuộc mô hình này.
+
+Mẹo: ISO/IEC 25010 characteristic → Maintainability.
+
+Nguồn: ISO Standards, câu 35 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 108
+
+Để cải tiến liên tục và ngăn lỗi tái phát, cần phân tích nguyên nhân lỗi và triển khai các hành động cải tiến tương ứng (Analyzing defects and taking improvement actions).
+
+Mẹo: Prevent defect recurrence → Analyzing defects and taking improvement actions.
+
+Nguồn: ISO Standards, câu 36 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 109
+
+ISMS là viết tắt của Information Security Management System (Hệ thống Quản lý An toàn Thông tin theo ISO/IEC 27001).
+
+Mẹo: ISMS → Information Security Management System.
+
+Nguồn: ISO Standards, câu 37 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 110
+
+Mục đích của việc chọn các biện pháp kiểm soát là xử lý các rủi ro an toàn thông tin đã được đánh giá (Select measures to address assessed information security risks).
+
+Mẹo: Security controls purpose → Select measures to address assessed information security risks.
+
+Nguồn: ISO Standards, câu 38 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 111
+
+Mục tiêu chất lượng có thể đo lường được nhằm theo dõi tiến độ và đánh giá kết quả thực hiện (To track progress and evaluate performance) của hệ thống.
+
+Mẹo: Quality objectives purpose → To track progress and evaluate performance.
+
+Nguồn: ISO Standards, câu 39 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
+### Câu 112
+
+Đánh giá chứng nhận nhằm xác nhận độc lập sự phù hợp của hệ thống quản lý với các yêu cầu của tiêu chuẩn (Assess conformity against certifiable standard requirements).
+
+Mẹo: Certification audit objective → Assess conformity against certifiable standard requirements.
+
+Nguồn: ISO Standards, câu 40 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+
 ## Câu đã lọc trùng
 
+### Từ file 45 câu CMMI, ITIL, COBIT
 | Câu trong file 45 câu | Câu giữ trên web | Lý do |
 | --- | --- | --- |
 | 7 | 26 | Cùng hỏi mức trưởng thành CMMI quản lý theo định lượng (Level 4). |
@@ -649,6 +947,17 @@ Nguồn: COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậ
 | 29 | 58 | Cùng kiểm tra vai trò khôi phục dịch vụ của Incident Management; câu 29 chỉ thêm tình huống email. |
 | 35 | 69 | Cùng kiểm tra mối liên hệ giữa COBIT 2019 và 40 mục tiêu; câu 35 đảo chiều hỏi. |
 
+### Từ bảng Answer Key 40 câu COBIT 2019 & ISO Standards
+| Câu trong bảng 40 câu | Câu giữ trên web | Lý do |
+| --- | --- | --- |
+| 1 | 67 | Cùng kiểm tra mục đích và định nghĩa cốt lõi của COBIT (khung quản trị và quản lý I&T). |
+| 2 | 68 | Cùng hỏi tổ chức phát triển và duy trì COBIT (ISACA). |
+| 4 | 70 | Cùng hỏi miền quản trị duy nhất trong COBIT là EDM (Evaluate, Direct and Monitor). |
+| 5 | 71 | Cùng hỏi miền gắn kết chiến lược CNTT với mục tiêu doanh nghiệp là APO (Align, Plan and Organize). |
+| 6 | 72 | Cùng kiểm tra vai trò xây dựng, mua sắm và triển khai giải pháp của miền BAI (Build, Acquire and Implement). |
+| 7 | 73 | Cùng hỏi miền cung cấp, vận hành và hỗ trợ dịch vụ CNTT là DSS (Deliver, Service and Support). |
+| 8 | 74 / 78 | Cùng kiểm tra miền theo dõi, đánh giá hiệu suất và tuân thủ là MEA (Monitor, Evaluate and Assess). |
+
 ## Tài liệu đối chiếu thêm
 
 - [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html): giải thích các câu 31–40.
@@ -657,4 +966,9 @@ Nguồn: COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậ
 - [PeopleCert ITIL 4 Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) và [ITIL 4 Practices](https://www.peoplecert.org/ITIL4-practices).
 - [ISACA — COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks).
 
-Các tài liệu đối chiếu không thay thế đáp án in đậm trong file nguồn.
+- [ISO 9001:2015 Quality management systems — Requirements](https://www.iso.org/standard/62085.html).
+- [ISO/IEC 27001 Information security management](https://www.iso.org/standard/27001).
+- [ISO/IEC 25010 Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE)](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010).
+- [ISO/IEC/IEEE 12207 Systems and software engineering — Software life cycle processes](https://www.iso.org/standard/63711.html).
+
+Các tài liệu đối chiếu không thay thế đáp án in đậm / Answer Key trong tài liệu nguồn.
