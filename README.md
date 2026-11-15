@@ -3,7 +3,7 @@
 Website trắc nghiệm gồm hai môn độc lập, triển khai từ nhánh **main**:
 
 | Môn | Trang | Bộ đề nguồn | Số câu |
-| --- | --- | --- | --- |
+| --- | ----- | ----------- | ------ |
 | Kinh tế chính trị Mác – Lênin (KTCT) | [Trang mặc định](index.html) | `TN-KTCT` | 80 |
 | Chủ nghĩa xã hội khoa học (CNXHKH) | [Trang CNXHKH](cnxhkh/index.html) | `TN-CNXHKH` | 105 |
 
