@@ -11,7 +11,7 @@ Bấm **KTCT** hoặc **CNXHKH** trên thanh chọn môn để chuyển trang. M
 
 ## Dữ liệu riêng cho từng môn
 
-- KTCT sử dụng `ktct_history`, `ktct_review`, `ktct_dark`, `ktct_sound`; bản sao lưu có định danh `ktct_quiz_backup` .
+- KTCT sử dụng `ktct_history`, `ktct_review`, `ktct_dark`, `ktct_sound`; bản sao lưu có định danh `ktct_ quiz_backup` .
 - CNXHKH sử dụng `cnxhkh_history`, `cnxhkh_review`, `cnxhkh_dark`, `cnxhkh_sound`; bản sao lưu có định danh `cnxhkh_quiz_backup`.
 - Lịch sử điểm, câu ôn tập, cấu hình sáng/tối và âm thanh được lưu riêng. Xóa dữ liệu hay khôi phục bản sao lưu của một môn không ghi đè môn kia. Khôi phục sai môn bị từ chối.
 - Chuyển môn sẽ mở một lượt luyện tập mới; lịch sử đã nộp và các câu ôn tập đã lưu vẫn được giữ.
