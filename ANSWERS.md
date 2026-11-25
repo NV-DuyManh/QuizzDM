@@ -1,108 +1,78 @@
-# Đáp án TN-KTCT
+# Đáp án KTCT 2026–2027
 
-Bộ 80 câu hỏi trắc nghiệm môn **Kinh tế chính trị Mác – Lênin**, đối chiếu theo bộ đề ôn tập và tài liệu học tập do người dùng cung cấp. Đây là tài liệu **đáp án ôn tập / tham khảo** được biên soạn nhằm phục vụ việc ôn luyện, củng cố kiến thức môn học; không phải đáp án thi chính thức của giảng viên hay nhà trường và không kèm theo cam kết điểm số.
+Bộ 70 câu trắc nghiệm POS 151 theo `On_tap_KTCT_2026-2027_Dap_an.docx`. Đáp án chấm theo phương án in đậm. Số trang bên dưới là số trang của `Tập BG KTCT.pdf`. Dấu * chỉ mục liên hệ, vận dụng hoặc kiến thức bổ trợ, không phải xác nhận trực tiếp mọi chi tiết trong bài giảng.
 
-Thứ tự 80 câu hỏi và các lựa chọn A/B/C/D được giữ nguyên vẹn theo đề gốc. Các câu hỏi trùng lặp trong đề (câu 3 và câu 37) đều được giữ đầy đủ để bảo đảm tính đối chiếu. Những câu có cách diễn đạt đặc thù hoặc cần làm rõ về mặt lý luận được phân tích chi tiết tại mục ghi chú.
+| Câu | Đáp án | Trang bài giảng | Giải thích |
+| --- | --- | --- | --- |
+| 1 | C | 3–4 | Đối tượng là các quan hệ sản xuất và trao đổi trong mối liên hệ với lực lượng sản xuất và kiến trúc thượng tầng. |
+| 2 | B | 2 | Bài giảng gắn thuật ngữ này với Chuyên luận về kinh tế chính trị xuất bản năm 1615. |
+| 3 | C | 10–11 | Lao động trừu tượng kết tinh trong hàng hóa tạo thành giá trị. Khi hỏi lượng giá trị, xét thời gian lao động xã hội cần thiết. |
+| 4 | C | 9 | Giá trị sử dụng là công dụng thỏa mãn nhu cầu của con người. |
+| 5 | A | 48–49 | Bài giảng mô tả xu hướng kết hợp xuất khẩu hàng hóa và xuất khẩu tư bản. Nếu hỏi riêng các hình thức xuất khẩu tư bản thì phân biệt trực tiếp và gián tiếp. |
+| 6 | B | 9 | Hàng hóa là sản phẩm lao động thỏa mãn nhu cầu thông qua trao đổi, mua bán. |
+| 7 | C | 21–27 | Tư bản là giá trị vận động để tạo giá trị thặng dư. Nguồn gốc của giá trị tăng thêm là lao động làm thuê. |
+| 8 | D | 64* | Trong phạm vi câu hỏi, kinh tế tri thức phản ánh một nấc phát triển của lực lượng sản xuất, với tri thức và công nghệ giữ vai trò ngày càng lớn. |
+| 9 | C | 3, 45 | V.I. Lênin tiếp tục phát triển lý luận kinh tế của C. Mác, đặc biệt về chủ nghĩa tư bản độc quyền. |
+| 10 | C | 63 | Mô tả sử dụng phổ biến công nghệ, phương tiện và phương pháp tiên tiến để nâng năng suất khớp định nghĩa công nghiệp hóa, hiện đại hóa. |
+| 11 | A | 2* | Tên thường viết là Antoine de Montchrestien. Trang 2 xác nhận tác phẩm và năm 1615, nhưng không ghi tên tác giả trong đoạn này. |
+| 12 | C | 44–45 | Cạnh tranh là quy luật khách quan của kinh tế hàng hóa. Các kiểu cạnh tranh nêu ở lựa chọn khác là những biểu hiện cụ thể. |
+| 13 | C | 2 | C. Mác kế thừa những giá trị khoa học của kinh tế chính trị tư sản cổ điển Anh. |
+| 14 | A | 8–9 | A gần nhất. Hai điều kiện đầy đủ là phân công lao động xã hội và sự tách biệt tương đối về kinh tế giữa những người sản xuất. |
+| 15 | B | 65–67 | Hội nhập cho phép khai thác thị trường và nguồn lực bên ngoài. Từ “tốt nhất” được hiểu trong phạm vi các lựa chọn của đề. |
+| 16 | B | 17–18 | Quy luật giá trị yêu cầu sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết. |
+| 17 | A | 21 | Công thức chung là T – H – T′, với T′ = T + m. H – T – H là lưu thông hàng hóa giản đơn. |
+| 18 | C | 23–27 | Giá trị thặng dư là phần giá trị mới vượt quá giá trị sức lao động, do công nhân làm thuê tạo ra. |
+| 19 | D | 54–56 | Kinh tế thị trường định hướng xã hội chủ nghĩa là tên mô hình kinh tế được hỏi. |
+| 20 | C | 62–65* | Dấu hiệu nhận diện 4.0 trong đề là liên kết thế giới thực và thế giới ảo bằng công nghệ số. Máy tính và tự động hóa riêng lẻ là đặc trưng thường gắn với cách mạng công nghiệp lần thứ ba. |
+| 21 | C | 10–11* | C. Mác phân tích hai mặt của lao động sản xuất hàng hóa: lao động cụ thể và lao động trừu tượng. |
+| 22 | B | 2–3* | Học thuyết giá trị thặng dư lý giải nguồn gốc phần giá trị mà nhà tư bản thu được từ lao động làm thuê. Đây là đáp án theo cách gọi của đề. |
+| 23 | B | 16–17, 55 | Kinh tế thị trường là trình độ phát triển của kinh tế hàng hóa và tồn tại trong các hình thái kinh tế – xã hội cụ thể. Đề hỏi phát biểu sai. |
+| 24 | B | 45 | Bài giảng nêu cạnh tranh giữa các tổ chức độc quyền cùng ngành có thể kết thúc bằng thỏa hiệp hoặc một bên phá sản. |
+| 25 | A | 34 | Nếu bán đúng giá trị, p = G − (c + v) = m. |
+| 26 | B | 35–37 | Trong danh sách các nhân tố trực tiếp ở trang 35 không có cạnh tranh. Cạnh tranh giữa các ngành vẫn tham gia hình thành tỷ suất lợi nhuận bình quân ở trang 36–37. |
+| 27 | D | 23–24 | Tư bản bất biến không tự tăng về lượng. Giá trị tư liệu sản xuất được chuyển vào sản phẩm, có thể chuyển dần qua khấu hao hoặc chuyển một lần tùy loại. |
+| 28 | C | 24 | Tiền công là giá cả của sức lao động và biểu hiện ra bên ngoài như giá cả của lao động. |
+| 29 | A | 27–28 | Kéo dài ngày lao động trong khi thời gian tất yếu giữ nguyên làm tăng thời gian lao động thặng dư tuyệt đối. |
+| 30 | D | 47 | Tư bản tài chính hình thành qua sự xâm nhập, liên kết giữa độc quyền ngân hàng và độc quyền công nghiệp. |
+| 31 | C | 42–43 | Tiến bộ kỹ thuật và cạnh tranh thúc đẩy tích tụ, tập trung sản xuất đến mức hình thành độc quyền. |
+| 32 | A | 14–15 | Tiền dùng để biểu hiện và đo lường giá trị hàng hóa. Đây là chức năng thước đo giá trị. |
+| 33 | C | 2–3 | C. Mác và Ph. Ăngghen đặt nền tảng cho chủ nghĩa Mác. |
+| 34 | C | 16–19* | Cung và cầu gặp nhau trong trao đổi trên thị trường. Bài giảng trình bày cung – cầu trong phần thị trường, còn việc quy về khâu trao đổi là cách phân loại của đề. |
+| 35 | C | 55–57 | Vai trò chủ đạo của kinh tế nhà nước là phương án phù hợp trong đề. Bài giảng còn phân biệt mô hình qua mục tiêu, quản lý, phân phối và công bằng xã hội. |
+| 36 | B | 23–25 | Ở hình thái tư bản sản xuất, vốn ứng vào tư liệu sản xuất là c và vốn ứng vào sức lao động là v. |
+| 37 | C | 10–11 | Lao động trừu tượng kết tinh trong hàng hóa tạo thành giá trị. Câu này cùng kiến thức với câu 3 và có mặt trong bộ 70 câu gốc. |
+| 38 | A | 43–44, 51 | Bản chất là sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với nhà nước tư sản. |
+| 39 | C | 48–49 | Bài giảng nêu các công ty xuyên quốc gia là chủ thể xuất khẩu tư bản chủ yếu, đặc biệt với đầu tư trực tiếp. |
+| 40 | B | 23–24, 33 | Giá trị hàng hóa G = c + v + m. Giá trị cũ là c, phần giá trị mới là v + m. |
+| 41 | A | 62 | Công nghiệp hóa cổ điển ở Anh bắt đầu từ ngành dệt. |
+| 42 | B | 55 | Kinh tế thị trường là trình độ phát triển cao của kinh tế hàng hóa, không phải sản phẩm riêng của chủ nghĩa tư bản. |
+| 43 | D | 37 | D gần nhất. Bài giảng gọi biểu hiện của quy luật giá trị thặng dư trong tự do cạnh tranh là lợi nhuận bình quân. Tỷ suất lợi nhuận bình quân dùng để tính mức lợi nhuận này. |
+| 44 | C | 6, 8–10* | C. Mác mở đầu bộ Tư bản bằng phân tích hàng hóa. Trong các lựa chọn, C là phương án nêu điểm xuất phát này. |
+| 45 | D | 17–18 | Quy luật giá trị là quy luật cơ bản của sản xuất và lưu thông hàng hóa. |
+| 46 | A | 27, 35 | Tỷ suất m′ phản ánh trình độ bóc lột, còn khối lượng M phản ánh quy mô. |
+| 47 | C | 63 | Nhật Bản và các NICs thực hiện công nghiệp hóa rút ngắn, đẩy mạnh xuất khẩu và thu hút nguồn lực bên ngoài. |
+| 48 | A | 62–63 | Định nghĩa công nghiệp hóa, hiện đại hóa nêu mục tiêu nâng năng suất lao động xã hội. |
+| 49 | B | 23–24 | Phân biệt c và v làm rõ nguồn gốc giá trị thặng dư: phần tư bản ứng để mua sức lao động có thể đem lại giá trị mới lớn hơn bản thân nó. |
+| 50 | A | 15, 34 | Trong cách phân tích của bài giảng, khi cung lớn hơn cầu và các yếu tố khác giữ nguyên, giá cả hàng hóa thấp hơn giá trị. |
+| 51 | B | 4, 6–7* | Vận dụng quy luật kinh tế giúp doanh nghiệp điều chỉnh sản xuất và chiến lược theo thị trường. Đây là tình huống vận dụng. |
+| 52 | B | 23–27 | Giá trị thặng dư sinh ra từ lao động sống của công nhân làm thuê trong sản xuất. |
+| 53 | C | 26–27 | C gần nhất theo đề. Ký hợp đồng thỏa thuận tiền công chưa đủ để xác lập trao đổi ngang giá: tiền công phải tương ứng với giá trị sức lao động. |
+| 54 | D | 27 | m′ = (m/v) × 100%; v là tư bản khả biến. |
+| 55 | B | 21–22 | Mục đích của T – H – T′ là làm giá trị tăng lên. Khi kết thúc một vòng, T′ có thể lại được đưa vào vòng mới. |
+| 56 | B | 22–23 | Giá trị sử dụng đặc biệt của sức lao động là khả năng tạo giá trị mới lớn hơn giá trị bản thân nó. |
+| 57 | B | 27–28 | V là tổng tư bản khả biến ứng ra để mua sức lao động. Trong phép nhân với V, m′ dùng ở dạng tỷ lệ (200% = 2). |
+| 58 | C | 27–28 | Đề mâu thuẫn: 3 + 6 = 9 giờ. Dùng hai thời lượng đã cho, m′ = 6/3 × 100% = 200% (C). Nếu ngày lao động là 8 giờ và tất yếu 3 giờ thì m′ = 5/3 × 100% ≈ 166,67%, ngoài các phương án. |
+| 59 | C | 45 | Trong các hình thức liên kết ngang nêu ở bài giảng, Trust có một ban quản trị chung kiểm soát sản xuất, tiêu thụ và tài chính. |
+| 60 | B | 45–46 | Liên kết ngang là liên kết giữa các doanh nghiệp cùng ngành. Liên kết dọc kết nối các khâu hoặc ngành liên quan về kinh tế, kỹ thuật. |
+| 61 | B | 47–48 | Xuất khẩu tư bản nhằm thu lợi nhuận, lợi tức và chiếm hữu giá trị thặng dư hoặc các nguồn lợi ở nơi tiếp nhận vốn. |
+| 62 | B | 55 | Kinh tế thị trường là trình độ phát triển cao của kinh tế hàng hóa. |
+| 63 | C | 63 | C là phương án gần nhất. Bài giảng trình bày Nhật Bản cùng các NICs như Hàn Quốc và Singapore về công nghiệp hóa rút ngắn, nhưng không xếp Nhật Bản vào nhóm NICs. |
+| 64 | B | 63 | Các nước được nêu đẩy mạnh xuất khẩu, đồng thời phát triển sản xuất trong nước để thay thế hàng nhập khẩu. |
+| 65 | B | 2–3 | Lý luận kinh tế của C. Mác tập trung trong bộ Tư bản. |
+| 66 | C | 2* | Chủ nghĩa trọng nông coi nông nghiệp là nguồn tạo ra sản phẩm ròng. Bài giảng trang 2 chỉ điểm qua trường phái này. |
+| 67 | C | 2 | Bài giảng nêu C. Mác xây dựng hệ thống lý luận toàn diện về nền sản xuất tư bản chủ nghĩa. |
+| 68 | B | 2–3, 23–27* | Điểm phát triển được hỏi là giải thích nguồn gốc giá trị thặng dư từ lao động làm thuê, dựa trên phân biệt lao động và sức lao động. |
+| 69 | B | 3, 42–45 | V.I. Lênin phát triển lý luận của C. Mác khi phân tích chủ nghĩa tư bản độc quyền và độc quyền nhà nước. |
+| 70 | B | 4 | Kết quả cao nhất của phân tích khoa học trong bài giảng là phát hiện các quy luật kinh tế chi phối quan hệ giữa người với người trong sản xuất và trao đổi. |
 
-## Bảng đáp án tổng hợp (1 – 80)
-
-| Câu | Đáp án | Nội dung lựa chọn | Ghi chú / Lời giải tóm tắt |
-| :---: | :---: | :--- | :--- |
-| 1 | **C** | Quan hệ xã hội của sản xuất và trao đổi trong sự liên hệ biện chứng với trình độ phát triển của LLSX và kiến trúc thượng tầng | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 2 | **B** | 1615 | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 3 | **C** | Lao động trừu tượng của người sản xuất kết tinh trong hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 4 | **C** | Là công dụng của hàng hóa có thể thỏa mãn nhu cầu nào đó của con người | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 5 | **A** | Xuất khẩu tư bản kết hợp xuất khẩu hàng hóa | Phân biệt: câu này hỏi đặc điểm xuất khẩu của chủ nghĩa tư bản hiện nay, nên chọn A theo phần biểu hiện mới của xuất khẩu tư bản. Nếu chỉ hỏi hai hình thức xuất khẩu tư bản thì đó là đầu tư trực tiếp và đầu tư gián tiếp. |
-| 6 | **B** | Hàng hóa là sản phẩm của lao động có thể thỏa mãn nhu cầu nào đó của con người thông qua trao đổi mua bán. | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 7 | **C** | Giá trị mang lại giá trị thặng dư bằng cách bóc lột lao động làm thuê | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 8 | **D** | Một nấc thang phát triển của lực lượng sản xuất | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 9 | **C** | VI.Lênin | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 10 | **C** | Công nghiệp hóa, hiện đại hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 11 | **A** | Antoien Montchretien | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 12 | **C** | Vì cạnh tranh là quy luật khách quan của kinh tế hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 13 | **C** | Kinh tế chính trị cổ điển Anh | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 14 | **A** | Có sự phân công lao động xã hội và sự tách biệt về mặt kinh tế của chủ thể sản xuất | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 15 | **B** | Hội nhập kinh tế quốc tế | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 16 | **B** | Hao phí lao động xã hội cần thiết | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 17 | **A** | T - H - T’ | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 18 | **C** | Phần giá trị mới dôi ra ngoài giá trị sức lao động do công nhân làm thuê tạo ra | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 19 | **D** | Kinh tế thị trường định hướng XHCN | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 20 | **C** | Liên kết giữa thế giới thực và ảo để thực hiện công việc thông minh và hiệu quả | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 21 | **C** | C.Mác | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 22 | **B** | Học thuyết giá trị thặng dư | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 23 | **B** | Đối lập với các chế độ xã hội | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 24 | **B** | Sự thỏa hiệp hoặc phá sản của một tổ chức độc quyền | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 25 | **A** | p=m | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 26 | **B** | Cạnh tranh | Chọn B theo nhóm nhân tố trực tiếp được bài giảng liệt kê: tỷ suất giá trị thặng dư, cấu tạo hữu cơ, tốc độ chu chuyển và tiết kiệm tư bản bất biến. Không hiểu rằng cạnh tranh hoàn toàn không ảnh hưởng đến tỷ suất lợi nhuận trong thực tế. |
-| 27 | **D** | Giá trị của nó không biến đổi về lượng trong quá trình sản xuất và được chuyển nguyên vẹn vào giá trị sản phẩm. | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 28 | **C** | Giá cả của sức lao động | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 29 | **A** | Kéo dài thời gian của ngày lao động, còn thời gian lao động cần thiết không đổi | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 30 | **D** | Quá trình xâm nhập liên kết độc quyền ngân hàng với độc quyền công nghiệp | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 31 | **C** | Do tích tụ và tập trung sản xuất dưới tác động của cách mạng khoa học công nghệ | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 32 | **A** | Chức năng thước đo giá trị | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 33 | **C** | C.Mác và Ph.Ăngghen | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 34 | **C** | Trao đổi | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 35 | **C** | Vai trò chủ đạo của kinh tế nhà nước | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 36 | **B** | Tư bản sản xuất | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 37 | **C** | Lao động trừu tượng của người sản xuất kết tinh trong hàng hoá | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 38 | **A** | Sự kết hợp giữa tổ chức độc quyền tư nhân và nhà nước tư sản | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 39 | **C** | Các tổ chức độc quyền xuyên quốc gia | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 40 | **B** | G = c + ( v + m) | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 41 | **A** | Công nghiệp dệt | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 42 | **B** | Có cùng bản chất với kinh tế hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 43 | **D** | Quy luật tỷ suất lợi nhuận bình quân | Cách gọi chuẩn của nội dung này là quy luật lợi nhuận bình quân. D là phương án phù hợp nhất trong đề; quy luật giá cả sản xuất là hình thức biểu hiện của quy luật giá trị. |
-| 44 | **C** | Sản xuất hàng hóa giản đơn và hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 45 | **D** | Trong nền sản xuất hàng hoá | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 46 | **A** | Trình độ bóc lột của nhà tư bản đối với công nhân làm thuê | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 47 | **C** | Đẩy mạnh xuất khẩu, thu hút nguồn lực từ bên ngoài để tiến hành CNH-HĐH | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 48 | **A** | Tạo ra năng suất lao động cao hơn | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 49 | **B** | Nguồn gốc của giá trị thặng dư | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 50 | **A** | Giá cả hàng hóa nhỏ hơn giá trị hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 51 | **B** | Đưa ra chiến lược kinh doanh hiệu quả, phù hợp thị trường | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 52 | **B** | Từ sức lao động của công nhân | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 53 | **C** | Ký hợp đồng thỏa thuận tiền công với công nhân | C là phương án phù hợp nhất trong bốn lựa chọn. Về lý luận, trao đổi ngang giá đòi hỏi mua sức lao động đúng giá trị; việc ký hợp đồng tự nó chưa bảo đảm điều đó. |
-| 54 | **D** | Tư bản khả biến (V) | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 55 | **B** | Không có giới hạn vì mục đích là sinh lời | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 56 | **B** | Vì khi sử dụng, nó tạo giá trị mới lớn hơn giá trị bản thân nó | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 57 | **B** | Tư bản khả biến | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 58 | **C** | 200% | Tính: m′ = (6/3) × 100% = 200%. |
-| 59 | **C** | Trust | Dấu hiệu quyết định là một ban quản trị thống nhất quản lý sản xuất, tiêu thụ và tài chính, nên chọn Trust (Tơrớt). Consortium (Côngxoócxiom) có quy mô liên kết lớn hơn; cụm “cao nhất” trong câu hỏi chưa chặt. |
-| 60 | **B** | Liên kết ngang | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 61 | **B** | Chiếm đoạt giá trị thặng dư và nguồn lợi ở các nước nhập khẩu tư bản | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 62 | **B** | Trình độ phát triển cao của kinh tế hàng hóa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 63 | **C** | Nhật, Hàn Quốc, Singapore | Chọn C theo nhóm nước mà đề hướng tới. Cách viết chính xác trong bài giảng là “Nhật Bản và các nước công nghiệp mới (NICs) như Hàn Quốc, Singapore”; không xếp Nhật Bản vào nhóm NICs. |
-| 64 | **B** | Xuất khẩu | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 65 | **B** | Bộ “Tư bản” | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 66 | **C** | Nông nghiệp | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 67 | **C** | Nền sản xuất tư bản chủ nghĩa | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 68 | **B** | Giải thích nguồn gốc giá trị thặng dư | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 69 | **B** | Bản chất của chủ nghĩa tư bản độc quyền và độc quyền nhà nước | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 70 | **B** | Phát hiện ra các quy luật kinh tế chi phối quan hệ giữa người với người trong sản xuất và trao đổi. | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 71 | **B** | Mua được hàng hóa đặc biệt – sức lao động | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 72 | **C** | Hàng hóa sức lao động tạo ra giá trị mới lớn hơn giá trị bản thân nó | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 73 | **C** | Độc quyền | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 74 | **C** | Công ty thành viên X trong tập đoàn độc quyền tìm cách mua thêm cổ phần để trở thành cổ đông kiểm soát | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 75 | **B** | Vì giá bị áp đặt ở mức cao, lựa chọn ít | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 76 | **C** | Kinh tế thị trường XHCN. | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 77 | **B** | Năng suất lao động xã hội cao | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 78 | **B** | Gắn kết nền kinh tế quốc gia với kinh tế thế giới | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 79 | **B** | Nắm giữ địa vị thống trị trong sản xuất và lưu thông | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-| 80 | **B** | Cartel | Kiến thức chuẩn trong bài giảng Kinh tế chính trị Mác – Lênin. |
-
-## Các câu cần lưu ý và phân biệt lý luận
-
-- **Câu 3 và Câu 37 (Giữ nguyên cả hai):** Cả hai câu đều hỏi về yếu tố quyết định giá trị hàng hóa: *"Giá trị hàng hóa được quyết định bởi yếu tố nào?"* (Câu 3) và *"Giá trị của hàng hoá được quyết định bởi yếu tố nào?"* (Câu 37). Cả hai câu đều có đáp án là **C** (*Lao động trừu tượng của người sản xuất kết tinh trong hàng hóa*). Hai câu được giữ độc lập theo đúng thứ tự đề gốc.
-- **Câu 5 (Xuất khẩu tư bản hiện nay):** Đáp án **A** (*Xuất khẩu tư bản kết hợp xuất khẩu hàng hóa*). Câu hỏi đề cập đến biểu hiện/đặc điểm xuất khẩu của chủ nghĩa tư bản trong giai đoạn hiện nay. Cần phân biệt với câu hỏi về hai hình thức xuất khẩu tư bản truyền thống là *đầu tư trực tiếp* (FDI) và *đầu tư gián tiếp* (FII).
-- **Câu 9 và Câu 33 (Tên nhà kinh điển "C. Mác"):** Lựa chọn có chứa tên danh nhân "C. Mác" được giữ nguyên vẹn ký tự viết tắt "C.", không bị nhầm lẫn với ký hiệu tiền tố thứ tự A/B/C/D. Câu 9 đáp án là **C** (*VI.Lênin* nghiên cứu sâu về CNTB độc quyền); Câu 33 đáp án là **C** (*C.Mác và Ph.Ăngghen* là những người sáng lập ra chủ nghĩa Mác).
-- **Câu 26 (Nhân tố không ảnh hưởng tỷ suất lợi nhuận):** Đáp án **B** (*Cạnh tranh*). Phương án B được chọn theo danh mục 4 nhân tố trực tiếp ảnh hưởng đến tỷ suất lợi nhuận được bài giảng liệt kê: (1) Tỷ suất giá trị thặng dư, (2) Cấu tạo hữu cơ của tư bản, (3) Tốc độ chu chuyển của tư bản, (4) Tiết kiệm tư bản bất biến. Lưu ý không hiểu rằng trong thực tế cạnh tranh hoàn toàn không có mối liên hệ với tỷ suất lợi nhuận.
-- **Câu 43 (Hình thức biểu hiện quy luật GTTD trong CNTB tự do cạnh tranh):** Đáp án **D** (*Quy luật tỷ suất lợi nhuận bình quân*). Cách gọi chuẩn trong giáo trình là *quy luật lợi nhuận bình quân*. Trong các phương án đưa ra, D là phương án phù hợp nhất; cần phân biệt với quy luật giá cả sản xuất (là hình thức biểu hiện của quy luật giá trị trong giai đoạn này).
-- **Câu 53 (Hợp đồng thuê mướn sức lao động):** Đáp án **C** (*Ký hợp đồng thỏa thuận tiền công với công nhân*). Đây là phương án phù hợp nhất trong 4 phương án đề ra để thể hiện hình thức pháp lý không vi phạm quy luật trao đổi ngang giá. Về mặt bản chất lý luận, trao đổi ngang giá đòi hỏi mua đúng giá trị của hàng hóa sức lao động, việc ký hợp đồng đơn thuần chỉ là hình thức pháp lý.
-- **Câu 58 (Bài toán tính tỷ suất giá trị thặng dư m'):** Đáp án **C** (*200%*). Thời gian ngày lao động = 9 giờ; thời gian lao động tất yếu $t = 3$ giờ; thời gian lao động thặng dư $t' = 6$ giờ. Tỷ suất giá trị thặng dư được tính theo công thức: $m' = \frac{t'}{t} \times 100\% = \frac{6}{3} \times 100\% = 200\%$.
-- **Câu 59 (Hình thức tổ chức độc quyền Trust):** Đáp án **C** (*Trust* - Tơrớt). Dấu hiệu đặc trưng quyết định là tổ chức có một ban quản trị thống nhất quản lý cả về sản xuất, tiêu thụ và tài chính. Cụm từ "đạt đến mức độ cao nhất" trong đề là cách diễn đạt tương đối; Consortium (Côngxoócxiom) là hình thức liên kết đa ngành có quy mô lớn hơn.
-- **Câu 63 (Mô hình công nghiệp hóa rút ngắn của các NICs):** Đáp án **C** (*Nhật, Hàn Quốc, Singapore*). Phương án C được chọn theo nhóm nước mà câu hỏi hướng tới trong chương trình học. Trong bài giảng, câu chữ chính xác là: *"Nhật Bản và các nước công nghiệp mới (NICs) như Hàn Quốc, Singapore"*, tức Nhật Bản là nước đi trước phát triển, không thuộc nhóm NICs.
-
-## Nguồn tài liệu tham khảo
-
-- **Bộ câu hỏi ôn tập KTCT 2026–2027**, do người dùng cung cấp.
-- **Tập bài giảng Kinh tế chính trị Mác – Lênin**, học phần POS 151, ThS. Trần Thị Dung, Trường Đại học Duy Tân, 2026 (tài liệu học tập lưu hành nội bộ, không đưa vào kho Git).
-- **Giáo trình Kinh tế chính trị Mác – Lênin** (dành cho bậc đại học hệ không chuyên lý luận chính trị), Bộ Giáo dục và Đào tạo, NXB Chính trị Quốc gia Sự thật.
+Đối chiếu bổ sung cho câu 11 với [mục lục Thư viện Quốc gia Pháp](https://catalogue.bnf.fr/ark%3A/12148/cb45305230c). Đối chiếu câu 21 và 44 với [*Tư bản*, quyển I, chương 1](https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm).
