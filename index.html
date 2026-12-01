@@ -925,9 +925,11 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="./assets/subjects.css">
+    <script src="./assets/subjects.js" defer></script>
 </head>
 
-<body>
+<body data-subject="ktct2">
 
     <div id="score-board">
         <div id="score-board-info" class="score-info">
@@ -953,6 +955,11 @@
 
     <button id="mobile-topbar-toggle" onclick="toggleTopBar()" title="Ẩn/hiện thanh công cụ">✕</button>
     <button id="mobile-scroll-top" onclick="scrollToQuestionNav()" title="Về danh sách câu hỏi">⬆️</button>
+
+    <nav class="subject-tabs" aria-label="Chọn môn học">
+        <a class="subject-tab" href="./index.html" aria-current="page">KTCT</a>
+        <a class="subject-tab" href="./tthcm/index.html" title="Chuyển sang môn Tư tưởng Hồ Chí Minh (TN-TTHCM)">TTHCM</a>
+    </nav>
 
     <div class="search-container" id="search-bar-wrap">
         <input type="text" id="search-input" placeholder="🔍 Tìm câu hỏi..." oninput="filterQuestions()">
