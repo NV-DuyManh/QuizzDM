@@ -1,25 +1,31 @@
-# CMU SE433CIS — Software Process and Quality Management
+# TN-TTHCM — Trắc nghiệm Tư tưởng Hồ Chí Minh
 
-Trang ôn tập **112 câu trắc nghiệm** môn **Quy trình phần mềm và quản lý chất lượng**, mã **CMU SE433CIS**.
+Trang ôn tập **90 câu trắc nghiệm** môn **Tư tưởng Hồ Chí Minh**, bao quát đầy đủ **6 chương** (15 câu/chương) từ **Bộ hỏi đáp môn Tư tưởng Hồ Chí Minh**.
 
-Bộ đề bao gồm 112 câu trắc nghiệm: 40 câu gốc về quy trình phần mềm và Agile Scrum, 39 câu bổ sung về CMMI, ITIL 4, COBIT 2019, và 33 câu mở rộng về COBIT 2019 và các tiêu chuẩn ISO (ISO 9001, ISO/IEC 27001, ISO/IEC 25010, ISO/IEC/IEEE 12207). Các câu hỏi trùng lặp kiến thức đã được tự động phân tích và lọc bỏ; chi tiết xem tại [ANSWERS.md](ANSWERS.md#câu-đã-lọc-trùng). Câu hỏi và bốn lựa chọn giữ nguyên tiếng Anh; đáp án lấy theo phương án in đậm trong Word. Không đưa file Word gốc vào Git.
+Đáp án được lấy chuẩn xác theo các phương án đánh dấu `*` trong bộ tài liệu gốc; mỗi câu đều kèm phần giải thích ngắn gọn và mẹo ghi nhớ nhanh bằng tiếng Việt. Phần câu hỏi trả lời ngắn và tự luận không đưa vào giao diện thi trắc nghiệm.
+
+## Cấu trúc bộ đề (90 câu)
+- **Chương 1 (Câu 1–15):** Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập Tư tưởng Hồ Chí Minh.
+- **Chương 2 (Câu 16–30):** Cơ sở, quá trình hình thành và phát triển Tư tưởng Hồ Chí Minh.
+- **Chương 3 (Câu 31–45):** Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội.
+- **Chương 4 (Câu 46–60):** Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân.
+- **Chương 5 (Câu 61–75):** Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế.
+- **Chương 6 (Câu 76–90):** Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người.
 
 ## Sử dụng
+Mở `index.html` trực tiếp bằng trình duyệt web hoặc qua Live Server (không cần backend hay thư viện ngoài). `questions.js` chứa dữ liệu 90 câu hỏi và `index.html` có sẵn bản dự phòng `window.quizData` đồng bộ.
 
-Mở index.html bằng trình duyệt hoặc Live Server. Không cần backend, cài thư viện hay bước build. questions.js chứa bộ đề; index.html có bản dự phòng tương ứng để vẫn chạy khi tệp dữ liệu không tải được.
+- **Chế độ Luyện tập:** Chấm điểm tức thì, hiện đáp án đúng/sai, giải thích và mẹo ghi nhớ.
+- **Chế độ Thi thử 60 phút:** Xáo trộn 90 câu hỏi, ẩn đáp án đến khi nộp bài hoặc hết giờ.
+- **Kho Ôn tập:** Đánh dấu câu chưa thuộc ("Không biết") hoặc lưu lại sau khi làm bài để ôn tập riêng.
+- **Tìm kiếm & Điều hướng:** Lọc nhanh câu hỏi theo từ khóa, lưới 90 ô chuyển câu trực tiếp.
+- **Tiện ích khác:** Chế độ Sáng/Tối, âm thanh phản hồi, lịch sử điểm, sao lưu và khôi phục dữ liệu JSON.
 
-- Luyện tập chấm ngay và có giải thích, mẹo nhớ bằng tiếng Việt.
-- Thi thử 60 phút, xáo thứ tự câu hỏi, ẩn lời giải đến khi nộp; chấm trên 112 câu.
-- Tìm kiếm câu hỏi, danh sách điều hướng, lưu câu ôn tập, lịch sử điểm.
-- Chế độ sáng/tối, âm thanh, sao lưu và khôi phục JSON.
-- Hỗ trợ điện thoại.
+## Dữ liệu lưu trữ độc lập
+Trang sử dụng các khóa `localStorage` riêng cho môn Tư tưởng Hồ Chí Minh:
+- `tthcm_history`, `tthcm_review`, `tthcm_dark`, `tthcm_sound`.
+- File sao lưu JSON có định danh `tthcm_quiz_backup` (`tthcm_quiz_backup_YYYY-MM-DD.json`).
 
-## Dữ liệu riêng
-
-Môn này dùng se433cis_history, se433cis_review, se433cis_dark và se433cis_sound. File sao lưu có định danh se433cis_quiz_backup; file sao lưu môn khác bị từ chối.
-
-## Git và triển khai
-
-Nhánh: TN-SoftwareQuality. Việc push nhánh này không đổi nhánh đang dùng cho GitHub Pages. Nếu muốn xuất bản riêng môn này, cấu hình Pages dùng nhánh này tại thư mục gốc hoặc ghép vào trang đa môn trong một thay đổi riêng.
-
-Bảng đáp án và giải thích: [ANSWERS.md](ANSWERS.md).
+## Nhánh Git & Tài liệu
+- Nhánh Git: `TN-TTHCM`
+- Bảng đáp án & giải thích chi tiết: [ANSWERS.md](ANSWERS.md)

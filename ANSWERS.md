@@ -1,974 +1,912 @@
-# Đáp án CMU SE433CIS
-
-Môn Software Process and Quality Management. Tổng cộng 112 câu trắc nghiệm chuẩn hóa: 40 câu từ `CMU_SE433CIS_40_Cau_Hoi_Trac_Nghiem.docx`, 39 câu không trùng từ `CMU_SE433CIS_45_cau_trac_nghiem_CMMI_ITIL_COBIT.docx`, và 33 câu không trùng từ bảng Answer Key 40 câu COBIT 2019 & ISO Standards (đã lọc 7 câu COBIT trùng). Câu hỏi và phương án tiếng Anh chuẩn hóa theo tài liệu học phần. Đáp án lấy từ phương án in đậm / Answer Key nguồn. Giải thích và mẹo nhớ tiếng Việt do trợ lý bổ sung để ôn tập.
-
-| Câu | ID | Đáp án | Nội dung đúng trong file |
-| --- | --- | --- | --- |
-| 1 | se433cis-001 | B | A structured set of activities for developing and maintaining software |
-| 2 | se433cis-002 | C | Requirements engineering |
-| 3 | se433cis-003 | A | Requirements specification |
-| 4 | se433cis-004 | B | Waterfall |
-| 5 | se433cis-005 | C | Incremental development |
-| 6 | se433cis-006 | B | Difficulty accommodating late requirement changes |
-| 7 | se433cis-007 | A | Verification |
-| 8 | se433cis-008 | B | Are we building the right product? |
-| 9 | se433cis-009 | A | Define high-level components and their relationships |
-| 10 | se433cis-010 | B | Version control repository |
-| 11 | se433cis-011 | C | Unit testing |
-| 12 | se433cis-012 | A | Integration testing |
-| 13 | se433cis-013 | B | Modify software after delivery to fix or improve it |
-| 14 | se433cis-014 | C | Users can reset passwords |
-| 15 | se433cis-015 | D | Support 1,000 concurrent users |
-| 16 | se433cis-016 | B | It links requirements to design, code, and tests |
-| 17 | se433cis-017 | C | Spiral model |
-| 18 | se433cis-018 | A | Development stages |
-| 19 | se433cis-019 | A | Defects per unit of software size |
-| 20 | se433cis-020 | A | Change management |
-| 21 | se433cis-021 | B | Improve process capability and outcomes |
-| 22 | se433cis-022 | A | PDCA |
-| 23 | se433cis-023 | B | Measuring results against objectives |
-| 24 | se433cis-024 | A | A starting measurement of current performance |
-| 25 | se433cis-025 | B | Defects that reach a later phase or production |
-| 26 | se433cis-026 | D | Level 4 |
-| 27 | se433cis-027 | A | Evaluate implementation against model practices and identify strengths/gaps |
-| 28 | se433cis-028 | A | Tracking requirement changes and maintaining traceability |
-| 29 | se433cis-029 | A | A reusable organizational process template, guideline, or checklist |
-| 30 | se433cis-030 | B | Treating documentation as the goal instead of improving performance |
-| 31 | se433cis-031 | A | Plan why, what, and how for the Sprint |
-| 32 | se433cis-032 | A | Inspect the outcome and adapt the Product Backlog |
-| 33 | se433cis-033 | C | Product Goal |
-| 34 | se433cis-034 | C | Definition of Done |
-| 35 | se433cis-035 | B | It is not part of the Increment |
-| 36 | se433cis-036 | C | Product Owner |
-| 37 | se433cis-037 | B | They are cross-functional and self-managing |
-| 38 | se433cis-038 | A | A concrete step toward the Product Goal that meets the Definition of Done |
-| 39 | se433cis-039 | B | Sprint Review |
-| 40 | se433cis-040 | A | Immediately after the previous Sprint concludes |
-| 41 | se433cis-041 | B | Capability Maturity Model Integration |
-| 42 | se433cis-042 | C | To improve organizational processes and performance |
-| 43 | se433cis-043 | C | Five |
-| 44 | se433cis-044 | A | Level 1 – Initial |
-| 45 | se433cis-045 | B | Level 2 – Managed |
-| 46 | se433cis-046 | C | Processes are documented, standardized, and organization-wide |
-| 47 | se433cis-047 | D | Continuous process improvement and optimization |
-| 48 | se433cis-048 | C | To maintain the integrity and control of work products |
-| 49 | se433cis-049 | B | Risk Management |
-| 50 | se433cis-050 | B | To objectively evaluate processes and work products against applicable standards |
-| 51 | se433cis-051 | B | Verification checks whether products meet specifications, while Validation checks whether they meet intended use |
-| 52 | se433cis-052 | B | Information Technology Infrastructure Library |
-| 53 | se433cis-053 | C | To provide best practices for IT service management |
-| 54 | se433cis-054 | B | Information Technology Service Management |
-| 55 | se433cis-055 | B | Service Value System |
-| 56 | se433cis-056 | D | Seven |
-| 57 | se433cis-057 | B | Focus on value |
-| 58 | se433cis-058 | B | To restore normal service operation as quickly as possible |
-| 59 | se433cis-059 | C | To reduce the likelihood and impact of incidents by identifying causes |
-| 60 | se433cis-060 | B | To maximize successful changes by assessing risks and authorizing changes |
-| 61 | se433cis-061 | B | A documented agreement between a service provider and a customer |
-| 62 | se433cis-062 | C | Service Desk |
-| 63 | se433cis-063 | C | To continually align and improve services and practices with changing business needs |
-| 64 | se433cis-064 | B | Organizations and People |
-| 65 | se433cis-065 | B | Incident Management restores services, while Problem Management addresses underlying causes |
-| 66 | se433cis-066 | B | Control Objectives for Information and Related Technologies |
-| 67 | se433cis-067 | C | To provide a framework for enterprise governance and management of information and technology |
-| 68 | se433cis-068 | C | ISACA |
-| 69 | se433cis-069 | D | COBIT 2019 |
-| 70 | se433cis-070 | A | Evaluate, Direct and Monitor (EDM) |
-| 71 | se433cis-071 | B | APO |
-| 72 | se433cis-072 | B | Building, acquiring, and implementing information and technology solutions |
-| 73 | se433cis-073 | D | DSS |
-| 74 | se433cis-074 | C | Monitor, Evaluate and Assess |
-| 75 | se433cis-075 | B | To ensure that information and technology support enterprise objectives and deliver value |
-| 76 | se433cis-076 | B | Organizational structures |
-| 77 | se433cis-077 | C | To identify, assess, and manage information and technology-related risks |
-| 78 | se433cis-078 | D | MEA |
-| 79 | se433cis-079 | B | COBIT focuses on enterprise governance and management of information and technology, while ITIL focuses on IT service management |
-| 80 | se433cis-080 | B | Governance and management of enterprise I&T |
-| 81 | se433cis-081 | B | An intended outcome of governance activities |
-| 82 | se433cis-082 | A | Processes |
-| 83 | se433cis-083 | B | Tailor the governance system to their context |
-| 84 | se433cis-084 | A | Business needs to alignment and governance/management objectives |
-| 85 | se433cis-085 | A | Measure capability and maturity |
-| 86 | se433cis-086 | A | Governance evaluates, directs, and monitors; management plans, builds, runs, and monitors |
-| 87 | se433cis-087 | A | Value from I&T |
-| 88 | se433cis-088 | A | Dynamic governance system |
-| 89 | se433cis-089 | A | Unauthorized access to customer data |
-| 90 | se433cis-090 | A | It clarifies responsibility for decisions and outcomes |
-| 91 | se433cis-091 | A | Managed service requests and incidents |
-| 92 | se433cis-092 | A | Better alignment of I&T with enterprise goals |
-| 93 | se433cis-093 | B | International Organization for Standardization |
-| 94 | se433cis-094 | A | Quality management systems |
-| 95 | se433cis-095 | A | Customer satisfaction and continual improvement |
-| 96 | se433cis-096 | A | Plan-Do-Check-Act |
-| 97 | se433cis-097 | B | ISO/IEC 27001 |
-| 98 | se433cis-098 | A | ISO/IEC 25010 |
-| 99 | se433cis-099 | A | ISO/IEC/IEEE 12207 |
-| 100 | se433cis-100 | A | Conformity and effectiveness of the management system |
-| 101 | se433cis-101 | A | Failure to fulfill a requirement |
-| 102 | se433cis-102 | A | Eliminate the cause of a nonconformity to prevent recurrence |
-| 103 | se433cis-103 | A | Evidence-based decision making |
-| 104 | se433cis-104 | A | Identifying and addressing risks and opportunities |
-| 105 | se433cis-105 | A | An approved test procedure |
-| 106 | se433cis-106 | A | Evaluate the continuing suitability, adequacy, and effectiveness of the QMS |
-| 107 | se433cis-107 | A | Maintainability |
-| 108 | se433cis-108 | A | Analyzing defects and taking improvement actions |
-| 109 | se433cis-109 | A | Information Security Management System |
-| 110 | se433cis-110 | A | Select measures to address assessed information security risks |
-| 111 | se433cis-111 | A | To track progress and evaluate performance |
-| 112 | se433cis-112 | A | Assess conformity against certifiable standard requirements |
+# Đáp án TN-TTHCM — Tư tưởng Hồ Chí Minh
+
+Bộ đề trắc nghiệm gồm **90 câu hỏi** trải đều 6 chương (mỗi chương 15 câu) trích nguyên phần trắc nghiệm từ **Bộ hỏi đáp môn Tư tưởng Hồ Chí Minh**. Phần 40 câu hỏi trả lời ngắn và 5 câu tự luận không đưa vào trang trắc nghiệm web.
+
+Đáp án giữ đúng tuyệt đối theo ký hiệu dấu `*` trong tài liệu nguồn. Giải thích và mẹo ghi nhớ tiếng Việt được bổ sung để phục vụ ôn tập. Lưu ý chính tả đã được chuẩn hóa gọn (như sửa `thể kỷ XX` → `thế kỷ XX`, `co đường` → `con đường`, `giải phóngt` → `giải phóng`, `lý lụận` → `lý luận`, và chuẩn hóa nhãn phương án C ở Chương 2 Câu 3 bị ghi nhầm thành `B.`).
+
+## Bảng đáp án tổng hợp (90 câu)
+
+| STT | ID | Chương - Câu | Đáp án | Nội dung đúng trong tài liệu |
+| :---: | :---: | :---: | :---: | --- |
+| 1 | tthcm-001 | Chương 1 - Câu 1 | **D** | Từ năm 1991 |
+| 2 | tthcm-002 | Chương 1 - Câu 2 | **C** | Tư tưởng của một giai cấp, một dân tộc |
+| 3 | tthcm-003 | Chương 1 - Câu 3 | **C** | Đại hội lần thứ VII |
+| 4 | tthcm-004 | Chương 1 - Câu 4 | **B** | Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta. |
+| 5 | tthcm-005 | Chương 1 - Câu 5 | **B** | Điếu văn của Ban Chấp hành Trung ương Đảng lao động Việt Nam đọc tại lễ truy điệu Chủ tịch Hồ Chí Minh ngày 9/9/1969 |
+| 6 | tthcm-006 | Chương 1 - Câu 6 | **C** | Là hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam và quá trình “hiện thực hóa” hệ thống quan điểm đó trong quá trình phát triển của dân tộc Việt Nam. |
+| 7 | tthcm-007 | Chương 1 - Câu 7 | **D** | Là bộ phận nền tảng, kim chỉ nam cho hành động của Đảng |
+| 8 | tthcm-008 | Chương 1 - Câu 8 | **C** | Cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh là nền tảng tư tưởng và kim chỉ nam cho hành động cách mạng của Đảng ta. |
+| 9 | tthcm-009 | Chương 1 - Câu 9 | **D** | Tất cả các phương án đều đúng |
+| 10 | tthcm-010 | Chương 1 - Câu 10 | **A** | Để có chất lượng và hiệu quả cao trong học tập. |
+| 11 | tthcm-011 | Chương 1 - Câu 11 | **D** | Tất cả các công việc trên. |
+| 12 | tthcm-012 | Chương 1 - Câu 12 | **D** | Cả A, B, C. |
+| 13 | tthcm-013 | Chương 1 - Câu 13 | **B** | Ngày 2 tháng 3 năm 1946 |
+| 14 | tthcm-014 | Chương 1 - Câu 14 | **C** | Tổ chức tổng tuyển cử trong cả nước |
+| 15 | tthcm-015 | Chương 1 - Câu 15 | **D** | Nhà nước do nhân dân lao động làm chủ |
+| 16 | tthcm-016 | Chương 2 - Câu 1 | **D** | Tất cả các phương án đều đúng |
+| 17 | tthcm-017 | Chương 2 - Câu 2 | **B** | Chủ nghĩa yêu nước |
+| 18 | tthcm-018 | Chương 2 - Câu 3 | **D** | Tất cả các phương án đều đúng |
+| 19 | tthcm-019 | Chương 2 - Câu 4 | **C** | Sự tu dưỡng đạo đức cá nhân |
+| 20 | tthcm-020 | Chương 2 - Câu 5 | **B** | Tư tưởng thoát mọi ràng buộc của vòng danh lợi |
+| 21 | tthcm-021 | Chương 2 - Câu 6 | **A** | Chủ nghĩa Mác- Lênin |
+| 22 | tthcm-022 | Chương 2 - Câu 7 | **A** | Tư tưởng “thân dân” |
+| 23 | tthcm-023 | Chương 2 - Câu 8 | **D** | Ngày 5 tháng 6 năm 1911 |
+| 24 | tthcm-024 | Chương 2 - Câu 9 | **D** | Cả A, B, C |
+| 25 | tthcm-025 | Chương 2 - Câu 10 | **B** | Năm 1919 |
+| 26 | tthcm-026 | Chương 2 - Câu 11 | **C** | Năm 1920 |
+| 27 | tthcm-027 | Chương 2 - Câu 12 | **C** | Năm 1920 |
+| 28 | tthcm-028 | Chương 2 - Câu 13 | **B** | Năm 1920 đến năm 1930 |
+| 29 | tthcm-029 | Chương 2 - Câu 14 | **B** | Con đường dẫn tôi đến với chủ nghĩa Lênin |
+| 30 | tthcm-030 | Chương 2 - Câu 15 | **A** | Năm 1925 |
+| 31 | tthcm-031 | Chương 3 - Câu 1 | **D** | Cả A, B, C. |
+| 32 | tthcm-032 | Chương 3 - Câu 2 | **A** | Tuyên ngôn độc lập |
+| 33 | tthcm-033 | Chương 3 - Câu 3 | **B** | Cách mạng vô sản |
+| 34 | tthcm-034 | Chương 3 - Câu 4 | **D** | Cách mạng giải phóng dân tộc ở thuộc địa có khả năng giành được thắng lợi trước cách mạng vô sản ở chính quốc. |
+| 35 | tthcm-035 | Chương 3 - Câu 5 | **B** | Tuyên ngôn độc lập |
+| 36 | tthcm-036 | Chương 3 - Câu 6 | **C** | Thực hiện mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội. |
+| 37 | tthcm-037 | Chương 3 - Câu 7 | **C** | Do địa vị kinh tế, chính trị, xã hội khách quan của giai cấp công nhân |
+| 38 | tthcm-038 | Chương 3 - Câu 8 | **A** | Sở hữu xã hội về tư liệu sản xuất |
+| 39 | tthcm-039 | Chương 3 - Câu 9 | **B** | Con đỉa hai vòi |
+| 40 | tthcm-040 | Chương 3 - Câu 10 | **B** | Làm theo năng lực, hưởng theo lao động |
+| 41 | tthcm-041 | Chương 3 - Câu 11 | **B** | Thực hiện một nền dân chủ triệt để |
+| 42 | tthcm-042 | Chương 3 - Câu 12 | **D** | Trả lời các nhà báo nước ngoài (1/1946). |
+| 43 | tthcm-043 | Chương 3 - Câu 13 | **D** | Con người xã hội chủ nghĩa |
+| 44 | tthcm-044 | Chương 3 - Câu 14 | **B** | Không ngừng cải thiện và nâng cao đời sống của nhân dân lao động. |
+| 45 | tthcm-045 | Chương 3 - Câu 15 | **B** | Con người. |
+| 46 | tthcm-046 | Chương 4 - Câu 1 | **A** | Nguyễn Ái Quốc |
+| 47 | tthcm-047 | Chương 4 - Câu 2 | **C** | Nguyễn Ái Quốc |
+| 48 | tthcm-048 | Chương 4 - Câu 3 | **A** | Vì lợi ích của dân tộc Việt Nam |
+| 49 | tthcm-049 | Chương 4 - Câu 4 | **A** | Có ý nghĩa quyết định hàng đầu |
+| 50 | tthcm-050 | Chương 4 - Câu 5 | **C** | Đảng cầm quyền |
+| 51 | tthcm-051 | Chương 4 - Câu 6 | **D** | Tất cả các phương án đều đúng |
+| 52 | tthcm-052 | Chương 4 - Câu 7 | **D** | Tất cả các phương án đều đúng |
+| 53 | tthcm-053 | Chương 4 - Câu 8 | **D** | Chủ nghĩa Mác-Lênin |
+| 54 | tthcm-054 | Chương 4 - Câu 9 | **C** | Xác định vai trò lãnh đạo của Đảng |
+| 55 | tthcm-055 | Chương 4 - Câu 10 | **C** | Xác định bản chất của Đảng |
+| 56 | tthcm-056 | Chương 4 - Câu 11 | **D** | Tất cả các phương án đều đúng |
+| 57 | tthcm-057 | Chương 4 - Câu 12 | **B** | Chủ nghĩa Mác-Lênin |
+| 58 | tthcm-058 | Chương 4 - Câu 13 | **C** | Di chúc |
+| 59 | tthcm-059 | Chương 4 - Câu 14 | **B** | Nhân dân Việt Nam |
+| 60 | tthcm-060 | Chương 4 - Câu 15 | **D** | Tất cả những căn bệnh trên |
+| 61 | tthcm-061 | Chương 5 - Câu 1 | **C** | Là vấn đề chiến lược |
+| 62 | tthcm-062 | Chương 5 - Câu 2 | **D** | Tất cả các phương án đều đúng |
+| 63 | tthcm-063 | Chương 5 - Câu 3 | **D** | Di chúc |
+| 64 | tthcm-064 | Chương 5 - Câu 4 | **A** | Mặt trận dân tộc thống nhất |
+| 65 | tthcm-065 | Chương 5 - Câu 5 | **D** | Tất cả các phương án đều đúng |
+| 66 | tthcm-066 | Chương 5 - Câu 6 | **A** | Độc lập dân tộc gắn liền với chủ nghĩa xã hội |
+| 67 | tthcm-067 | Chương 5 - Câu 7 | **B** | Độc lập, tự do và quyền bình đẳng giữa các dân tộc |
+| 68 | tthcm-068 | Chương 5 - Câu 8 | **D** | Lao động tất cả các nước đoàn kết lại |
+| 69 | tthcm-069 | Chương 5 - Câu 9 | **C** | Toàn dân tộc |
+| 70 | tthcm-070 | Chương 5 - Câu 10 | **A** | Chánh cương, sách lược vắn tắt |
+| 71 | tthcm-071 | Chương 5 - Câu 11 | **B** | Lời kêu gọi toàn quốc kháng chiến của Hồ Chủ tịch |
+| 72 | tthcm-072 | Chương 5 - Câu 12 | **B** | Lời kêu gọi của Hồ Chí Minh ngày 17/7/1966 |
+| 73 | tthcm-073 | Chương 5 - Câu 13 | **A** | Năm 1930 |
+| 74 | tthcm-074 | Chương 5 - Câu 14 | **B** | Quan điểm tả khuynh của Quốc tế Cộng sản thời kỳ đó |
+| 75 | tthcm-075 | Chương 5 - Câu 15 | **B** | Tham ô, lãng phí, quan liêu |
+| 76 | tthcm-076 | Chương 6 - Câu 1 | **C** | Lòng yêu nước |
+| 77 | tthcm-077 | Chương 6 - Câu 2 | **C** | Là cái gốc, là nền tảng của người cách mạng |
+| 78 | tthcm-078 | Chương 6 - Câu 3 | **D** | Đạo đức cách mạng |
+| 79 | tthcm-079 | Chương 6 - Câu 4 | **D** | Cả 3 mối quan hệ trên |
+| 80 | tthcm-080 | Chương 6 - Câu 5 | **D** | Tất cả các phương án đều đúng |
+| 81 | tthcm-081 | Chương 6 - Câu 6 | **C** | Đạo đức cách mạng |
+| 82 | tthcm-082 | Chương 6 - Câu 7 | **D** | Tất cả các phương án đều đúng |
+| 83 | tthcm-083 | Chương 6 - Câu 8 | **A** | Trung với nước, hiếu với dân; |
+| 84 | tthcm-084 | Chương 6 - Câu 9 | **C** | Thư gửi ủy ban nhân dân các kỳ, tỉnh, huyện và làng. |
+| 85 | tthcm-085 | Chương 6 - Câu 10 | **A** | Nền tảng của người cách mạng |
+| 86 | tthcm-086 | Chương 6 - Câu 11 | **A** | Tạo thành phong trào quần chúng rộng rãi |
+| 87 | tthcm-087 | Chương 6 - Câu 12 | **D** | Thực hiện cả ba chức năng của văn hoá bằng giáo dục |
+| 88 | tthcm-088 | Chương 6 - Câu 13 | **C** | Khoa học - kĩ thuật, chuyên môn nghiệp vụ |
+| 89 | tthcm-089 | Chương 6 - Câu 14 | **C** | Đạo đức |
+| 90 | tthcm-090 | Chương 6 - Câu 15 | **C** | Mọi hoạt động thực tiễn, mọi mối quan hệ xã hội |
+
+## Giải thích và mẹo nhớ chi tiết
 
-## Giải thích và mẹo nhớ
+### Câu 1 (`tthcm-001` — Chương 1, Câu 1)
 
-### Câu 1
+**Câu hỏi:** Thuật ngữ “Tư tưởng Hồ Chí Minh” được Đảng ta chính thức sử dụng bắt đầu từ khi nào?
 
-Quy trình phần mềm là tập hợp hoạt động có tổ chức để xây dựng và bảo trì phần mềm; không phải một ngôn ngữ hay kỹ thuật kiểm thử riêng lẻ.
+**Đáp án đúng:** **D.** Từ năm 1991
 
-Mẹo: Software process → activities + developing + maintaining.
+- **Giải thích:** Tại Đại hội đại biểu toàn quốc lần thứ VII (tháng 6/1991), Đảng Cộng sản Việt Nam lần đầu tiên chính thức sử dụng khái niệm “Tư tưởng Hồ Chí Minh” trong văn kiện chính trị.
+- **Mẹo nhớ:** Chính thức dùng thuật ngữ TTHCM → Đại hội VII năm 1991.
 
-### Câu 2
+### Câu 2 (`tthcm-002` — Chương 1, Câu 2)
 
-Requirements engineering xác định nhu cầu, chức năng và các ràng buộc mà phần mềm phải đáp ứng. Coding là triển khai những yêu cầu đó.
+**Câu hỏi:** Thuật ngữ “Tư tưởng Hồ Chí Minh” được dùng theo nghĩa nào?
 
-Mẹo: What the software must do → Requirements engineering.
+**Đáp án đúng:** **C.** Tư tưởng của một giai cấp, một dân tộc
 
-### Câu 3
+- **Giải thích:** Thuật ngữ “Tư tưởng Hồ Chí Minh” không chỉ là suy nghĩ của một cá nhân đơn lẻ mà là hệ thống quan điểm phản ánh trí tuệ, lợi ích của giai cấp công nhân, nhân dân lao động và toàn thể dân tộc Việt Nam.
+- **Mẹo nhớ:** Nghĩa của thuật ngữ TTHCM → Tư tưởng của một giai cấp, một dân tộc.
 
-Phân tích yêu cầu tạo cơ sở cho bản đặc tả yêu cầu, mô tả điều hệ thống cần thực hiện. Mã thực thi thuộc giai đoạn triển khai.
+### Câu 3 (`tthcm-003` — Chương 1, Câu 3)
 
-Mẹo: Requirements analysis → Requirements specification.
+**Câu hỏi:** "Đảng lấy chủ nghĩa Mác-Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho mọi hành động cách mạng”. Câu nói trên được Đảng ta khẳng định lần đầu tiên tại Đại hội đại biểu toàn quốc lần thứ mấy?
 
-### Câu 4
+**Đáp án đúng:** **C.** Đại hội lần thứ VII
 
-Waterfall tổ chức công việc theo các giai đoạn tuần tự, với khả năng lặp lại hạn chế trong mô hình mô tả ở đề.
+- **Giải thích:** Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội thông qua tại Đại hội VII (1991) lần đầu khẳng định chủ nghĩa Mác-Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng.
+- **Mẹo nhớ:** Nền tảng tư tưởng & kim chỉ nam lần đầu → Đại hội VII.
 
-Mẹo: Sequential phases → Waterfall.
+### Câu 4 (`tthcm-004` — Chương 1, Câu 4)
 
-### Câu 5
+**Câu hỏi:** Tư tưởng Hồ Chí Minh là gì?
 
-Incremental development bàn giao sản phẩm theo các phần tăng trưởng có thể sử dụng được, thay vì đợi một lần bàn giao duy nhất.
+**Đáp án đúng:** **B.** Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta.
 
-Mẹo: Multiple usable releases → Incremental development.
+- **Giải thích:** Khái niệm chuẩn xác nhất nhấn mạnh cả hai vế: “vận dụng” và “phát triển sáng tạo” chủ nghĩa Mác - Lênin vào “điều kiện cụ thể” của nước ta.
+- **Mẹo nhớ:** Nhớ cụm từ khóa đầy đủ: vận dụng VÀ phát triển sáng tạo + điều kiện CỤ THỂ.
 
-### Câu 6
+### Câu 5 (`tthcm-005` — Chương 1, Câu 5)
 
-Các giai đoạn tuần tự của Waterfall khiến thay đổi yêu cầu muộn thường kéo theo việc làm lại nhiều sản phẩm đã hoàn thành. Mô hình vẫn có tài liệu, kiểm thử và kế hoạch.
+**Câu hỏi:** "Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ tịch, người anh hùng dân tộc vĩ đại, và chính Người đã làm rạng rỡ dân tộc ta, nhân dân ta và non sông đất nước ta". Câu nói trên ở trong văn kiện nào?
 
-Mẹo: Waterfall + limitation → late requirement changes.
+**Đáp án đúng:** **B.** Điếu văn của Ban Chấp hành Trung ương Đảng lao động Việt Nam đọc tại lễ truy điệu Chủ tịch Hồ Chí Minh ngày 9/9/1969
 
-### Câu 7
+- **Giải thích:** Đây là đoạn trích nổi tiếng trong Điếu văn của Ban Chấp hành Trung ương Đảng Lao động Việt Nam đọc tại lễ truy điệu Chủ tịch Hồ Chí Minh ngày 9/9/1969 tại Quảng trường Ba Đình.
+- **Mẹo nhớ:** Làm rạng rỡ dân tộc ta → Điếu văn lễ truy điệu 9/9/1969.
 
-Verification kiểm tra sản phẩm có tuân thủ các yêu cầu đã đặc tả hay không. Các lựa chọn còn lại không phải hoạt động kiểm tra sự phù hợp này.
+### Câu 6 (`tthcm-006` — Chương 1, Câu 6)
 
-Mẹo: Specified requirements → Verification.
+**Câu hỏi:** Đối tượng của bộ môn Tư tưởng Hồ Chí Minh?
 
-### Câu 8
+**Đáp án đúng:** **C.** Là hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam và quá trình “hiện thực hóa” hệ thống quan điểm đó trong quá trình phát triển của dân tộc Việt Nam.
 
-Validation xem sản phẩm có giải quyết đúng nhu cầu sử dụng hay không. Cụm building the right product phân biệt với verification là building the product right.
+- **Giải thích:** Đối tượng nghiên cứu của môn học bao gồm cả hệ thống quan điểm toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam và quá trình hiện thực hóa hệ thống quan điểm đó trong thực tiễn phát triển dân tộc.
+- **Mẹo nhớ:** Đối tượng môn học → Hệ thống quan điểm + quá trình hiện thực hóa.
 
-Mẹo: Validation → right product; Verification → product right.
+### Câu 7 (`tthcm-007` — Chương 1, Câu 7)
 
-### Câu 9
+**Câu hỏi:** Tư tưởng Hồ Chí Minh có vị trí như thế nào trong hệ thống tư tưởng của Đảng Cộng sản Việt Nam?
 
-Thiết kế kiến trúc xác định cấu trúc tổng thể, các thành phần cấp cao và quan hệ giữa chúng; không thể tự bảo đảm loại bỏ mọi lỗi.
+**Đáp án đúng:** **D.** Là bộ phận nền tảng, kim chỉ nam cho hành động của Đảng
 
-Mẹo: Architecture → components + relationships.
+- **Giải thích:** Cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh giữ vị trí là nền tảng tư tưởng, kim chỉ nam cho mọi hành động cách mạng của Đảng Cộng sản Việt Nam.
+- **Mẹo nhớ:** Vị trí trong hệ thống tư tưởng Đảng → Nền tảng, kim chỉ nam.
 
-### Câu 10
+### Câu 8 (`tthcm-008` — Chương 1, Câu 8)
 
-Kho quản lý phiên bản lưu lịch sử thay đổi và các phiên bản mã nguồn. Risk matrix dùng cho rủi ro, không quản lý phiên bản code.
+**Câu hỏi:** Vai trò của chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh được Đảng ta xác định như thế nào?
 
-Mẹo: Changes and versions of source code → Version control repository.
+**Đáp án đúng:** **C.** Cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh là nền tảng tư tưởng và kim chỉ nam cho hành động cách mạng của Đảng ta.
 
-### Câu 11
+- **Giải thích:** Đảng xác định cả hai yếu tố hợp thành một thể thống nhất: cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh vừa là nền tảng tư tưởng vừa là kim chỉ nam cho hành động cách mạng.
+- **Mẹo nhớ:** Phải có đủ cả 2 vế: Mác - Lênin + TTHCM và nền tảng tư tưởng + kim chỉ nam.
 
-Unit testing tập trung vào đơn vị nhỏ như hàm hoặc lớp, giúp kiểm tra hành vi của từng đơn vị trước khi xét toàn hệ thống.
+### Câu 9 (`tthcm-009` — Chương 1, Câu 9)
 
-Mẹo: Individual functions/classes → Unit testing.
+**Câu hỏi:** Khi nghiên cứu tư tưởng Hồ Chí Minh, cần quán triệt nguyên tắc và quan điểm phương pháp luận nào sau đây?
 
-### Câu 12
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Integration testing kiểm tra tương tác và giao tiếp giữa các thành phần khi chúng được kết hợp với nhau.
+- **Giải thích:** Phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi quán triệt đồng bộ các nguyên tắc: thống nhất tính đảng và tính khoa học, thống nhất lý luận và thực tiễn, quan điểm lịch sử - cụ thể, quan điểm toàn diện và hệ thống...
+- **Mẹo nhớ:** Nghiên cứu TTHCM → Quán triệt tất cả các nguyên tắc trên.
 
-Mẹo: Interactions among components → Integration testing.
+### Câu 10 (`tthcm-010` — Chương 1, Câu 10)
 
-### Câu 13
+**Câu hỏi:** Ý nghĩa của việc thực hiện phương châm của Hồ Chí Minh về giáo dục: Học đi đôi với hành, lý luận liên hệ với thực tế; học tập kết hợp với lao động; kết hợp gia đình – nhà trường – xã hội là gì?
 
-Bảo trì diễn ra sau bàn giao để sửa lỗi, thích nghi hoặc cải thiện phần mềm. Bảo trì không có nghĩa ngăn mọi thay đổi.
+**Đáp án đúng:** **A.** Để có chất lượng và hiệu quả cao trong học tập.
 
-Mẹo: After delivery + fix/improve → Maintenance.
+- **Giải thích:** Phương châm gắn học với hành, lý luận với thực tiễn và phối hợp ba môi trường giáo dục nhằm mục tiêu trực tiếp là nâng cao chất lượng và hiệu quả thực chất trong học tập.
+- **Mẹo nhớ:** Học đi đôi với hành → Chất lượng và hiệu quả cao.
 
-### Câu 14
+### Câu 11 (`tthcm-011` — Chương 1, Câu 11)
 
-Cho phép người dùng đặt lại mật khẩu là một chức năng hệ thống cung cấp. Các lựa chọn về thời gian đáp ứng và độ sẵn sàng nêu thuộc tính chất lượng.
+**Câu hỏi:** Trong thời gian ở nước ngoài, Nguyễn Tất Thành đã làm những công việc gì?
 
-Mẹo: Functional → hệ thống làm được việc gì.
+**Đáp án đúng:** **D.** Tất cả các công việc trên.
 
-### Câu 15
+- **Giải thích:** Trong hành trình bôn ba tìm đường cứu nước, Nguyễn Tất Thành đã lao động bằng nhiều nghề khác nhau như phụ bếp trên tàu, cào tuyết, đốt lò, làm bánh, thợ ảnh, bán báo... để sống và hòa mình vào giai cấp công nhân quốc tế.
+- **Mẹo nhớ:** Các nghề của Nguyễn Tất Thành ở nước ngoài → Tất cả các công việc trên.
 
-Hỗ trợ 1.000 người dùng đồng thời mô tả năng lực hoặc hiệu năng của hệ thống, không phải một thao tác nghiệp vụ như tạo tài khoản hay tìm kiếm.
+### Câu 12 (`tthcm-012` — Chương 1, Câu 12)
 
-Mẹo: Concurrent users → Non-functional requirement.
+**Câu hỏi:** Hồ Chí Minh đã tiếp thu những yếu tố nào của Phật giáo?
 
-### Câu 16
+**Đáp án đúng:** **D.** Cả A, B, C.
 
-Traceability liên kết yêu cầu với thiết kế, mã và kiểm thử để kiểm tra độ bao phủ và đánh giá ảnh hưởng khi thay đổi. Nó không thay thế kiểm thử.
+- **Giải thích:** Hồ Chí Minh tiếp thu có chọn lọc tinh hoa văn hóa Phật giáo ở lòng thương người, tinh thần từ bi, bác ái, cứu khổ cứu nạn, nếp sống trong sạch, giản dị và khuyên làm điều thiện.
+- **Mẹo nhớ:** Tiếp thu từ Phật giáo → Cả lòng thương người, cứu khổ cứu nạn, từ bi bác ái.
 
-Mẹo: Traceability → links requirements, design, code, tests.
+### Câu 13 (`tthcm-013` — Chương 1, Câu 13)
 
-### Câu 17
+**Câu hỏi:** Quốc hội đầu tiên của nước Việt Nam mới họp phiên đầu tiên vào thời gian nào?
 
-Spiral phát triển theo các vòng lặp có chú trọng xác định và xử lý rủi ro. Chính yếu tố rủi ro lặp lại là dấu hiệu phân biệt trong đề.
+**Đáp án đúng:** **B.** Ngày 2 tháng 3 năm 1946
 
-Mẹo: Risks + repeated cycles → Spiral.
+- **Giải thích:** Sau cuộc Tổng tuyển cử ngày 6/1/1946, Quốc hội khóa I nước Việt Nam Dân chủ Cộng hòa đã họp phiên đầu tiên vào ngày 2/3/1946 tại Nhà hát Lớn Hà Nội.
+- **Mẹo nhớ:** Tổng tuyển cử 6/1/1946 → Quốc hội họp phiên đầu tiên 2/3/1946.
 
-### Câu 18
+### Câu 14 (`tthcm-014` — Chương 1, Câu 14)
 
-V-model liên hệ các hoạt động kiểm thử với các giai đoạn phát triển tương ứng, hỗ trợ lập kế hoạch kiểm thử sớm.
+**Câu hỏi:** Để có một nhà nước hợp pháp, hợp hiến, việc làm đầu tiên của Hồ Chí Minh sau cách mạng tháng Tám năm 1945 là gì?
 
-Mẹo: V-model → development stages đi cùng test planning.
+**Đáp án đúng:** **C.** Tổ chức tổng tuyển cử trong cả nước
 
-### Câu 19
+- **Giải thích:** Ngay trong phiên họp đầu tiên của Chính phủ lâm thời (3/9/1945), Hồ Chí Minh đề nghị tổ chức càng sớm càng hay cuộc Tổng tuyển cử với chế độ phổ thông đầu phiếu để lập nên Quốc hội và Chính phủ hợp hiến.
+- **Mẹo nhớ:** Nhà nước hợp pháp, hợp hiến → Tổ chức tổng tuyển cử.
 
-Defect density là số lỗi trên một đơn vị kích thước phần mềm, ví dụ số lỗi trên một nghìn dòng mã. Chỉ đếm số lỗi chưa thể hiện mật độ nếu không có kích thước.
+### Câu 15 (`tthcm-015` — Chương 1, Câu 15)
 
-Mẹo: Density → defects / software size.
+**Câu hỏi:** Quan điểm cơ bản nhất của chủ tịch Hồ Chí Minh về xây dựng nhà nước cách mạng?
 
-### Câu 20
+**Đáp án đúng:** **D.** Nhà nước do nhân dân lao động làm chủ
 
-Change management giúp thay đổi được ghi nhận, đánh giá và kiểm soát trước khi thực hiện; triển khai không xem xét đi ngược mục tiêu đó.
+- **Giải thích:** Bản chất và quan điểm cốt lõi nhất của Hồ Chí Minh về nhà nước cách mạng là xây dựng một nhà nước dân chủ, của nhân dân, do nhân dân và vì nhân dân, do nhân dân lao động làm chủ.
+- **Mẹo nhớ:** Quan điểm cơ bản nhất về nhà nước → Nhà nước do nhân dân lao động làm chủ.
 
-Mẹo: Evaluated and controlled changes → Change management.
+### Câu 16 (`tthcm-016` — Chương 2, Câu 1)
 
-### Câu 21
+**Câu hỏi:** Cuối thế kỷ XIX – đầu thế kỷ XX, trong xã hội Việt Nam tồn tại mâu thuẫn nào?
 
-Cải tiến quy trình nhằm nâng cao năng lực thực hiện và kết quả thực tế. Tăng giấy tờ không tạo giá trị không phải mục tiêu chính.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Process improvement → capability + outcomes.
+- **Giải thích:** Dưới ách thống trị của thực dân Pháp và phong kiến, xã hội Việt Nam tồn tại nhiều mâu thuẫn đan xen: mâu thuẫn nông dân - địa chủ, công nhân - tư sản và mâu thuẫn chủ yếu giữa toàn thể dân tộc Việt Nam với thực dân Pháp.
+- **Mẹo nhớ:** Mâu thuẫn xã hội VN cuối XIX đầu XX → Tất cả đều đúng.
 
-### Câu 22
+### Câu 17 (`tthcm-017` — Chương 2, Câu 2)
 
-PDCA gồm Plan, Do, Check, Act: lập kế hoạch, thực hiện, kiểm tra và điều chỉnh để tiếp tục cải tiến.
+**Câu hỏi:** Truyền thống quý báu nhất của dân tộc Việt Nam được Hồ Chí Minh kế thừa và phát triển là gì?
 
-Mẹo: Continuous improvement → PDCA.
+**Đáp án đúng:** **B.** Chủ nghĩa yêu nước
 
-### Câu 23
+- **Giải thích:** Chủ nghĩa yêu nước truyền thống là giá trị đứng đầu bảng giá trị văn hóa tinh thần của dân tộc Việt Nam, là động lực cốt lõi thôi thúc Nguyễn Tất Thành ra đi tìm đường cứu nước.
+- **Mẹo nhớ:** Truyền thống quý báu nhất → Chủ nghĩa yêu nước.
 
-Check đo lường, xem xét kết quả so với mục tiêu. Thực hiện kế hoạch thuộc bước Do, còn điều chỉnh thuộc Act.
+### Câu 18 (`tthcm-018` — Chương 2, Câu 3)
 
-Mẹo: Check → measuring results against objectives.
+**Câu hỏi:** Nguồn gốc hình thành tư tưởng Hồ Chí Minh.
 
-### Câu 24
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Process baseline là mốc đo lường hiệu suất hiện tại, làm cơ sở so sánh khi đánh giá sự thay đổi hoặc cải tiến.
+- **Giải thích:** Tư tưởng Hồ Chí Minh hình thành từ sự kết hợp giữa giá trị truyền thống tốt đẹp của dân tộc, tinh hoa văn hóa nhân loại (đỉnh cao là chủ nghĩa Mác - Lênin) và nhân tố chủ quan (phẩm chất, năng lực) của Hồ Chí Minh.
+- **Mẹo nhớ:** Nguồn gốc hình thành TTHCM → Gồm cả truyền thống, tinh hoa nhân loại, nhân tố chủ quan.
 
-Mẹo: Baseline → mốc ban đầu để so sánh.
+### Câu 19 (`tthcm-019` — Chương 2, Câu 4)
 
-### Câu 25
+**Câu hỏi:** Theo Hồ Chí Minh, ưu điểm lớn nhất của học thuyết Khổng Tử là gì?
 
-Defect escape mô tả lỗi không được phát hiện ở giai đoạn dự kiến và lọt sang giai đoạn sau hoặc môi trường vận hành.
+**Đáp án đúng:** **C.** Sự tu dưỡng đạo đức cá nhân
 
-Mẹo: Escape → lỗi lọt qua sang later phase/production.
+- **Giải thích:** Khi đánh giá các học thuyết lớn, Hồ Chí Minh từng nhận xét: “Học thuyết của Khổng Tử có ưu điểm của nó là sự tu dưỡng đạo đức cá nhân”.
+- **Mẹo nhớ:** Ưu điểm lớn nhất của Khổng Tử → Sự tu dưỡng đạo đức cá nhân.
 
-### Câu 26
+### Câu 20 (`tthcm-020` — Chương 2, Câu 5)
 
-Trong các mức trưởng thành CMMI, Level 4 là Quantitatively Managed, nhấn mạnh quản lý hiệu suất bằng định lượng và phương pháp thống kê.
+**Câu hỏi:** Hồ Chí Minh đã kế thừa và phát triển tư tưởng nào của Lão giáo?
 
-Mẹo: Statistical/quantitative management → Level 4.
+**Đáp án đúng:** **B.** Tư tưởng thoát mọi ràng buộc của vòng danh lợi
 
-### Câu 27
+- **Giải thích:** Hồ Chí Minh tiếp thu tư tưởng Lão giáo về lối sống hòa hợp với thiên nhiên, thanh bạch, không màng danh lợi, thoát khỏi sự ràng buộc của vòng danh lợi.
+- **Mẹo nhớ:** Lão giáo → Thoát khỏi ràng buộc vòng danh lợi.
 
-CMMI appraisal đánh giá việc áp dụng các thực hành của mô hình, xác định điểm mạnh và khoảng thiếu để cải tiến. Nó không bảo đảm sản phẩm không có lỗi.
+### Câu 21 (`tthcm-021` — Chương 2, Câu 6)
 
-Mẹo: Appraisal → evaluate practices + strengths/gaps.
+**Câu hỏi:** Trong những tiền đề lý luận sau đây, tiền đề nào quyết định bước phát triển mới về chất trong tư tưởng Hồ Chí Minh?
 
-### Câu 28
+**Đáp án đúng:** **A.** Chủ nghĩa Mác- Lênin
 
-Quản lý yêu cầu bao gồm theo dõi thay đổi và duy trì khả năng truy vết, giúp các bên biết tác động của yêu cầu mới hoặc được sửa.
+- **Giải thích:** Chủ nghĩa Mác - Lênin là cơ sở thế giới quan và phương pháp luận khoa học, giữ vai trò quyết định bước chuyển biến về chất trong tư tưởng Hồ Chí Minh từ chủ nghĩa yêu nước đến chủ nghĩa cộng sản.
+- **Mẹo nhớ:** Quyết định bước phát triển mới về chất → Chủ nghĩa Mác - Lênin.
 
-Mẹo: Requirements management → changes + traceability.
+### Câu 22 (`tthcm-022` — Chương 2, Câu 7)
 
-### Câu 29
+**Câu hỏi:** Tư tưởng nào của cụ Nguyễn Sinh Sắc có ảnh hưởng quyết định đến tư tưởng xây dựng một nhà nước của dân, do dân, vì dân của Hồ Chí Minh?
 
-Process asset là tài sản quy trình có thể tái sử dụng như mẫu biểu, hướng dẫn hoặc checklist của tổ chức; không chỉ là thiết bị vật lý.
+**Đáp án đúng:** **A.** Tư tưởng “thân dân”
 
-Mẹo: Process asset → reusable template/guideline/checklist.
+- **Giải thích:** Cụ Phó bảng Nguyễn Sinh Sắc thường dạy con tư tưởng “thân dân”, coi trọng dân, thương yêu dân chúng, tạo nền tảng cho quan điểm “lấy dân làm gốc” của Hồ Chí Minh sau này.
+- **Mẹo nhớ:** Ảnh hưởng từ cụ Nguyễn Sinh Sắc → Tư tưởng “thân dân”.
 
-### Câu 30
+### Câu 23 (`tthcm-023` — Chương 2, Câu 8)
 
-Xem tài liệu là đích đến thay vì công cụ cải thiện hiệu suất là lỗi triển khai CMMI. Các lựa chọn còn lại hỗ trợ quản lý và cải tiến thực chất.
+**Câu hỏi:** Nguyễn Tất Thành ra nước ngoài tìm đường cứu nước vào thời gian nào?
 
-Mẹo: Common mistake → documentation as the goal.
+**Đáp án đúng:** **D.** Ngày 5 tháng 6 năm 1911
 
-### Câu 31
+- **Giải thích:** Ngày 5/6/1911, từ Bến cảng Nhà Rồng (Sài Gòn), Nguyễn Tất Thành với tên Văn Ba lên tàu Amiral Latouche-Tréville ra đi tìm đường cứu nước.
+- **Mẹo nhớ:** Bến cảng Nhà Rồng → Ngày 5/6/1911.
 
-Sprint Planning làm rõ lý do Sprint có giá trị, công việc sẽ làm và cách thực hiện. Nó không thay thế Product Backlog.
+### Câu 24 (`tthcm-024` — Chương 2, Câu 9)
 
-Mẹo: Sprint Planning → why, what, how.
+**Câu hỏi:** Theo Hồ Chí Minh, việc học phải được tiến hành như thế nào?
 
-### Câu 32
+**Đáp án đúng:** **D.** Cả A, B, C
 
-Sprint Review kiểm tra kết quả Sprint với các bên liên quan và xác định điều chỉnh tiếp theo, gồm điều chỉnh Product Backlog.
+- **Giải thích:** Hồ Chí Minh nêu tấm gương tự học suốt đời: học ở trường, học trong sách vở, học lẫn nhau và học nhân dân; học mọi lúc, mọi nơi.
+- **Mẹo nhớ:** Quan điểm về việc học → Học suốt đời, mọi người, tự học (Cả A, B, C).
 
-Mẹo: Sprint Review → inspect outcome + adapt backlog.
+### Câu 25 (`tthcm-025` — Chương 2, Câu 10)
 
-### Câu 33
+**Câu hỏi:** Nguyễn Ái Quốc gửi bản yêu sách của nhân dân An Nam tới hội nghị Véc- xây vào năm nào?
 
-Cam kết gắn với Product Backlog là Product Goal. Sprint Goal gắn với Sprint Backlog; Definition of Done gắn với Increment.
+**Đáp án đúng:** **B.** Năm 1919
 
-Mẹo: Product Backlog → Product Goal.
+- **Giải thích:** Tháng 6/1919, thay mặt những người Việt Nam yêu nước tại Pháp, Nguyễn Ái Quốc gửi Bản yêu sách 8 điểm của nhân dân An Nam tới Hội nghị Véc-xây (Versailles).
+- **Mẹo nhớ:** Yêu sách 8 điểm gửi Hội nghị Véc-xây → Năm 1919.
 
-### Câu 34
+### Câu 26 (`tthcm-026` — Chương 2, Câu 11)
 
-Definition of Done là cam kết về trạng thái chất lượng cần đạt để công việc trở thành một phần của Increment.
+**Câu hỏi:** Nguyễn Ái Quốc đọc luận cương của Lênin về vấn đề dân tộc và thuộc địa vào năm nào?
 
-Mẹo: Increment → Definition of Done.
+**Đáp án đúng:** **C.** Năm 1920
 
-### Câu 35
+- **Giải thích:** Tháng 7/1920, Nguyễn Ái Quốc đọc “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của V.I. Lênin đăng trên báo L’Humanité.
+- **Mẹo nhớ:** Đọc Luận cương của Lênin → Tháng 7/1920.
 
-Công việc chưa đạt Definition of Done không được tính là một phần của Increment. Không được coi là hoàn thành chỉ vì đã hết Sprint.
+### Câu 27 (`tthcm-027` — Chương 2, Câu 12)
 
-Mẹo: Not Done → not part of Increment.
+**Câu hỏi:** Bác Hồ tham gia sáng lập Đảng Cộng sản Pháp và trở thành người Cộng sản Việt Nam đầu tiên năm nào?
 
-### Câu 36
+**Đáp án đúng:** **C.** Năm 1920
 
-Theo Scrum, chỉ Product Owner có quyền hủy Sprint. Việc hủy có thể xảy ra nếu Sprint Goal trở nên lỗi thời.
+- **Giải thích:** Tháng 12/1920, tại Đại hội Tua (Tours), Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản Việt Nam đầu tiên.
+- **Mẹo nhớ:** Sáng lập ĐCS Pháp (Đại hội Tua) → Tháng 12/1920.
 
-Mẹo: Cancel a Sprint → Product Owner.
+### Câu 28 (`tthcm-028` — Chương 2, Câu 13)
 
-### Câu 37
+**Câu hỏi:** Thời kỳ hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam được tính từ:
 
-Scrum Team có đầy đủ kỹ năng cần thiết để tạo giá trị và tự quản lý cách tổ chức công việc; không bắt buộc có nhóm kiểm thử tách riêng.
+**Đáp án đúng:** **B.** Năm 1920 đến năm 1930
 
-Mẹo: Scrum Team → cross-functional + self-managing.
+- **Giải thích:** Giai đoạn 1920 – 1930 là thời kỳ Nguyễn Ái Quốc hoạt động lý luận và thực tiễn sôi nổi ở Pháp, Liên Xô, Trung Quốc, Thái Lan và soạn thảo Cương lĩnh chính trị đầu tiên của Đảng, hình thành cơ bản tư tưởng về cách mạng Việt Nam.
+- **Mẹo nhớ:** 1911-1920 tìm đường; 1920-1930 hình thành cơ bản; 1930-1941 vượt thử thách; 1941-1969 phát triển hoàn thiện.
 
-### Câu 38
+### Câu 29 (`tthcm-029` — Chương 2, Câu 14)
 
-Increment là bước tiến cụ thể hướng tới Product Goal và phải đạt Definition of Done. Một danh sách ý tưởng hay biên bản họp không đáp ứng điều này.
+**Câu hỏi:** “Luận cương của Lênin làm cho tôi rất phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: Hỡi đồng bào bị đoạ đầy đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta”. Câu trên được trích dẫn từ tác phẩm nào của Nguyễn Ái Quốc?
 
-Mẹo: Increment → concrete step + Product Goal + Done.
+**Đáp án đúng:** **B.** Con đường dẫn tôi đến với chủ nghĩa Lênin
 
-### Câu 39
+- **Giải thích:** Đoạn hồi ký xúc động này nằm trong bài viết “Con đường dẫn tôi đến với chủ nghĩa Lênin” của Chủ tịch Hồ Chí Minh viết vào tháng 4/1960.
+- **Mẹo nhớ:** Vui mừng phát khóc khi đọc Luận cương → Con đường dẫn tôi đến với chủ nghĩa Lênin.
 
-Sprint Review là dịp Scrum Team và các bên liên quan cùng xem kết quả, thảo luận tiến độ sản phẩm và bước tiếp theo. Daily Scrum tập trung vào Developers.
+### Câu 30 (`tthcm-030` — Chương 2, Câu 15)
 
-Mẹo: Stakeholders + product progress → Sprint Review.
+**Câu hỏi:** Tác phẩm “Bản án chế độ thực dân Pháp” của Bác Hồ được viết năm nào?
 
-### Câu 40
+**Đáp án đúng:** **A.** Năm 1925
 
-Sprint mới bắt đầu ngay sau khi Sprint trước kết thúc, tạo nhịp phát triển liên tục; không có khoảng nghỉ hai tuần bắt buộc.
+- **Giải thích:** Tác phẩm “Bản án chế độ thực dân Pháp” (Le Procès de la colonisation française) được Nguyễn Ái Quốc hoàn thành và xuất bản lần đầu bằng tiếng Pháp tại Paris năm 1925.
+- **Mẹo nhớ:** Bản án chế độ thực dân Pháp → 1925 (Đường Kách mệnh → 1927).
 
-Mẹo: New Sprint → immediately after previous Sprint.
+### Câu 31 (`tthcm-031` — Chương 3, Câu 1)
 
-### Câu 41
+**Câu hỏi:** Phương hướng vận dụng và phát triển tư tưởng Hồ Chí Minh trong sự nghiệp đổi mới là:
 
-CMMI viết tắt của Capability Maturity Model Integration, một mô hình giúp tổ chức đánh giá và cải thiện năng lực thực hiện.
+**Đáp án đúng:** **D.** Cả A, B, C.
 
-Mẹo: Nhớ bốn chữ: Capability → Maturity → Model → Integration.
+- **Giải thích:** Vận dụng tư tưởng Hồ Chí Minh trong công cuộc đổi mới đòi hỏi phải kết hợp nắm vững quan điểm thực tiễn, vận dụng sáng tạo và giải quyết đúng đắn các vấn đề mới của thực tiễn.
+- **Mẹo nhớ:** Phương hướng vận dụng TTHCM → Cả A, B, C.
 
-Nguồn: CMMI, câu 1 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 32 (`tthcm-032` — Chương 3, Câu 2)
 
-### Câu 42
+**Câu hỏi:** “Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do”. Câu trên của Hồ Chí Minh được trích trong văn kiện nào?
 
-CMMI hướng tới cải thiện cách tổ chức thực hiện công việc và kết quả đo được, chẳng hạn chất lượng hoặc khả năng dự đoán tiến độ.
+**Đáp án đúng:** **A.** Tuyên ngôn độc lập
 
-Mẹo: CMMI → cải tiến quy trình và hiệu suất tổ chức.
+- **Giải thích:** Đây là câu mở đầu nổi tiếng trong bản Tuyên ngôn Độc lập ngày 2/9/1945, do Chủ tịch Hồ Chí Minh suy rộng từ quyền con người lên quyền dân tộc.
+- **Mẹo nhớ:** Sinh ra bình đẳng, quyền sống, sung sướng, tự do → Tuyên ngôn độc lập.
 
-Nguồn: CMMI, câu 2 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 33 (`tthcm-033` — Chương 3, Câu 3)
 
-### Câu 43
+**Câu hỏi:** Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành được thắng lợi phải đi theo con đường nào?
 
-Cách phân mức trưởng thành truyền thống được hỏi ở đây có năm mức từ 1 đến 5. Tài liệu CMMI hiện hành còn mô tả Maturity Level 0 (Incomplete), nên cần chú ý chữ traditional trong câu hỏi.
+**Đáp án đúng:** **B.** Cách mạng vô sản
 
-Mẹo: Traditional staged → 1 đến 5.
+- **Giải thích:** Sau khi khảo nghiệm các con đường cứu nước trước đó và tiếp thu chủ nghĩa Mác - Lênin, Hồ Chí Minh khẳng định: “Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản”.
+- **Mẹo nhớ:** Con đường cách mạng giải phóng dân tộc → Cách mạng vô sản.
 
-Nguồn: CMMI, câu 3 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 34 (`tthcm-034` — Chương 3, Câu 4)
 
-### Câu 44
+**Câu hỏi:** Mối quan hệ giữa cách mạng ở các nước thuộc địa và cách mạng ở chính quốc theo quan điểm của Hồ Chí Minh.
 
-Level 1 (Initial) mô tả quy trình thiếu ổn định, khó dự đoán và thường xử lý khi vấn đề đã phát sinh.
+**Đáp án đúng:** **D.** Cách mạng giải phóng dân tộc ở thuộc địa có khả năng giành được thắng lợi trước cách mạng vô sản ở chính quốc.
 
-Mẹo: Unpredictable và reactive → Level 1.
+- **Giải thích:** Đây là luận điểm sáng tạo nổi bật của Hồ Chí Minh: cách mạng giải phóng dân tộc ở thuộc địa có tính chủ động, không phụ thuộc thụ động vào chính quốc mà có khả năng giành thắng lợi trước và tác động trở lại chính quốc.
+- **Mẹo nhớ:** Luận điểm sáng tạo của HCM → Thuộc địa có khả năng thắng lợi TRƯỚC chính quốc.
 
-Nguồn: CMMI, câu 4 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 35 (`tthcm-035` — Chương 3, Câu 5)
 
-### Câu 45
+**Câu hỏi:** “Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy”. Đoạn văn trên trích từ bài viết nào của Hồ Chí Minh:
 
-Level 2 (Managed) tập trung lập kế hoạch, theo dõi và kiểm soát công việc ở cấp dự án. Chuẩn hóa quy trình toàn tổ chức là dấu hiệu của Level 3.
+**Đáp án đúng:** **B.** Tuyên ngôn độc lập
 
-Mẹo: Project level → 2; organization-wide → 3.
+- **Giải thích:** Đây là lời thề độc lập thiêng liêng nằm ở đoạn kết bản Tuyên ngôn Độc lập (2/9/1945).
+- **Mẹo nhớ:** Đem tất cả tinh thần và lực lượng... giữ vững quyền tự do, độc lập ấy → Tuyên ngôn độc lập.
 
-Nguồn: CMMI, câu 5 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 36 (`tthcm-036` — Chương 3, Câu 6)
 
-### Câu 46
+**Câu hỏi:** Kiên trì con đường Chủ tịch Hồ Chí Minh đã lựa chọn nghĩa là:
 
-Level 3 (Defined) sử dụng chuẩn quy trình cấp tổ chức. Từng dự án có thể điều chỉnh chuẩn đó theo quy tắc và nhu cầu của mình.
+**Đáp án đúng:** **C.** Thực hiện mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.
 
-Mẹo: Standardized across projects → Level 3.
+- **Giải thích:** Sợi chỉ đỏ xuyên suốt con đường cách mạng mà Hồ Chí Minh lựa chọn và Đảng ta kiên trì thực hiện là: Độc lập dân tộc gắn liền với chủ nghĩa xã hội.
+- **Mẹo nhớ:** Con đường HCM lựa chọn → Độc lập dân tộc gắn liền với CNXH.
 
-Nguồn: CMMI, câu 6 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 37 (`tthcm-037` — Chương 3, Câu 7)
 
-### Câu 47
+**Câu hỏi:** Theo Hồ Chí Minh, vai trò lãnh đạo của giai cấp công nhân trong cách mạng Việt Nam do yếu tố nào quy định?
 
-Level 5 (Optimizing) tập trung cải tiến liên tục để nâng hiệu suất và thích ứng với thay đổi. Level 4 nhấn mạnh quản lý bằng định lượng.
+**Đáp án đúng:** **C.** Do địa vị kinh tế, chính trị, xã hội khách quan của giai cấp công nhân
 
-Mẹo: 4 = định lượng; 5 = tối ưu liên tục.
+- **Giải thích:** Vai trò lãnh đạo của giai cấp công nhân không phải do số lượng đông đảo hay ý muốn chủ quan, mà được quy định khách quan bởi địa vị kinh tế - chính trị - xã hội tiên tiến của họ (đại diện cho phương thức sản xuất tiên tiến).
+- **Mẹo nhớ:** Vai trò lãnh đạo GCCN → Địa vị kinh tế, chính trị, xã hội khách quan.
 
-Nguồn: CMMI, câu 8 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 38 (`tthcm-038` — Chương 3, Câu 8)
 
-### Câu 48
+**Câu hỏi:** Theo Hồ Chí Minh, đặc trưng kinh tế nổi bật nhất của Chủ nghĩa xã hội là gì?
 
-Configuration Management giữ tính toàn vẹn của sản phẩm công việc bằng cách nhận diện các hạng mục, quản lý phiên bản và kiểm soát thay đổi.
+**Đáp án đúng:** **A.** Sở hữu xã hội về tư liệu sản xuất
 
-Mẹo: Integrity + version/change control → Configuration Management.
+- **Giải thích:** Về mặt kinh tế, chế độ xã hội chủ nghĩa dựa trên nền tảng của chế độ sở hữu xã hội (công hữu) về các tư liệu sản xuất chủ yếu, nhằm xóa bỏ chế độ người bóc lột người.
+- **Mẹo nhớ:** Đặc trưng kinh tế nổi bật nhất của CNXH → Sở hữu xã hội về tư liệu sản xuất.
 
-Nguồn: CMMI, câu 10 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 39 (`tthcm-039` — Chương 3, Câu 9)
 
-### Câu 49
+**Câu hỏi:** Hồ Chí Minh đã dùng hình tượng nào dưới đây để chỉ chủ nghĩa tư bản?
 
-Risk Management xác định và đánh giá vấn đề có thể xảy ra, rồi lên cách ứng phó trước khi chúng trở thành sự cố.
+**Đáp án đúng:** **B.** Con đỉa hai vòi
 
-Mẹo: Potential problems before they occur → Risk Management.
+- **Giải thích:** Trong tác phẩm “Bản án chế độ thực dân Pháp”, Hồ Chí Minh ví chủ nghĩa đế quốc tư bản như “một con đỉa có một cái vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào giai cấp vô sản ở thuộc địa”.
+- **Mẹo nhớ:** Hình tượng chỉ chủ nghĩa tư bản / đế quốc → Con đỉa hai vòi.
 
-Nguồn: CMMI, câu 11 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 40 (`tthcm-040` — Chương 3, Câu 10)
 
-### Câu 50
+**Câu hỏi:** Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?
 
-PPQA đánh giá khách quan cả quy trình và sản phẩm công việc theo chuẩn áp dụng, giúp phát hiện điểm không phù hợp cần xử lý.
+**Đáp án đúng:** **B.** Làm theo năng lực, hưởng theo lao động
 
-Mẹo: Objectively evaluate processes and work products → PPQA.
+- **Giải thích:** Ở giai đoạn chủ nghĩa xã hội, nguyên tắc phân phối chủ yếu là làm theo năng lực, hưởng theo lao động (làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng; làm theo năng lực hưởng theo nhu cầu là ở giai đoạn cộng sản chủ nghĩa).
+- **Mẹo nhớ:** Phân phối trong CNXH → Làm theo năng lực, hưởng theo lao động.
 
-Nguồn: CMMI, câu 12 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 41 (`tthcm-041` — Chương 3, Câu 11)
 
-### Câu 51
+**Câu hỏi:** Theo tư tưởng Hồ Chí Minh, đặc trưng nổi bật nhất về chính trị của chủ nghĩa xã hội là gì?
 
-Verification đối chiếu sản phẩm với đặc tả. Validation xác nhận sản phẩm phù hợp với nhu cầu và mục đích sử dụng thực tế.
+**Đáp án đúng:** **B.** Thực hiện một nền dân chủ triệt để
 
-Mẹo: Verification → đúng đặc tả; Validation → đúng nhu cầu sử dụng.
+- **Giải thích:** Về chính trị, xã hội xã hội chủ nghĩa thực hiện một nền dân chủ triệt để — mọi quyền lực thuộc về nhân dân, nhân dân là người chủ thực sự của xã hội.
+- **Mẹo nhớ:** Đặc trưng chính trị nổi bật nhất của CNXH → Thực hiện một nền dân chủ triệt để.
 
-Nguồn: CMMI, câu 13 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 42 (`tthcm-042` — Chương 3, Câu 12)
 
-### Câu 52
+**Câu hỏi:** “… Tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành”. Câu nói trên của Chủ tịch Hồ Chí Minh được dẫn từ tác phẩm nào của Người dưới đây?
 
-ITIL là tên viết tắt có nguồn gốc từ Information Technology Infrastructure Library. Đây là tên khung hướng dẫn quản lý dịch vụ CNTT.
+**Đáp án đúng:** **D.** Trả lời các nhà báo nước ngoài (1/1946).
 
-Mẹo: ITIL có chữ Infrastructure Library ở cuối.
+- **Giải thích:** Câu nói nổi tiếng thể hiện lý tưởng suốt đời của Người được trích từ bài trả lời phỏng vấn các nhà báo nước ngoài ngày 21/1/1946.
+- **Mẹo nhớ:** Ham muốn tột bậc → Trả lời các nhà báo nước ngoài (1/1946).
 
-Nguồn: ITIL, câu 16 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 43 (`tthcm-043` — Chương 3, Câu 13)
 
-### Câu 53
+**Câu hỏi:** Theo Hồ Chí Minh, muốn xây dựng chủ nghĩa xã hội trước hết cần có cái gì?
 
-ITIL cung cấp hướng dẫn thực hành để quản lý, cung cấp và cải tiến dịch vụ CNTT. Nó không phải phương pháp lập trình.
+**Đáp án đúng:** **D.** Con người xã hội chủ nghĩa
 
-Mẹo: ITIL → thực hành quản lý dịch vụ CNTT.
+- **Giải thích:** Hồ Chí Minh từng nhấn mạnh: “Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa”.
+- **Mẹo nhớ:** Muốn xây dựng CNXH trước hết cần → Con người xã hội chủ nghĩa.
 
-Nguồn: ITIL, câu 17 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 44 (`tthcm-044` — Chương 3, Câu 14)
 
-### Câu 54
+**Câu hỏi:** Theo Hồ Chí Minh, mục tiêu tổng quát của chủ nghĩa xã hội là gì?
 
-ITSM là Information Technology Service Management, tức quản lý dịch vụ công nghệ thông tin. ITIL là một khung hướng dẫn áp dụng trong ITSM.
+**Đáp án đúng:** **B.** Không ngừng cải thiện và nâng cao đời sống của nhân dân lao động.
 
-Mẹo: ITSM → Service Management; ITIL → khung hướng dẫn.
+- **Giải thích:** Mục tiêu cao nhất, tổng quát nhất của chủ nghĩa xã hội trong tư tưởng Hồ Chí Minh là không ngừng cải thiện và nâng cao đời sống vật chất và tinh thần của nhân dân lao động.
+- **Mẹo nhớ:** Mục tiêu tổng quát CNXH → Nâng cao đời sống nhân dân lao động.
 
-Nguồn: ITIL, câu 18 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 45 (`tthcm-045` — Chương 3, Câu 15)
 
-### Câu 55
+**Câu hỏi:** Theo Hồ Chí Minh, động lực quyết định nhất của chủ nghĩa xã hội là gì?
 
-Service Value System mô tả cách các thành phần và hoạt động phối hợp để tạo giá trị thông qua dịch vụ.
+**Đáp án đúng:** **B.** Con người.
 
-Mẹo: Các thành phần phối hợp tạo giá trị → SVS.
+- **Giải thích:** Trong các động lực xây dựng chủ nghĩa xã hội, Hồ Chí Minh coi con người (nhân dân lao động với tinh thần làm chủ) là động lực quan trọng và quyết định nhất.
+- **Mẹo nhớ:** Động lực quyết định nhất của CNXH → Con người.
 
-Nguồn: ITIL, câu 19 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 46 (`tthcm-046` — Chương 4, Câu 1)
 
-### Câu 56
+**Câu hỏi:** Ai soạn thảo “Chánh cương vắn tắt”, “sách lược vắn tắt”, “chương trình, điều lệ vắn tắt của Đảng”?
 
-ITIL 4 có bảy nguyên tắc định hướng. Đừng nhầm với bốn chiều của quản lý dịch vụ.
+**Đáp án đúng:** **A.** Nguyễn Ái Quốc
 
-Mẹo: 7 guiding principles; 4 dimensions.
+- **Giải thích:** Tại Hội nghị thành lập Đảng đầu năm 1930, Nguyễn Ái Quốc đã trực tiếp soạn thảo các văn kiện hợp thành Cương lĩnh chính trị đầu tiên của Đảng (Chánh cương vắn tắt, Sách lược vắn tắt, Chương trình tóm tắt, Điều lệ vắn tắt).
+- **Mẹo nhớ:** Soạn thảo Chánh cương, Sách lược vắn tắt → Nguyễn Ái Quốc.
 
-Nguồn: ITIL, câu 20 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 47 (`tthcm-047` — Chương 4, Câu 2)
 
-### Câu 57
+**Câu hỏi:** Ai chủ trì hội nghị hợp nhất 3 tổ chức cộng sản của nước ta?
 
-Focus on value hướng quyết định về giá trị mà công việc mang lại cho khách hàng và các bên liên quan.
+**Đáp án đúng:** **C.** Nguyễn Ái Quốc
 
-Mẹo: Guiding principle → Focus on value.
+- **Giải thích:** Với tư cách là phái viên của Quốc tế Cộng sản, Nguyễn Ái Quốc đã triệu tập và chủ trì Hội nghị hợp nhất các tổ chức cộng sản tại Cửu Long (Hương Cảng, Trung Quốc) đầu năm 1930.
+- **Mẹo nhớ:** Chủ trì hội nghị hợp nhất 1930 → Nguyễn Ái Quốc.
 
-Nguồn: ITIL, câu 21 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 48 (`tthcm-048` — Chương 4, Câu 3)
 
-### Câu 58
+**Câu hỏi:** Đảng cộng sản Việt Nam, do Hồ Chí Minh sáng lập và lãnh đạo, hoạt động vì lợi ích của ai?
 
-Incident Management ưu tiên khôi phục dịch vụ sớm nhất có thể, đôi khi bằng cách xử lý tạm thời. Ví dụ, người dùng mất quyền truy cập email thì ưu tiên khôi phục truy cập.
+**Đáp án đúng:** **A.** Vì lợi ích của dân tộc Việt Nam
 
-Mẹo: Incident → khôi phục ngay; Problem → tìm nguyên nhân.
+- **Giải thích:** Hồ Chí Minh khẳng định Đảng Cộng sản Việt Nam không có lợi ích nào khác ngoài lợi ích của Tổ quốc và của nhân dân, hoạt động vì lợi ích của dân tộc Việt Nam (theo phương án đánh dấu * trong bộ đề).
+- **Mẹo nhớ:** Đảng hoạt động vì lợi ích của ai → Vì lợi ích của dân tộc Việt Nam.
 
-Nguồn: ITIL, câu 22 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 49 (`tthcm-049` — Chương 4, Câu 4)
 
-### Câu 59
+**Câu hỏi:** Đảng lãnh đạo là nhân tố có ý nghĩa thế nào đối với thắng lợi cách mạng nước ta?
 
-Problem Management xác định và quản lý nguyên nhân của các sự cố để giảm khả năng tái diễn hoặc giảm tác động của chúng.
+**Đáp án đúng:** **A.** Có ý nghĩa quyết định hàng đầu
 
-Mẹo: Underlying causes → Problem Management.
+- **Giải thích:** Hồ Chí Minh khẳng định cách mạng muốn thắng lợi trước hết phải có Đảng cách mệnh; sự lãnh đạo của Đảng là nhân tố có ý nghĩa quyết định hàng đầu đưa cách mạng đến thành công.
+- **Mẹo nhớ:** Vai trò sự lãnh đạo của Đảng → Có ý nghĩa quyết định hàng đầu.
 
-Nguồn: ITIL, câu 23 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 50 (`tthcm-050` — Chương 4, Câu 5)
 
-### Câu 60
+**Câu hỏi:** Trong các thuật ngữ chỉ vai trò Đảng lãnh đạo xã hội mà chủ tịch Hồ Chí Minh thường dùng sau đây thì thuật ngữ nào phản ánh rõ nhất, chính xác nhất vai trò lãnh đạo của đảng?
 
-Change Enablement giúp tăng khả năng thay đổi thành công bằng cách đánh giá rủi ro, phê duyệt phù hợp và quản lý lịch thay đổi.
+**Đáp án đúng:** **C.** Đảng cầm quyền
 
-Mẹo: Assess risk + authorize changes → Change Enablement.
+- **Giải thích:** Thuật ngữ “Đảng cầm quyền” được Hồ Chí Minh sử dụng phổ biến (nhất là trong Di chúc: “Đảng ta là một Đảng cầm quyền”) nhằm chỉ rõ vị thế và trách nhiệm lãnh đạo Nhà nước và toàn xã hội của Đảng.
+- **Mẹo nhớ:** Thuật ngữ chuẩn xác nhất → Đảng cầm quyền.
 
-Nguồn: ITIL, câu 24 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 51 (`tthcm-051` — Chương 4, Câu 6)
 
-### Câu 61
+**Câu hỏi:** Trong tư tưởng Hồ Chí Minh, là người lãnh đạo, Đảng phải có những phẩm chất gì?
 
-SLA là thỏa thuận được ghi lại giữa nhà cung cấp và khách hàng về dịch vụ và mức dịch vụ kỳ vọng, ví dụ thời gian phản hồi.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: SLA → thỏa thuận mức dịch vụ.
+- **Giải thích:** Đảng vừa phải có tư cách, đạo đức, năng lực lãnh đạo vừa phải gắn bó mật thiết với nhân dân, biết lắng nghe, học hỏi và chịu sự kiểm soát của nhân dân để dân tin, dân phục, dân theo.
+- **Mẹo nhớ:** Phẩm chất của Đảng lãnh đạo → Tất cả các phương án đều đúng.
 
-Nguồn: ITIL, câu 25 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 52 (`tthcm-052` — Chương 4, Câu 7)
 
-### Câu 62
+**Câu hỏi:** Quan điểm của Hồ Chí Minh: “Đảng ta vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân” được hiểu như thế nào?
 
-Service Desk là điểm liên hệ để người dùng trao đổi với nhà cung cấp dịch vụ, chẳng hạn báo sự cố hoặc gửi yêu cầu hỗ trợ.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Point of contact with users → Service Desk.
+- **Giải thích:** “Người đầy tớ thật trung thành của nhân dân” có nghĩa là hết lòng phụng sự nhân dân, việc gì có lợi cho dân thì hết sức làm, việc có hại thì hết sức tránh, lo trước thiên hạ, vui sau thiên hạ.
+- **Mẹo nhớ:** Vừa là người lãnh đạo vừa là người đầy tớ → Tất cả các phương án đều đúng.
 
-Nguồn: ITIL, câu 26 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 53 (`tthcm-053` — Chương 4, Câu 8)
 
-### Câu 63
+**Câu hỏi:** Theo Hồ Chí Minh, nền tảng tư tưởng của Đảng cộng sản Việt Nam là:
 
-Continual Improvement giúp dịch vụ và thực hành liên tục được đánh giá, điều chỉnh để theo kịp nhu cầu kinh doanh.
+**Đáp án đúng:** **D.** Chủ nghĩa Mác-Lênin
 
-Mẹo: Changing business needs → Continual Improvement.
+- **Giải thích:** Trong các tác phẩm của mình (như Đường Kách mệnh), Hồ Chí Minh khẳng định Đảng muốn vững thì phải lấy chủ nghĩa Mác - Lênin làm cốt, làm nền tảng tư tưởng.
+- **Mẹo nhớ:** Nền tảng tư tưởng của Đảng theo HCM → Chủ nghĩa Mác - Lênin.
 
-Nguồn: ITIL, câu 27 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 54 (`tthcm-054` — Chương 4, Câu 9)
 
-### Câu 64
+**Câu hỏi:** Trong tư tưởng Hồ Chí Minh, luận điểm: “Sự lãnh đạo của Đảng là nhân tố hàng đầu đưa cách mạng nước ta đến thắng lợi”, là để:
 
-Organizations and People là một chiều của ITIL 4, cùng với thông tin và công nghệ, đối tác và nhà cung cấp, dòng giá trị và quy trình.
+**Đáp án đúng:** **C.** Xác định vai trò lãnh đạo của Đảng
 
-Mẹo: Four dimensions → Organizations and People.
+- **Giải thích:** Luận điểm trên khẳng định tính tất yếu lịch sử và vai trò lãnh đạo không thể thay thế của Đảng Cộng sản Việt Nam đối với thắng lợi của cách mạng.
+- **Mẹo nhớ:** Nhân tố hàng đầu đưa CM đến thắng lợi → Xác định VAI TRÒ lãnh đạo.
 
-Nguồn: ITIL, câu 28 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 55 (`tthcm-055` — Chương 4, Câu 10)
 
-### Câu 65
+**Câu hỏi:** Luận điểm “Đảng cộng sản là đảng của giai cấp công nhân, của nhân dân lao động và của cả dân tộc”, là nhằm:
 
-Incident Management xử lý gián đoạn để dịch vụ hoạt động lại; Problem Management tìm nguyên nhân để hạn chế sự cố tái diễn hoặc giảm tác động.
+**Đáp án đúng:** **C.** Xác định bản chất của Đảng
 
-Mẹo: Incident = khôi phục; Problem = xử lý nguyên nhân.
+- **Giải thích:** Luận điểm này làm rõ bản chất giai cấp công nhân đồng thời mang tính nhân dân và tính dân tộc sâu sắc của Đảng Cộng sản Việt Nam.
+- **Mẹo nhớ:** Đảng của ai? → Xác định BẢN CHẤT của Đảng.
 
-Nguồn: ITIL, câu 30 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 56 (`tthcm-056` — Chương 4, Câu 11)
 
-### Câu 66
+**Câu hỏi:** Theo Hồ Chí Minh, Đảng lãnh đạo Nhà nước bằng phương thức nào?
 
-Theo cách gọi gốc trong đề, COBIT là Control Objectives for Information and Related Technologies. Trong tài liệu COBIT 2019, ISACA sử dụng COBIT như tên của khung.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Câu hỏi có originally → chọn tên đầy đủ lịch sử.
+- **Giải thích:** Đảng lãnh đạo Nhà nước thông qua: đề ra đường lối, chủ trương, chính sách lớn; thông qua tổ chức đảng và đảng viên công tác trong bộ máy nhà nước; và qua công tác kiểm tra, giám sát việc thực hiện.
+- **Mẹo nhớ:** Phương thức Đảng lãnh đạo Nhà nước → Tất cả (đường lối + tổ chức/đảng viên + kiểm tra).
 
-Nguồn: COBIT, câu 31 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 57 (`tthcm-057` — Chương 4, Câu 12)
 
-### Câu 67
+**Câu hỏi:** “Đảng muốn vững, phải có chủ nghĩa làm cốt, trong Đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam”. Chủ nghĩa mà Hồ Chí Minh nói ở đây là chủ nghĩa gì?
 
-COBIT là khung giúp doanh nghiệp quản trị và quản lý thông tin, công nghệ để hỗ trợ mục tiêu kinh doanh.
+**Đáp án đúng:** **B.** Chủ nghĩa Mác-Lênin
 
-Mẹo: Enterprise governance and management of I&T → COBIT.
+- **Giải thích:** Đoạn trích từ tác phẩm “Đường Kách mệnh” (1927), ngay sau đó Người viết tiếp: “Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin” (chủ nghĩa Mác-Lênin).
+- **Mẹo nhớ:** Đảng muốn vững phải có chủ nghĩa làm cốt → Chủ nghĩa Mác - Lênin.
 
-Nguồn: COBIT, câu 32 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 58 (`tthcm-058` — Chương 4, Câu 13)
 
-### Câu 68
+**Câu hỏi:** “Đảng ta là một Đảng cầm quyền, các đồng chí từ chi bộ đến trung ương phải giữ gìn sự đoàn kết nhất trí trong Đảng như giữ gìn con ngươi của mắt mình”. Câu trên trích từ tác phẩm nào của Hồ Chí Minh?
 
-ISACA là tổ chức phát triển và duy trì COBIT. IEEE, ISO và ACM không phải đáp án của câu này.
+**Đáp án đúng:** **C.** Di chúc
 
-Mẹo: COBIT ↔ ISACA.
+- **Giải thích:** Đây là lời căn dặn tâm huyết về xây dựng Đảng và giữ gìn sự đoàn kết trong Đảng nằm ở phần đầu bản Di chúc của Chủ tịch Hồ Chí Minh.
+- **Mẹo nhớ:** Giữ gìn đoàn kết như con ngươi của mắt mình → Di chúc.
 
-Nguồn: COBIT, câu 33 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 59 (`tthcm-059` — Chương 4, Câu 14)
 
-### Câu 69
+**Câu hỏi:** Theo tư tưởng Hồ Chí Minh, trong xã hội ta lực lượng nào có quyền lực cao nhất?
 
-Mô hình lõi COBIT 2019 có 40 mục tiêu quản trị và quản lý. Con số 37 thường gắn với các quy trình của COBIT 5.
+**Đáp án đúng:** **B.** Nhân dân Việt Nam
 
-Mẹo: COBIT 2019 → 40 objectives.
+- **Giải thích:** Hồ Chí Minh khẳng định: “Nước ta là nước dân chủ. Bao nhiêu lợi ích đều vì dân. Bao nhiêu quyền hạn đều của dân”. Do đó nhân dân là chủ thể quyền lực tối cao.
+- **Mẹo nhớ:** Quyền lực cao nhất thuộc về → Nhân dân Việt Nam.
 
-Nguồn: COBIT, câu 34 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 60 (`tthcm-060` — Chương 4, Câu 15)
 
-### Câu 70
+**Câu hỏi:** Theo Hồ Chí Minh, muốn xây dựng nhà nước trong sạch vững mạnh, cần chống những căn bệnh nào?
 
-EDM là miền quản trị: đánh giá nhu cầu và lựa chọn, định hướng thực hiện, rồi giám sát kết quả. Bốn miền còn lại thuộc quản lý.
+**Đáp án đúng:** **D.** Tất cả những căn bệnh trên
 
-Mẹo: Governance → EDM (Evaluate, Direct and Monitor).
+- **Giải thích:** Để xây dựng nhà nước trong sạch, vững mạnh, Hồ Chí Minh chỉ rõ phải kiên quyết đấu tranh chống mọi tiêu cực: đặc quyền đặc lợi, tham ô lãng phí quan liêu, tư túng chia rẽ kiêu ngạo.
+- **Mẹo nhớ:** Chống tiêu cực trong nhà nước → Tất cả những căn bệnh trên.
 
-Nguồn: COBIT, câu 36 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 61 (`tthcm-061` — Chương 5, Câu 1)
 
-### Câu 71
+**Câu hỏi:** Theo Hồ Chí Minh, đại đoàn kết dân tộc có ý nghĩa thế nào trong sự nghiệp cách mạng?
 
-APO bao gồm các mục tiêu về định hướng và tổ chức quản lý CNTT, trong đó có việc gắn chiến lược CNTT với mục tiêu doanh nghiệp.
+**Đáp án đúng:** **C.** Là vấn đề chiến lược
 
-Mẹo: Align strategy → APO.
+- **Giải thích:** Hồ Chí Minh khẳng định đại đoàn kết toàn dân tộc không phải là thủ đoạn chính trị nhất thời hay sách lược tạm bợ, mà là vấn đề có ý nghĩa chiến lược, quyết định thành công của cách mạng.
+- **Mẹo nhớ:** Ý nghĩa đại đoàn kết dân tộc → Vấn đề chiến lược (không phải sách lược).
 
-Nguồn: COBIT, câu 37 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 62 (`tthcm-062` — Chương 5, Câu 2)
 
-### Câu 72
+**Câu hỏi:** “Sông to, biển rộng thì bao nhiêu nước cũng chứa được, vì độ lượng nó sâu. Cái chén nhỏ, cái đĩa cạn, thì một chút nước đã tràn đầy, vì độ lượng nó hẹp nhỏ. Người mà tự kiêu, tự mãn, cũng như cái chén, cái đĩa cạn”. Câu trên của Bác Hồ ngụ ý gì?
 
-BAI bao gồm việc xây dựng hoặc mua sắm giải pháp thông tin và công nghệ rồi đưa giải pháp vào sử dụng.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Build, Acquire and Implement → BAI.
+- **Giải thích:** Hình ảnh so sánh sinh động của Bác nhằm phê bình thói tự kiêu, tự mãn, hẹp hòi ích kỷ và giáo dục tinh thần khoan dung, độ lượng để đoàn kết rộng rãi mọi người.
+- **Mẹo nhớ:** Sông to biển rộng vs chén nhỏ đĩa cạn → Tất cả các phương án đều đúng.
 
-Nguồn: COBIT, câu 38 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 63 (`tthcm-063` — Chương 5, Câu 3)
 
-### Câu 73
+**Câu hỏi:** "Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân ta. Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình". Câu viết trên ở trong tác phẩm nào của Hồ Chí Minh?
 
-DSS tập trung vào vận hành, cung cấp và hỗ trợ dịch vụ CNTT, bao gồm xử lý sự cố và yêu cầu dịch vụ.
+**Đáp án đúng:** **D.** Di chúc
 
-Mẹo: Deliver, Service and Support → DSS.
+- **Giải thích:** Câu viết này nằm trong phần nói về Đảng ở bản Di chúc lịch sử của Chủ tịch Hồ Chí Minh (1965–1969).
+- **Mẹo nhớ:** Đoàn kết là truyền thống cực kỳ quý báu... con ngươi của mắt mình → Di chúc.
 
-Nguồn: COBIT, câu 39 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 64 (`tthcm-064` — Chương 5, Câu 4)
 
-### Câu 74
+**Câu hỏi:** Hình thức tổ chức của khối đại đoàn kết dân tộc là gì?
 
-MEA là Monitor, Evaluate and Assess: theo dõi, đánh giá và thẩm định hiệu suất, kiểm soát và tuân thủ.
+**Đáp án đúng:** **A.** Mặt trận dân tộc thống nhất
 
-Mẹo: MEA → Monitor, Evaluate, Assess.
+- **Giải thích:** Khối đại đoàn kết toàn dân tộc chỉ trở thành lực lượng to lớn có sức mạnh khi được tập hợp, tổ chức chặt chẽ trong Mặt trận dân tộc thống nhất dưới sự lãnh đạo của Đảng.
+- **Mẹo nhớ:** Hình thức tổ chức đại đoàn kết → Mặt trận dân tộc thống nhất.
 
-Nguồn: COBIT, câu 40 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 65 (`tthcm-065` — Chương 5, Câu 5)
 
-### Câu 75
+**Câu hỏi:** Theo Hồ Chí Minh, chúng ta cần đoàn kết với những đối tượng quốc tế nào?
 
-Quản trị giúp hoạt động thông tin và công nghệ đi cùng mục tiêu doanh nghiệp và tạo giá trị; quản trị rủi ro không đồng nghĩa loại bỏ hoàn toàn rủi ro.
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Governance outcome → enterprise objectives + value.
+- **Giải thích:** Lực lượng đoàn kết quốc tế theo tư tưởng Hồ Chí Minh bao gồm cả ba dòng thác/lực lượng lớn: phong trào cộng sản và công nhân quốc tế, phong trào giải phóng dân tộc, và các lực lượng yêu chuộng hòa bình, dân chủ, tiến bộ trên thế giới.
+- **Mẹo nhớ:** Đối tượng đoàn kết quốc tế → Tất cả 3 lực lượng trên.
 
-Nguồn: COBIT, câu 41 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 66 (`tthcm-066` — Chương 5, Câu 6)
 
-### Câu 76
+**Câu hỏi:** Đối với Phong trào cộng sản và công nhân quốc tế, Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?
 
-Cơ cấu tổ chức là một thành phần của hệ thống quản trị COBIT: nó xác định trách nhiệm và quyền ra quyết định.
+**Đáp án đúng:** **A.** Độc lập dân tộc gắn liền với chủ nghĩa xã hội
 
-Mẹo: Governance system component → organizational structures.
+- **Giải thích:** Đối với phong trào cộng sản và công nhân quốc tế, Hồ Chí Minh giương cao ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội, kết hợp nhuần nhuyễn chủ nghĩa yêu nước với chủ nghĩa quốc tế vô sản.
+- **Mẹo nhớ:** Với phong trào CS & CN quốc tế → Độc lập dân tộc gắn liền với CNXH.
 
-Nguồn: COBIT, câu 42 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 67 (`tthcm-067` — Chương 5, Câu 7)
 
-### Câu 77
+**Câu hỏi:** Đối với các dân tộc trên thế giới, Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?
 
-Quản lý rủi ro CNTT gồm nhận diện, đánh giá và xử lý rủi ro liên quan đến thông tin và công nghệ, để chúng nằm trong mức chấp nhận được.
+**Đáp án đúng:** **B.** Độc lập, tự do và quyền bình đẳng giữa các dân tộc
 
-Mẹo: Risk management → identify, assess, manage.
+- **Giải thích:** Đối với các dân tộc trên thế giới (nhất là các dân tộc bị áp bức), Hồ Chí Minh giương cao ngọn cờ độc lập, tự do và quyền bình đẳng giữa các dân tộc.
+- **Mẹo nhớ:** Với các dân tộc trên thế giới → Độc lập, tự do và quyền bình đẳng giữa các dân tộc.
 
-Nguồn: COBIT, câu 43 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 68 (`tthcm-068` — Chương 5, Câu 8)
 
-### Câu 78
+**Câu hỏi:** Trong những khẩu hiệu tập hợp lực lượng dưới đây, khẩu hiệu nào do Hồ Chí Minh nêu lên?
 
-MEA là miền phù hợp khi theo dõi và đánh giá việc tuân thủ chính sách hoặc quy định; trong COBIT 2019, MEA03 tập trung vào yêu cầu bên ngoài.
+**Đáp án đúng:** **D.** Lao động tất cả các nước đoàn kết lại
 
-Mẹo: Compliance assessment → MEA.
+- **Giải thích:** Theo giáo trình và bộ câu hỏi chuẩn (đánh dấu *D), khẩu hiệu thể hiện sự mở rộng đoàn kết với mọi người lao động trên thế giới do Hồ Chí Minh nêu lên là “Lao động tất cả các nước đoàn kết lại”. (C. Mác - Ăngghen nêu câu B, V.I. Lênin nêu câu C).
+- **Mẹo nhớ:** Mác: Vô sản liên hiệp lại; Lênin: Vô sản & dân tộc bị áp bức; HCM → Lao động tất cả các nước đoàn kết lại.
 
-Nguồn: COBIT, câu 44 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 69 (`tthcm-069` — Chương 5, Câu 9)
 
-### Câu 79
+**Câu hỏi:** Theo Hồ Chí Minh, lực lượng giải phóng dân tộc gồm những thành phần giai cấp nào trong xã hội?
 
-COBIT tập trung quản trị và quản lý thông tin, công nghệ ở cấp doanh nghiệp; ITIL tập trung thực hành quản lý dịch vụ CNTT. Hai khung có thể bổ trợ nhau.
+**Đáp án đúng:** **C.** Toàn dân tộc
 
-Mẹo: COBIT → governance; ITIL → service management.
+- **Giải thích:** Cách mạng giải phóng dân tộc là sự nghiệp chung của toàn dân tộc, tập hợp mọi giai cấp, tầng lớp, cá nhân yêu nước không phân biệt dân tộc, tôn giáo, đảng phái, trên nền tảng liên minh công - nông.
+- **Mẹo nhớ:** Lực lượng giải phóng dân tộc → Toàn dân tộc.
 
-Nguồn: COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậm trong Word.
+### Câu 70 (`tthcm-070` — Chương 5, Câu 10)
 
-### Câu 80
+**Câu hỏi:** Câu “chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới một xã hội cộng sản” trích từ văn kiện nào?
 
-COBIT 2019 tập trung vào quản trị và quản lý thông tin cùng công nghệ (enterprise I&T) trên phạm vi toàn doanh nghiệp, định hướng tạo ra giá trị kinh doanh.
+**Đáp án đúng:** **A.** Chánh cương, sách lược vắn tắt
 
-Mẹo: Scope of COBIT 2019 → Governance and management of enterprise I&T.
+- **Giải thích:** Đây là phương hướng chiến lược xác định con đường cách mạng Việt Nam ngay trong Chánh cương vắn tắt, Sách lược vắn tắt của Đảng (tháng 2/1930).
+- **Mẹo nhớ:** Tư sản dân quyền + thổ địa CM → xã hội cộng sản → Chánh cương, sách lược vắn tắt.
 
-Nguồn: COBIT 2019, câu 3 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 71 (`tthcm-071` — Chương 5, Câu 11)
 
-### Câu 81
+**Câu hỏi:** “Hỡi đồng bào yêu quý! Giờ quyết định vận mệnh của dân tộc đã đến. Toàn quốc đồng bào hãy đứng dậy, đem sức ta mà giải phóng cho ta”. Lời kêu gọi trên được trích từ văn kiện nào?
 
-Mục tiêu quản trị (governance objective) trong COBIT 2019 là kết quả dự kiến (intended outcome) mà các hoạt động quản trị của tổ chức hướng tới.
+**Đáp án đúng:** **B.** Lời kêu gọi toàn quốc kháng chiến của Hồ Chủ tịch
 
-Mẹo: Governance objective → An intended outcome of governance activities.
+- **Giải thích:** Đáp án được đánh dấu * trong bộ đề gốc là B (Lời kêu gọi toàn quốc kháng chiến của Hồ Chủ tịch). Lưu ý đối chiếu sử liệu: trong lịch sử văn kiện gốc câu “đem sức ta mà tự giải phóng cho ta” nằm trong Thư kêu gọi Tổng khởi nghĩa (8/1945), nhưng khi làm bài theo bộ đề này giữ nguyên phương án *B.
+- **Mẹo nhớ:** Đáp án chuẩn theo dấu * của bộ hỏi đáp → Lời kêu gọi toàn quốc kháng chiến (B).
 
-Nguồn: COBIT 2019, câu 9 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 72 (`tthcm-072` — Chương 5, Câu 12)
 
-### Câu 82
+**Câu hỏi:** "Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa..., song nhân dân Việt Nam quyết không sợ? Không có gì quý hơn độc lập tự do. Đến ngày thắng lợi nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn". Câu nói trên của Chủ tịch Hồ Chí Minh vào thời gian nào?
 
-Trong COBIT 2019, thành phần Quy trình (Processes) mô tả tập hợp các thực hành và hoạt động có tổ chức nhằm đạt được các mục tiêu quản trị và quản lý.
+**Đáp án đúng:** **B.** Lời kêu gọi của Hồ Chí Minh ngày 17/7/1966
 
-Mẹo: Organized activities to achieve objectives → Processes.
+- **Giải thích:** Chân lý bất hủ “Không có gì quý hơn độc lập tự do” được Chủ tịch Hồ Chí Minh nêu ra trong Lời kêu gọi chống Mỹ cứu nước ngày 17/7/1966.
+- **Mẹo nhớ:** Không có gì quý hơn độc lập tự do → Lời kêu gọi 17/7/1966.
 
-Nguồn: COBIT 2019, câu 10 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 73 (`tthcm-073` — Chương 5, Câu 13)
 
-### Câu 83
+**Câu hỏi:** “Cương lĩnh đầu tiên của Đảng” do Bác Hồ khởi thảo vào năm nào?
 
-Các yếu tố thiết kế (design factors) giúp doanh nghiệp tùy biến (tailor) hệ thống quản trị sao cho phù hợp nhất với bối cảnh, chiến lược, hồ sơ rủi ro và quy mô thực tế.
+**Đáp án đúng:** **A.** Năm 1930
 
-Mẹo: Design factors → Tailor the governance system to their context.
+- **Giải thích:** Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam do Nguyễn Ái Quốc khởi thảo và được thông qua tại Hội nghị thành lập Đảng đầu năm 1930.
+- **Mẹo nhớ:** Cương lĩnh đầu tiên của Đảng → Năm 1930.
 
-Nguồn: COBIT 2019, câu 11 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 74 (`tthcm-074` — Chương 5, Câu 14)
 
-### Câu 84
+**Câu hỏi:** Thử thách mà Hồ Chí Minh phải vượt qua trong giai đoạn 1930 – 1945 là thử thách gì?
 
-Chuỗi mục tiêu (Goals Cascade) chuyển dịch nhu cầu kinh doanh (business needs) thành các mục tiêu gắn kết (alignment goals) và mục tiêu quản trị/quản lý (governance/management objectives).
+**Đáp án đúng:** **B.** Quan điểm tả khuynh của Quốc tế Cộng sản thời kỳ đó
 
-Mẹo: Goals Cascade connects → Business needs to alignment and governance/management objectives.
+- **Giải thích:** Trong giai đoạn 1930 – 1941/1945, thử thách lớn về mặt tư tưởng - đường lối mà Hồ Chí Minh phải kiên trì vượt qua là khuynh hướng “tả khuynh”, giáo điều của Quốc tế Cộng sản lúc bấy giờ chưa đánh giá đúng vai trò vấn đề dân tộc ở thuộc địa.
+- **Mẹo nhớ:** Thử thách giai đoạn 1930-1945 → Quan điểm tả khuynh của Quốc tế Cộng sản.
 
-Nguồn: COBIT 2019, câu 12 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 75 (`tthcm-075` — Chương 5, Câu 15)
 
-### Câu 85
+**Câu hỏi:** Những căn bệnh nào trong bộ máy nhà nước mà Hồ Chí Minh gọi là "giặc nội xâm"?
 
-Đánh giá quy trình theo COBIT 2019 (thang 0-5 dựa trên mô hình CMMI) dùng để đo lường năng lực và độ trưởng thành (capability and maturity) của các quy trình I&T.
+**Đáp án đúng:** **B.** Tham ô, lãng phí, quan liêu
 
-Mẹo: COBIT performance management → Measure capability and maturity.
+- **Giải thích:** Hồ Chí Minh gọi ba căn bệnh tham ô, lãng phí, quan liêu là “giặc nội xâm”, “giặc ở trong lòng”, thậm chí còn nguy hiểm hơn cả giặc ngoại xâm vì nó phá hoại từ bên trong.
+- **Mẹo nhớ:** Giặc nội xâm → Tham ô, lãng phí, quan liêu.
 
-Nguồn: COBIT 2019, câu 13 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 76 (`tthcm-076` — Chương 6, Câu 1)
 
-### Câu 86
+**Câu hỏi:** Hồ Chí Minh đánh giá cao nhất yếu tố nào trong giá trị văn hóa dân tộc?
 
-Quản trị (Governance - EDM) đánh giá, định hướng và giám sát; Quản lý (Management - PBRM: APO, BAI, DSS, MEA) lập kế hoạch, xây dựng, vận hành và theo dõi hoạt động.
+**Đáp án đúng:** **C.** Lòng yêu nước
 
-Mẹo: Governance vs Management → Governance evaluates, directs, monitors; management plans, builds, runs, monitors.
+- **Giải thích:** Trong các giá trị văn hóa tinh thần truyền thống của dân tộc, lòng yêu nước nồng nàn luôn được Hồ Chí Minh đánh giá ở vị trí hàng đầu.
+- **Mẹo nhớ:** Đánh giá cao nhất trong giá trị văn hóa dân tộc → Lòng yêu nước.
 
-Nguồn: COBIT 2019, câu 14 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 77 (`tthcm-077` — Chương 6, Câu 2)
 
-### Câu 87
+**Câu hỏi:** Trong tư tưởng Hồ Chí Minh, đạo đức cách mạng có vai trò gì?
 
-Mục tiêu hàng đầu của quản trị và chuyển giao lợi ích (EDM02) là tạo ra giá trị từ thông tin và công nghệ (Value from I&T) phục vụ mục tiêu doanh nghiệp.
+**Đáp án đúng:** **C.** Là cái gốc, là nền tảng của người cách mạng
 
-Mẹo: Benefits delivery outcome → Value from I&T.
+- **Giải thích:** Hồ Chí Minh luôn coi đạo đức là “cái gốc”, là “nền tảng” của người cách mạng: “Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức...”.
+- **Mẹo nhớ:** Vai trò đạo đức cách mạng → Là cái gốc, là nền tảng.
 
-Nguồn: COBIT 2019, câu 15 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 78 (`tthcm-078` — Chương 6, Câu 3)
 
-### Câu 88
+**Câu hỏi:** “Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”. Câu trên trích từ tác phẩm nào của Hồ Chí Minh?
 
-Nguyên tắc Dynamic governance system yêu cầu hệ thống quản trị phải linh hoạt điều chỉnh khi có sự thay đổi về chiến lược hoặc các yếu tố thiết kế.
+**Đáp án đúng:** **D.** Đạo đức cách mạng
 
-Mẹo: Adapts to changes in strategy/context → Dynamic governance system.
+- **Giải thích:** Đây là đoạn văn mở đầu bất hủ trong tác phẩm “Đạo đức cách mạng” (1958) của Chủ tịch Hồ Chí Minh (bút danh Trần Lực).
+- **Mẹo nhớ:** Sông có nguồn, cây có gốc → Tác phẩm Đạo đức cách mạng.
 
-Nguồn: COBIT 2019, câu 16 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 79 (`tthcm-079` — Chương 6, Câu 4)
 
-### Câu 89
+**Câu hỏi:** Theo Hồ Chí Minh, đạo đức con người được thể hiện ở mối quan hệ nào?
 
-Truy cập trái phép vào dữ liệu khách hàng (unauthorized access to customer data) là sự cố an ninh nghiêm trọng đòi hỏi ứng phó vận hành và đánh giá quản trị rủi ro.
+**Đáp án đúng:** **D.** Cả 3 mối quan hệ trên
 
-Mẹo: Security incident example → Unauthorized access to customer data.
+- **Giải thích:** Đạo đức con người theo Hồ Chí Minh thể hiện toàn diện trong cả ba mối quan hệ: đối với mình (không tự kiêu tự đại, luôn tự sửa mình), đối với người (yêu thương, tôn trọng, chân thành) và đối với việc (tận tụy, có trách nhiệm).
+- **Mẹo nhớ:** Đạo đức thể hiện ở mối quan hệ → Với mình, với người, với việc (Cả 3).
 
-Nguồn: COBIT 2019, câu 17 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 80 (`tthcm-080` — Chương 6, Câu 5)
 
-### Câu 90
+**Câu hỏi:** Theo Hồ Chí Minh, chữ “người” nghĩa là gì?
 
-Cơ cấu tổ chức rõ ràng phân định rành mạch thẩm quyền ra quyết định và trách nhiệm giải trình đối với các kết quả (clarifies responsibility for decisions and outcomes).
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Organizational structures benefit → It clarifies responsibility for decisions and outcomes.
+- **Giải thích:** Trong Di chúc và quan niệm nhân văn của Hồ Chí Minh, chữ “người” mang nghĩa rộng lớn bao gồm cả gia đình, anh em, bạn bè, đồng bào cả nước và rộng ra là cả loài người.
+- **Mẹo nhớ:** Chữ “người” theo HCM → Nghĩa hẹp đến rộng (gia đình, đồng bào, loài người).
 
-Nguồn: COBIT 2019, câu 18 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 81 (`tthcm-081` — Chương 6, Câu 6)
 
-### Câu 91
+**Câu hỏi:** “Việc gì có lợi cho dân, ta phải hết sức làm; việc gì có hại cho dân, ta phải hết sức tránh”. Câu trên trích từ tác phẩm nào của Bác Hồ?
 
-DSS02 trong COBIT 2019 là Managed Service Requests and Incidents, chuyên trách tiếp nhận và xử lý nhanh chóng các yêu cầu dịch vụ và sự cố vận hành.
+**Đáp án đúng:** **C.** Đạo đức cách mạng
 
-Mẹo: COBIT DSS02 → Managed service requests and incidents.
+- **Giải thích:** Theo đáp án đánh dấu * của bộ đề gốc là C (Đạo đức cách mạng). Cần phân biệt với câu 9 cùng chương có thêm vế “Chúng ta phải yêu dân, kính dân thì dân mới yêu ta, kính ta” chọn phương án Thư gửi ủy ban nhân dân.
+- **Mẹo nhớ:** Câu 6 (ngắn hơn, không có câu yêu dân kính dân) theo dấu * bộ đề → C. Đạo đức cách mạng.
 
-Nguồn: COBIT 2019, câu 19 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 82 (`tthcm-082` — Chương 6, Câu 7)
 
-### Câu 92
+**Câu hỏi:** Phương hướng vận dụng và phát triển tư tưởng Hồ Chí Minh trong sự nghiệp đổi mới là:
 
-Goals Cascade giúp gắn kết tốt hơn giữa các mục tiêu thông tin - công nghệ và mục tiêu chiến lược của doanh nghiệp (Better alignment of I&T with enterprise goals).
+**Đáp án đúng:** **D.** Tất cả các phương án đều đúng
 
-Mẹo: Goals Cascade primary benefit → Better alignment of I&T with enterprise goals.
+- **Giải thích:** Để vận dụng và phát triển tư tưởng Hồ Chí Minh hiệu quả trong sự nghiệp đổi mới cần nắm vững quan điểm thực tiễn, vận dụng sáng tạo và giải quyết kịp thời các vấn đề thực tiễn đặt ra.
+- **Mẹo nhớ:** Phương hướng vận dụng TTHCM → Tất cả các phương án đều đúng.
 
-Nguồn: COBIT 2019, câu 20 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 83 (`tthcm-083` — Chương 6, Câu 8)
 
-### Câu 93
+**Câu hỏi:** Phẩm chất nào dưới đây là phẩm chất trung tâm của đạo đức cách mạng trong tư tưởng đạo đức của Hồ Chí Minh?
 
-Tên chính thức bằng tiếng Anh của tổ chức là International Organization for Standardization. ISO là tên gọi ngắn gọn phổ quát (từ tiếng Hy Lạp isos).
+**Đáp án đúng:** **A.** Trung với nước, hiếu với dân;
 
-Mẹo: ISO English name → International Organization for Standardization.
+- **Giải thích:** “Trung với nước, hiếu với dân” là phẩm chất đạo đức bao trùm, quan trọng nhất và chi phối các phẩm chất đạo đức cách mạng khác.
+- **Mẹo nhớ:** Phẩm chất trung tâm / bao trùm nhất → Trung với nước, hiếu với dân.
 
-Nguồn: ISO Standards, câu 21 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 84 (`tthcm-084` — Chương 6, Câu 9)
 
-### Câu 94
+**Câu hỏi:** "Việc gì lợi cho dân, ta phải hết sức làm. Việc gì hại đến dân, ta phải hết sức tránh. Chúng ta phải yêu dân, kính dân thì dân mới yêu ta, kính ta" Những câu trên trích từ bài viết nào của Hồ Chí Minh?
 
-ISO 9001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý Chất lượng (Quality Management System - QMS).
+**Đáp án đúng:** **C.** Thư gửi ủy ban nhân dân các kỳ, tỉnh, huyện và làng.
 
-Mẹo: ISO 9001 → Quality management systems.
+- **Giải thích:** Đoạn trích nguyên văn này nằm trong “Thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng” ngày 17/10/1945 của Chủ tịch Hồ Chí Minh.
+- **Mẹo nhớ:** Có thêm “yêu dân, kính dân thì dân mới yêu ta, kính ta” → Thư gửi UBND các kỳ, tỉnh, huyện và làng.
 
-Nguồn: ISO Standards, câu 22 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 85 (`tthcm-085` — Chương 6, Câu 10)
 
-### Câu 95
+**Câu hỏi:** Theo Hồ Chí Minh, vai trò của đạo đức được xác định là:
 
-Trọng tâm của ISO 9001 là nâng cao sự hài lòng của khách hàng (customer satisfaction) và duy trì cải tiến liên tục (continual improvement) trong hoạt động.
+**Đáp án đúng:** **A.** Nền tảng của người cách mạng
 
-Mẹo: ISO 9001 core objectives → Customer satisfaction and continual improvement.
+- **Giải thích:** Trong quan điểm của Hồ Chí Minh, đạo đức cách mạng là cái gốc, là nền tảng vững chắc của người cách mạng.
+- **Mẹo nhớ:** Vai trò đạo đức → Nền tảng của người cách mạng.
 
-Nguồn: ISO Standards, câu 23 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 86 (`tthcm-086` — Chương 6, Câu 11)
 
-### Câu 96
+**Câu hỏi:** Để xây dựng những phẩm chất đạo đức tốt đẹp và chống lại những cái vô đạo đức có kết quả, theo quan điểm của Hồ Chí Minh phải:
 
-Chu trình Plan-Do-Check-Act (PDCA) kết hợp cùng tư duy dựa trên rủi ro là nền tảng vận hành của các hệ thống quản lý theo tiêu chuẩn ISO.
+**Đáp án đúng:** **A.** Tạo thành phong trào quần chúng rộng rãi
 
-Mẹo: ISO operating framework → Plan-Do-Check-Act.
+- **Giải thích:** Nguyên tắc “xây đi đôi với chống” muốn đạt kết quả sâu rộng không thể chỉ làm rời rạc từng người mà phải biến thành phong trào quần chúng rộng rãi, sâu khắp trong toàn xã hội.
+- **Mẹo nhớ:** Xây đạo đức mới và chống vô đạo đức có kết quả → Tạo thành phong trào quần chúng rộng rãi.
 
-Nguồn: ISO Standards, câu 24 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 87 (`tthcm-087` — Chương 6, Câu 12)
 
-### Câu 97
+**Câu hỏi:** Theo tư tưởng Hồ Chí Minh, mục tiêu của văn hoá giáo dục là:
 
-ISO/IEC 27001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý An toàn Thông tin (Information Security Management System - ISMS).
+**Đáp án đúng:** **D.** Thực hiện cả ba chức năng của văn hoá bằng giáo dục
 
-Mẹo: ISMS standard → ISO/IEC 27001.
+- **Giải thích:** Giáo dục là một bộ phận của văn hóa, vì vậy mục tiêu của văn hóa giáo dục là thực hiện đồng thời cả ba chức năng cơ bản của văn hóa (bồi dưỡng tư tưởng tình cảm, nâng cao dân trí, bồi dưỡng phẩm chất phong cách).
+- **Mẹo nhớ:** Mục tiêu văn hóa giáo dục → Thực hiện cả ba chức năng của văn hóa bằng giáo dục.
 
-Nguồn: ISO Standards, câu 25 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 88 (`tthcm-088` — Chương 6, Câu 13)
 
-### Câu 98
+**Câu hỏi:** Nội dung giáo dục theo tư tưởng Hồ Chí Minh phải bao gồm:
 
-ISO/IEC 25010 định nghĩa mô hình chất lượng sản phẩm phần mềm với 8 đặc tính: chức năng, hiệu năng, tương thích, khả năng sử dụng, độ tin cậy, bảo mật, bảo trì và khả chuyển.
+**Đáp án đúng:** **C.** Khoa học - kĩ thuật, chuyên môn nghiệp vụ
 
-Mẹo: Software product quality model → ISO/IEC 25010.
+- **Giải thích:** Đáp án được đánh dấu * trong bộ hỏi đáp gốc là C (Khoa học - kĩ thuật, chuyên môn nghiệp vụ). Khi ôn tập trên web giữ đúng phương án *C của bộ đề nguồn.
+- **Mẹo nhớ:** Lưu ý bộ đề đánh dấu *C: Khoa học - kĩ thuật, chuyên môn nghiệp vụ.
 
-Nguồn: ISO Standards, câu 26 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 89 (`tthcm-089` — Chương 6, Câu 14)
 
-### Câu 99
+**Câu hỏi:** Chủ tịch Hồ Chí Minh xác định yếu tố nào là gốc của người cách mạng?
 
-ISO/IEC/IEEE 12207 là tiêu chuẩn quốc tế thiết lập khung quy trình vòng đời phần mềm (software life cycle processes) chuẩn mực cho ngành công nghệ.
+**Đáp án đúng:** **C.** Đạo đức
 
-Mẹo: Software life cycle processes → ISO/IEC/IEEE 12207.
+- **Giải thích:** Trong mối quan hệ giữa đức và tài, Hồ Chí Minh xác định đức (đạo đức) là gốc, tài là cành lá; có đức mà không có tài thì làm việc gì cũng khó, có tài mà không có đức là người vô dụng.
+- **Mẹo nhớ:** Gốc của người cách mạng → Đạo đức.
 
-Nguồn: ISO Standards, câu 27 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
+### Câu 90 (`tthcm-090` — Chương 6, Câu 15)
 
-### Câu 100
+**Câu hỏi:** Chọn đáp án trả lời đúng nhất: Việc tu dưỡng đạo đức ở mỗi người phải được thực hiện trong:
 
-Đánh giá nội bộ kiểm tra tính phù hợp và hiệu lực của hệ thống quản lý chất lượng (conformity and effectiveness of the management system) so với các yêu cầu đã cam kết.
+**Đáp án đúng:** **C.** Mọi hoạt động thực tiễn, mọi mối quan hệ xã hội
 
-Mẹo: Internal audit purpose → Conformity and effectiveness of the management system.
-
-Nguồn: ISO Standards, câu 28 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 101
-
-Theo từ vựng tiêu chuẩn ISO 9000, sự không phù hợp (nonconformity) là sự không đáp ứng hay không thỏa mãn một yêu cầu (failure to fulfill a requirement).
-
-Mẹo: Nonconformity definition → Failure to fulfill a requirement.
-
-Nguồn: ISO Standards, câu 29 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 102
-
-Hành động khắc phục (corrective action) xử lý nguyên nhân gốc rễ để ngăn chặn sự không phù hợp tái diễn (eliminate cause to prevent recurrence).
-
-Mẹo: Corrective action objective → Eliminate the cause of a nonconformity to prevent recurrence.
-
-Nguồn: ISO Standards, câu 30 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 103
-
-Ra quyết định dựa trên bằng chứng (Evidence-based decision making) là một trong 7 nguyên tắc quản lý chất lượng nền tảng của bộ tiêu chuẩn ISO 9000/9001.
-
-Mẹo: ISO 9001 principle → Evidence-based decision making.
-
-Nguồn: ISO Standards, câu 31 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 104
-
-Tư duy dựa trên rủi ro trong ISO 9001 yêu cầu tổ chức chủ động nhận diện và xử lý cả rủi ro lẫn cơ hội (identifying and addressing risks and opportunities).
-
-Mẹo: Risk-based thinking → Identifying and addressing risks and opportunities.
-
-Nguồn: ISO Standards, câu 32 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 105
-
-Quy trình kiểm thử được phê duyệt (An approved test procedure) là ví dụ điển hình về thông tin dạng văn bản được kiểm soát nhằm đảm bảo tính lặp lại và chất lượng.
-
-Mẹo: Documented information example → An approved test procedure.
-
-Nguồn: ISO Standards, câu 33 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 106
-
-Xem xét của lãnh đạo (management review) định kỳ đánh giá sự phù hợp, thỏa đáng và hiệu lực liên tục của QMS (suitability, adequacy, and effectiveness).
-
-Mẹo: Management review purpose → Evaluate the continuing suitability, adequacy, and effectiveness of the QMS.
-
-Nguồn: ISO Standards, câu 34 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 107
-
-Khả năng bảo trì (Maintainability) là một trong 8 đặc tính chất lượng của ISO/IEC 25010; các yếu tố thương mại như Marketability hay Profitability không thuộc mô hình này.
-
-Mẹo: ISO/IEC 25010 characteristic → Maintainability.
-
-Nguồn: ISO Standards, câu 35 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 108
-
-Để cải tiến liên tục và ngăn lỗi tái phát, cần phân tích nguyên nhân lỗi và triển khai các hành động cải tiến tương ứng (Analyzing defects and taking improvement actions).
-
-Mẹo: Prevent defect recurrence → Analyzing defects and taking improvement actions.
-
-Nguồn: ISO Standards, câu 36 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 109
-
-ISMS là viết tắt của Information Security Management System (Hệ thống Quản lý An toàn Thông tin theo ISO/IEC 27001).
-
-Mẹo: ISMS → Information Security Management System.
-
-Nguồn: ISO Standards, câu 37 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 110
-
-Mục đích của việc chọn các biện pháp kiểm soát là xử lý các rủi ro an toàn thông tin đã được đánh giá (Select measures to address assessed information security risks).
-
-Mẹo: Security controls purpose → Select measures to address assessed information security risks.
-
-Nguồn: ISO Standards, câu 38 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 111
-
-Mục tiêu chất lượng có thể đo lường được nhằm theo dõi tiến độ và đánh giá kết quả thực hiện (To track progress and evaluate performance) của hệ thống.
-
-Mẹo: Quality objectives purpose → To track progress and evaluate performance.
-
-Nguồn: ISO Standards, câu 39 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-### Câu 112
-
-Đánh giá chứng nhận nhằm xác nhận độc lập sự phù hợp của hệ thống quản lý với các yêu cầu của tiêu chuẩn (Assess conformity against certifiable standard requirements).
-
-Mẹo: Certification audit objective → Assess conformity against certifiable standard requirements.
-
-Nguồn: ISO Standards, câu 40 trong bảng Answer Key 40 câu; đáp án theo phương án đúng.
-
-## Câu đã lọc trùng
-
-### Từ file 45 câu CMMI, ITIL, COBIT
-| Câu trong file 45 câu | Câu giữ trên web | Lý do |
-| --- | --- | --- |
-| 7 | 26 | Cùng hỏi mức trưởng thành CMMI quản lý theo định lượng (Level 4). |
-| 9 | 28 | Cùng kiểm tra quản lý yêu cầu và kiểm soát thay đổi yêu cầu. |
-| 14 | 46 | Cùng nhận diện Level 3 qua quy trình chuẩn hóa trên toàn tổ chức. |
-| 15 | 21 | Cùng hỏi lợi ích của cải tiến quy trình: nâng năng lực và kết quả thực tế. |
-| 29 | 58 | Cùng kiểm tra vai trò khôi phục dịch vụ của Incident Management; câu 29 chỉ thêm tình huống email. |
-| 35 | 69 | Cùng kiểm tra mối liên hệ giữa COBIT 2019 và 40 mục tiêu; câu 35 đảo chiều hỏi. |
-
-### Từ bảng Answer Key 40 câu COBIT 2019 & ISO Standards
-| Câu trong bảng 40 câu | Câu giữ trên web | Lý do |
-| --- | --- | --- |
-| 1 | 67 | Cùng kiểm tra mục đích và định nghĩa cốt lõi của COBIT (khung quản trị và quản lý I&T). |
-| 2 | 68 | Cùng hỏi tổ chức phát triển và duy trì COBIT (ISACA). |
-| 4 | 70 | Cùng hỏi miền quản trị duy nhất trong COBIT là EDM (Evaluate, Direct and Monitor). |
-| 5 | 71 | Cùng hỏi miền gắn kết chiến lược CNTT với mục tiêu doanh nghiệp là APO (Align, Plan and Organize). |
-| 6 | 72 | Cùng kiểm tra vai trò xây dựng, mua sắm và triển khai giải pháp của miền BAI (Build, Acquire and Implement). |
-| 7 | 73 | Cùng hỏi miền cung cấp, vận hành và hỗ trợ dịch vụ CNTT là DSS (Deliver, Service and Support). |
-| 8 | 74 / 78 | Cùng kiểm tra miền theo dõi, đánh giá hiệu suất và tuân thủ là MEA (Monitor, Evaluate and Assess). |
-
-## Tài liệu đối chiếu thêm
-
-- [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html): giải thích các câu 31–40.
-- [CMMI Levels of Capability and Performance](https://cmmiinstitute.com/learning/appraisals/levels): phân biệt các mức trưởng thành, đặc biệt Level 4 ở câu 26.
-
-- [PeopleCert ITIL 4 Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) và [ITIL 4 Practices](https://www.peoplecert.org/ITIL4-practices).
-- [ISACA — COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks).
-
-- [ISO 9001:2015 Quality management systems — Requirements](https://www.iso.org/standard/62085.html).
-- [ISO/IEC 27001 Information security management](https://www.iso.org/standard/27001).
-- [ISO/IEC 25010 Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE)](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010).
-- [ISO/IEC/IEEE 12207 Systems and software engineering — Software life cycle processes](https://www.iso.org/standard/63711.html).
-
-Các tài liệu đối chiếu không thay thế đáp án in đậm / Answer Key trong tài liệu nguồn.
+- **Giải thích:** Nguyên tắc tu dưỡng đạo đức suốt đời đòi hỏi mỗi người phải tự rèn luyện bền bỉ, liên tục trong mọi hoạt động thực tiễn và trong tất cả các mối quan hệ xã hội.
+- **Mẹo nhớ:** Tu dưỡng đạo đức thực hiện ở đâu → Mọi hoạt động thực tiễn, mọi mối quan hệ xã hội.
