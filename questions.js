@@ -1,39 +1,768 @@
 const quizData = [
     {
-        "id": "se433cis-001",
+        "id": "spqm-pdf-01",
         "q": "What is a software process?",
         "code": "",
         "o": [
+            "A set of activities used to develop and maintain software",
             "A programming language",
-            "A structured set of activities for developing and maintaining software",
-            "A hardware configuration",
-            "A single testing technique"
+            "A hardware device",
+            "A finished application"
         ],
-        "a": 1,
+        "a": 0,
         "correctAnswers": [
-            1
+            0
         ],
-        "explanation": "Quy trình phần mềm là tập hợp hoạt động có tổ chức để xây dựng và bảo trì phần mềm; không phải một ngôn ngữ hay kỹ thuật kiểm thử riêng lẻ.",
-        "tip": "Software process → activities + developing + maintaining.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
+        "explanation": "Quy trình phần mềm tập hợp những hoạt động phát triển và bảo trì phần mềm.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 1. Đáp án theo phương án in đậm."
     },
     {
-        "id": "se433cis-002",
-        "q": "Which activity focuses on identifying what the software must do?",
+        "id": "spqm-pdf-02",
+        "q": "Which activity identifies what users need?",
         "code": "",
         "o": [
             "Deployment",
-            "Maintenance",
-            "Requirements engineering",
-            "Coding"
+            "Data backup",
+            "Requirements analysis",
+            "Code compilation"
         ],
         "a": 2,
         "correctAnswers": [
             2
         ],
-        "explanation": "Requirements engineering xác định nhu cầu, chức năng và các ràng buộc mà phần mềm phải đáp ứng. Coding là triển khai những yêu cầu đó.",
-        "tip": "What the software must do → Requirements engineering.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
+        "explanation": "Phân tích yêu cầu làm rõ nhu cầu của người dùng trước khi triển khai.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 2. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-03",
+        "q": "Which activity checks whether software meets its requirements?",
+        "code": "",
+        "o": [
+            "Hardware purchasing",
+            "Recruitment",
+            "Budget approval",
+            "Software testing"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Kiểm thử kiểm tra hành vi phần mềm so với yêu cầu. Verification rộng hơn và còn có thể gồm rà soát hoặc phân tích.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 3. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-04",
+        "q": "What is a key feature of an iterative process?",
+        "code": "",
+        "o": [
+            "Development proceeds through repeated cycles",
+            "All work occurs in one activity",
+            "Testing is permanently excluded",
+            "Requirements are never reviewed"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Quy trình lặp phát triển qua nhiều vòng, dùng kết quả và phản hồi từ vòng trước để điều chỉnh vòng sau.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 4. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-05",
+        "q": "Why should a software process be documented?",
+        "code": "",
+        "o": [
+            "To avoid collecting feedback",
+            "To guarantee zero defects",
+            "To make activities and responsibilities clear",
+            "To eliminate all communication"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Tài liệu cho biết mỗi hoạt động cần thực hiện thế nào và ai chịu trách nhiệm.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 5. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-06",
+        "q": "What is the main goal of software process improvement?",
+        "code": "",
+        "o": [
+            "Increase unnecessary paperwork",
+            "Remove all quality checks",
+            "Improve process effectiveness and efficiency",
+            "Replace every employee"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Cải tiến quy trình nâng hiệu quả đạt mục tiêu và giảm nguồn lực lãng phí.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 6. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-07",
+        "q": "Which is a potential benefit of process improvement?",
+        "code": "",
+        "o": [
+            "Longer delays",
+            "Reduced rework",
+            "More avoidable defects",
+            "Less predictable delivery"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Quy trình tốt phát hiện sai sót sớm và giảm số việc phải làm lại.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 7. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-08",
+        "q": "Why establish a baseline before improvement?",
+        "code": "",
+        "o": [
+            "To select a programming language",
+            "To compare performance before and after changes",
+            "To avoid measuring results",
+            "To eliminate project goals"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Baseline ghi nhận hiệu suất ban đầu để so sánh với số liệu sau cải tiến.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 8. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-09",
+        "q": "Which measure can indicate improved product quality?",
+        "code": "",
+        "o": [
+            "More meetings",
+            "Lower defect density",
+            "More office space",
+            "Higher electricity usage"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Mật độ lỗi thấp hơn có thể cho thấy chất lượng tăng nếu cách đo và đơn vị kích thước giữ nhất quán.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 9. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-10",
+        "q": "Why involve employees in improvement?",
+        "code": "",
+        "o": [
+            "They can eliminate all risks",
+            "They understand daily work and can support changes",
+            "They make measurement unnecessary",
+            "They replace customer feedback"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Nhân viên hiểu các vướng mắc trong công việc hằng ngày và trực tiếp áp dụng thay đổi.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 10. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-11",
+        "q": "What is the primary purpose of CMMI?",
+        "code": "",
+        "o": [
+            "Define a programming syntax",
+            "Manage computer hardware",
+            "Guide process and performance improvement",
+            "Provide a database engine"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "CMMI hướng dẫn cải tiến quy trình, năng lực và hiệu suất của tổ chức.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 11. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-12",
+        "q": "In the traditional five-level CMMI maturity sequence, what is Level 1?",
+        "code": "",
+        "o": [
+            "Defined",
+            "Initial",
+            "Optimizing",
+            "Managed"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Trong dãy năm mức truyền thống, Level 1 là Initial.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 12. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-13",
+        "q": "Which maturity level emphasizes managed project processes?",
+        "code": "",
+        "o": [
+            "Level 3 – Defined",
+            "Level 1 – Initial",
+            "Level 5 – Optimizing",
+            "Level 2 – Managed"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Level 2 là Managed. Quy trình được lập kế hoạch, theo dõi và kiểm soát ở cấp dự án.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 13. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-14",
+        "q": "Which maturity level emphasizes organization-wide standard processes?",
+        "code": "",
+        "o": [
+            "Level 2 – Managed",
+            "Level 3 – Defined",
+            "Level 4 – Quantitatively Managed",
+            "Level 1 – Initial"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Level 3 là Defined. Các dự án sử dụng và điều chỉnh quy trình chuẩn của tổ chức.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 14. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-15",
+        "q": "Which maturity level emphasizes continuous improvement?",
+        "code": "",
+        "o": [
+            "Level 3 – Defined",
+            "Level 5 – Optimizing",
+            "Level 2 – Managed",
+            "Level 1 – Initial"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Level 5 là Optimizing. Mức này nhấn mạnh cải tiến liên tục.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 15. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-16",
+        "q": "What does ITIL primarily support?",
+        "code": "",
+        "o": [
+            "Database normalization",
+            "Programming language design",
+            "IT service management",
+            "Hardware manufacturing"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "ITIL cung cấp hướng dẫn thực hành quản lý dịch vụ CNTT (ITSM).",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 16. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-17",
+        "q": "What is the main objective of incident management?",
+        "code": "",
+        "o": [
+            "Approve annual budgets",
+            "Find every root cause before restoring service",
+            "Restore normal service as quickly as possible",
+            "Design new hardware"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Incident Management ưu tiên khôi phục hoạt động dịch vụ bình thường càng sớm càng tốt.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 17. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-18",
+        "q": "What is the focus of problem management?",
+        "code": "",
+        "o": [
+            "Identify and manage causes of incidents",
+            "Create marketing campaigns",
+            "Record employee attendance",
+            "Increase service interruptions"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Problem Management tìm và quản lý nguyên nhân để giảm khả năng hoặc tác động của sự cố.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 18. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-19",
+        "q": "Which is an example of a service request?",
+        "code": "",
+        "o": [
+            "A network outage interrupts service",
+            "A database becomes unavailable",
+            "A server unexpectedly crashes",
+            "A user requests a standard password reset"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Yêu cầu đặt lại mật khẩu theo quy trình chuẩn là service request. Mất dịch vụ ngoài dự kiến là incident.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 19. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-20",
+        "q": "Why is continual improvement important in ITIL?",
+        "code": "",
+        "o": [
+            "To remove service measurement",
+            "To prevent all service changes",
+            "To align services and practices with changing needs",
+            "To ignore customer feedback"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Cải tiến liên tục giúp dịch vụ và thực hành thích ứng với nhu cầu thay đổi.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 20. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-21",
+        "q": "What does COBIT primarily provide?",
+        "code": "",
+        "o": [
+            "A programming framework",
+            "A framework for governance and management of enterprise information and technology",
+            "A testing language",
+            "A database engine"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "COBIT cung cấp khung quản trị và quản lý thông tin, công nghệ ở cấp doanh nghiệp.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 21. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-22",
+        "q": "Which activity belongs primarily to governance?",
+        "code": "",
+        "o": [
+            "Execute a unit test",
+            "Install a printer",
+            "Evaluate stakeholder needs and direct priorities",
+            "Fix a software bug"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Quản trị đánh giá nhu cầu của các bên liên quan, định hướng ưu tiên và giám sát kết quả.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 22. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-23",
+        "q": "Which activity belongs primarily to management?",
+        "code": "",
+        "o": [
+            "Set governing-body direction",
+            "Plan and execute activities aligned with governance direction",
+            "Replace all business objectives",
+            "Ignore performance monitoring"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Quản lý lập kế hoạch và thực hiện công việc theo định hướng đã được xác lập.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 23. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-24",
+        "q": "Why should IT objectives align with business goals?",
+        "code": "",
+        "o": [
+            "To avoid risk management",
+            "To ensure technology supports organizational value",
+            "To increase complexity",
+            "To eliminate accountability"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Gắn mục tiêu CNTT với mục tiêu kinh doanh giúp công nghệ đóng góp vào giá trị của tổ chức.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 24. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-25",
+        "q": "Which is an example of an IT control?",
+        "code": "",
+        "o": [
+            "Delete all audit records",
+            "Require authorization before granting system access",
+            "Allow unrestricted access",
+            "Disable all reviews"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Yêu cầu phê duyệt trước khi cấp quyền là một biện pháp kiểm soát truy cập.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 25. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-26",
+        "q": "What is the main focus of the ISO 9000 family?",
+        "code": "",
+        "o": [
+            "Computer graphics",
+            "Quality management systems",
+            "Network routing",
+            "Programming syntax"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Họ tiêu chuẩn ISO 9000 tập trung vào hệ thống quản lý chất lượng (QMS).",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 26. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-27",
+        "q": "Which standard specifies certifiable quality management system requirements?",
+        "code": "",
+        "o": [
+            "ISO 9001",
+            "ISO 31000",
+            "ISO 9000",
+            "ISO 9004"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "ISO 9001 quy định các yêu cầu để đánh giá chứng nhận hệ thống quản lý chất lượng.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 27. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-28",
+        "q": "What is a key quality management principle?",
+        "code": "",
+        "o": [
+            "Avoiding feedback",
+            "Customer focus",
+            "Ignoring evidence",
+            "Removing accountability"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Tập trung vào khách hàng là một nguyên tắc quản lý chất lượng.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 28. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-29",
+        "q": "Why conduct an internal quality audit?",
+        "code": "",
+        "o": [
+            "To replace all testing",
+            "To avoid documenting findings",
+            "To guarantee no defects forever",
+            "To evaluate conformity and identify improvement opportunities"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Đánh giá nội bộ kiểm tra sự phù hợp và tìm cơ hội cải tiến hệ thống quản lý.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 29. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-30",
+        "q": "What is the purpose of corrective action?",
+        "code": "",
+        "o": [
+            "Hide a defect",
+            "Eliminate the cause of a nonconformity to prevent recurrence",
+            "Ignore a complaint",
+            "Increase unnecessary work"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Hành động khắc phục xử lý nguyên nhân của điểm không phù hợp để tránh tái diễn.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 30. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-31",
+        "q": "What is the main objective of Six Sigma?",
+        "code": "",
+        "o": [
+            "Increase process variation",
+            "Increase rework",
+            "Remove all data collection",
+            "Reduce defects and process variation"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Six Sigma chú trọng giảm lỗi và độ biến thiên của quy trình bằng dữ liệu.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 31. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-32",
+        "q": "What does the D in DMAIC represent?",
+        "code": "",
+        "o": [
+            "Design",
+            "Deploy",
+            "Define",
+            "Delete"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "DMAIC là Define, Measure, Analyze, Improve, Control.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 32. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-33",
+        "q": "In which DMAIC phase is baseline performance collected?",
+        "code": "",
+        "o": [
+            "Improve",
+            "Define",
+            "Control",
+            "Measure"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Measure thu thập dữ liệu để xác lập mức hiệu suất hiện tại.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 33. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-34",
+        "q": "Which DMAIC phase investigates root causes?",
+        "code": "",
+        "o": [
+            "Analyze",
+            "Define",
+            "Control",
+            "Improve"
+        ],
+        "a": 0,
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Analyze dùng dữ liệu để nhận diện và kiểm chứng nguyên nhân gốc.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 34. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-35",
+        "q": "Which DMAIC phase helps sustain improvements?",
+        "code": "",
+        "o": [
+            "Measure",
+            "Define",
+            "Analyze",
+            "Control"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Control theo dõi và chuẩn hóa cách làm mới để duy trì kết quả cải tiến.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 35. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-36",
+        "q": "What should a team do first when organizing improvement work?",
+        "code": "",
+        "o": [
+            "Implement random changes",
+            "Purchase tools without analysis",
+            "Stop collecting feedback",
+            "Identify objectives, stakeholders and process issues"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Trước khi chọn giải pháp, xác định mục tiêu, bên liên quan và vấn đề của quy trình.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 36. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-37",
+        "q": "Which criteria help prioritize improvement opportunities?",
+        "code": "",
+        "o": [
+            "Employee names",
+            "Business impact and implementation effort",
+            "Office location",
+            "Alphabetical order only"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "So sánh tác động kinh doanh với công sức triển khai để chọn việc ưu tiên.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 37. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-38",
+        "q": "What should a process design clearly define?",
+        "code": "",
+        "o": [
+            "Only the software price",
+            "Activities, roles, inputs and outputs",
+            "Only the project name",
+            "Only the office location"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Thiết kế quy trình làm rõ hoạt động, vai trò, đầu vào và đầu ra.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 38. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-39",
+        "q": "Which tool helps visualize the sequence of process activities?",
+        "code": "",
+        "o": [
+            "Payroll report",
+            "Invoice",
+            "Flowchart",
+            "Contact list"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Lưu đồ (flowchart) biểu diễn trình tự hoạt động và các điểm quyết định.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 39. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-40",
+        "q": "What is the purpose of process assessment?",
+        "code": "",
+        "o": [
+            "Remove all documentation",
+            "Hide process problems",
+            "Avoid stakeholder involvement",
+            "Identify strengths, weaknesses and gaps"
+        ],
+        "a": 3,
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Đánh giá quy trình xác định điểm mạnh, điểm yếu và khoảng cách cần cải thiện.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 40. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-41",
+        "q": "Which is useful evidence for a process assessment?",
+        "code": "",
+        "o": [
+            "Random numbers",
+            "Unrelated advertisements",
+            "Project records and interviews",
+            "Unsupported guesses"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Hồ sơ dự án và phỏng vấn cung cấp bằng chứng về quy trình thực tế.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 41. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-42",
+        "q": "What should an improvement plan include?",
+        "code": "",
+        "o": [
+            "Only a list of complaints",
+            "Only a project logo",
+            "Actions, owners, deadlines and success measures",
+            "Unassigned tasks without dates"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Kế hoạch cải tiến cần hành động cụ thể, người phụ trách, hạn và thước đo kết quả.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 42. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-43",
+        "q": "Which is a measurable improvement objective?",
+        "code": "",
+        "o": [
+            "Avoid all deadlines",
+            "Reduce escaped defects by 20% within three months",
+            "Make everything better someday",
+            "Improve without collecting data"
+        ],
+        "a": 1,
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Giảm 20% lỗi lọt trong ba tháng có chỉ số, mức mục tiêu và thời hạn để kiểm chứng.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 43. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-44",
+        "q": "How can a team evaluate whether an improvement worked?",
+        "code": "",
+        "o": [
+            "Ignore previous performance",
+            "Count meetings only",
+            "Compare current metrics with the baseline and target",
+            "Change metrics after every result"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "So sánh chỉ số hiện tại với mốc ban đầu và mục tiêu để biết đã cải thiện bao nhiêu.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 44. Đáp án theo phương án in đậm."
+    },
+    {
+        "id": "spqm-pdf-45",
+        "q": "Which metric measures the proportion of defects found after release?",
+        "code": "",
+        "o": [
+            "Number of office desks",
+            "Number of developers",
+            "Escaped defect percentage",
+            "Project name length"
+        ],
+        "a": 2,
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Escaped defect percentage đo tỷ lệ lỗi được phát hiện sau phát hành theo phạm vi đo đã xác định.",
+        "sourceNote": "SPQM_Multiple_Choice.pdf, câu 45. Đáp án theo phương án in đậm."
     },
     {
         "id": "se433cis-003",
@@ -105,24 +834,6 @@ const quizData = [
         ],
         "explanation": "Các giai đoạn tuần tự của Waterfall khiến thay đổi yêu cầu muộn thường kéo theo việc làm lại nhiều sản phẩm đã hoàn thành. Mô hình vẫn có tài liệu, kiểm thử và kế hoạch.",
         "tip": "Waterfall + limitation → late requirement changes.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
-    },
-    {
-        "id": "se433cis-007",
-        "q": "Which activity checks whether software meets specified requirements?",
-        "code": "",
-        "o": [
-            "Verification",
-            "Marketing",
-            "Procurement",
-            "Recruitment"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "Verification kiểm tra sản phẩm có tuân thủ các yêu cầu đã đặc tả hay không. Các lựa chọn còn lại không phải hoạt động kiểm tra sự phù hợp này.",
-        "tip": "Specified requirements → Verification.",
         "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
     },
     {
@@ -360,24 +1071,6 @@ const quizData = [
         "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
     },
     {
-        "id": "se433cis-021",
-        "q": "What is the primary goal of software process improvement?",
-        "code": "",
-        "o": [
-            "Increase paperwork regardless of value",
-            "Improve process capability and outcomes",
-            "Remove all project roles",
-            "Avoid measurement"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "Cải tiến quy trình nhằm nâng cao năng lực thực hiện và kết quả thực tế. Tăng giấy tờ không tạo giá trị không phải mục tiêu chính.",
-        "tip": "Process improvement → capability + outcomes.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
-    },
-    {
         "id": "se433cis-022",
         "q": "Which cycle is commonly used for continuous improvement?",
         "code": "",
@@ -411,42 +1104,6 @@ const quizData = [
         ],
         "explanation": "Check đo lường, xem xét kết quả so với mục tiêu. Thực hiện kế hoạch thuộc bước Do, còn điều chỉnh thuộc Act.",
         "tip": "Check → measuring results against objectives.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
-    },
-    {
-        "id": "se433cis-024",
-        "q": "What is a process baseline?",
-        "code": "",
-        "o": [
-            "A starting measurement of current performance",
-            "The final product release",
-            "A programming standard",
-            "A user interface mockup"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "Process baseline là mốc đo lường hiệu suất hiện tại, làm cơ sở so sánh khi đánh giá sự thay đổi hoặc cải tiến.",
-        "tip": "Baseline → mốc ban đầu để so sánh.",
-        "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
-    },
-    {
-        "id": "se433cis-025",
-        "q": "What does defect escape rate describe?",
-        "code": "",
-        "o": [
-            "Defects found before coding",
-            "Defects that reach a later phase or production",
-            "Lines of code written",
-            "Test cases executed"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "Defect escape mô tả lỗi không được phát hiện ở giai đoạn dự kiến và lọt sang giai đoạn sau hoặc môi trường vận hành.",
-        "tip": "Escape → lỗi lọt qua sang later phase/production.",
         "sourceNote": "Đáp án theo phương án in đậm trong tài liệu Word bạn cung cấp."
     },
     {
@@ -738,24 +1395,6 @@ const quizData = [
         "sourceNote": "CMMI, câu 1 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
-        "id": "se433cis-042",
-        "q": "What is the primary purpose of CMMI?",
-        "code": "",
-        "o": [
-            "To develop programming languages",
-            "To replace software testing",
-            "To improve organizational processes and performance",
-            "To manage computer hardware"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "CMMI hướng tới cải thiện cách tổ chức thực hiện công việc và kết quả đo được, chẳng hạn chất lượng hoặc khả năng dự đoán tiến độ.",
-        "tip": "CMMI → cải tiến quy trình và hiệu suất tổ chức.",
-        "sourceNote": "CMMI, câu 2 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
         "id": "se433cis-043",
         "q": "How many maturity levels are defined in the traditional CMMI staged representation?",
         "code": "",
@@ -790,60 +1429,6 @@ const quizData = [
         "explanation": "Level 1 (Initial) mô tả quy trình thiếu ổn định, khó dự đoán và thường xử lý khi vấn đề đã phát sinh.",
         "tip": "Unpredictable và reactive → Level 1.",
         "sourceNote": "CMMI, câu 4 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-045",
-        "q": "Which CMMI maturity level focuses on managing processes at the project level?",
-        "code": "",
-        "o": [
-            "Level 1 – Initial",
-            "Level 2 – Managed",
-            "Level 4 – Quantitatively Managed",
-            "Level 5 – Optimizing"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "Level 2 (Managed) tập trung lập kế hoạch, theo dõi và kiểm soát công việc ở cấp dự án. Chuẩn hóa quy trình toàn tổ chức là dấu hiệu của Level 3.",
-        "tip": "Project level → 2; organization-wide → 3.",
-        "sourceNote": "CMMI, câu 5 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-046",
-        "q": "What is the main characteristic of CMMI Maturity Level 3?",
-        "code": "",
-        "o": [
-            "Processes are unpredictable",
-            "Processes are managed only individually",
-            "Processes are documented, standardized, and organization-wide",
-            "Processes are continuously optimized using statistical techniques"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "Level 3 (Defined) sử dụng chuẩn quy trình cấp tổ chức. Từng dự án có thể điều chỉnh chuẩn đó theo quy tắc và nhu cầu của mình.",
-        "tip": "Standardized across projects → Level 3.",
-        "sourceNote": "CMMI, câu 6 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-047",
-        "q": "What is the main focus of CMMI Maturity Level 5?",
-        "code": "",
-        "o": [
-            "Initial project planning",
-            "Basic requirements management",
-            "Establishing standard processes",
-            "Continuous process improvement and optimization"
-        ],
-        "a": 3,
-        "correctAnswers": [
-            3
-        ],
-        "explanation": "Level 5 (Optimizing) tập trung cải tiến liên tục để nâng hiệu suất và thích ứng với thay đổi. Level 4 nhấn mạnh quản lý bằng định lượng.",
-        "tip": "4 = định lượng; 5 = tối ưu liên tục.",
-        "sourceNote": "CMMI, câu 8 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
         "id": "se433cis-048",
@@ -936,24 +1521,6 @@ const quizData = [
         "sourceNote": "ITIL, câu 16 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
-        "id": "se433cis-053",
-        "q": "What is the primary purpose of ITIL?",
-        "code": "",
-        "o": [
-            "To develop programming languages",
-            "To design computer processors",
-            "To provide best practices for IT service management",
-            "To replace software development methodologies"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "ITIL cung cấp hướng dẫn thực hành để quản lý, cung cấp và cải tiến dịch vụ CNTT. Nó không phải phương pháp lập trình.",
-        "tip": "ITIL → thực hành quản lý dịch vụ CNTT.",
-        "sourceNote": "ITIL, câu 17 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
         "id": "se433cis-054",
         "q": "What does ITSM stand for?",
         "code": "",
@@ -1026,42 +1593,6 @@ const quizData = [
         "sourceNote": "ITIL, câu 21 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
-        "id": "se433cis-058",
-        "q": "What is the primary purpose of Incident Management?",
-        "code": "",
-        "o": [
-            "To develop new applications",
-            "To restore normal service operation as quickly as possible",
-            "To eliminate all future software changes",
-            "To purchase IT equipment"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "Incident Management ưu tiên khôi phục dịch vụ sớm nhất có thể, đôi khi bằng cách xử lý tạm thời. Ví dụ, người dùng mất quyền truy cập email thì ưu tiên khôi phục truy cập.",
-        "tip": "Incident → khôi phục ngay; Problem → tìm nguyên nhân.",
-        "sourceNote": "ITIL, câu 22 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-059",
-        "q": "What is the primary purpose of Problem Management?",
-        "code": "",
-        "o": [
-            "To create new user accounts",
-            "To monitor employee attendance",
-            "To reduce the likelihood and impact of incidents by identifying causes",
-            "To replace the service desk"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "Problem Management xác định và quản lý nguyên nhân của các sự cố để giảm khả năng tái diễn hoặc giảm tác động của chúng.",
-        "tip": "Underlying causes → Problem Management.",
-        "sourceNote": "ITIL, câu 23 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
         "id": "se433cis-060",
         "q": "What is the main purpose of Change Enablement in ITIL 4?",
         "code": "",
@@ -1116,24 +1647,6 @@ const quizData = [
         "sourceNote": "ITIL, câu 26 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
-        "id": "se433cis-063",
-        "q": "What is the purpose of the Continual Improvement practice?",
-        "code": "",
-        "o": [
-            "To stop all existing IT services",
-            "To reduce communication with customers",
-            "To continually align and improve services and practices with changing business needs",
-            "To replace all IT employees"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "Continual Improvement giúp dịch vụ và thực hành liên tục được đánh giá, điều chỉnh để theo kịp nhu cầu kinh doanh.",
-        "tip": "Changing business needs → Continual Improvement.",
-        "sourceNote": "ITIL, câu 27 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
         "id": "se433cis-064",
         "q": "Which of the following is one of the four dimensions of ITIL 4 service management?",
         "code": "",
@@ -1186,24 +1699,6 @@ const quizData = [
         "explanation": "Theo cách gọi gốc trong đề, COBIT là Control Objectives for Information and Related Technologies. Trong tài liệu COBIT 2019, ISACA sử dụng COBIT như tên của khung.",
         "tip": "Câu hỏi có originally → chọn tên đầy đủ lịch sử.",
         "sourceNote": "COBIT, câu 31 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-067",
-        "q": "What is the primary purpose of COBIT?",
-        "code": "",
-        "o": [
-            "To develop mobile applications",
-            "To replace programming standards",
-            "To provide a framework for enterprise governance and management of information and technology",
-            "To manage only computer hardware"
-        ],
-        "a": 2,
-        "correctAnswers": [
-            2
-        ],
-        "explanation": "COBIT là khung giúp doanh nghiệp quản trị và quản lý thông tin, công nghệ để hỗ trợ mục tiêu kinh doanh.",
-        "tip": "Enterprise governance and management of I&T → COBIT.",
-        "sourceNote": "COBIT, câu 32 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
         "id": "se433cis-068",
@@ -1332,24 +1827,6 @@ const quizData = [
         "sourceNote": "COBIT, câu 40 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
     },
     {
-        "id": "se433cis-075",
-        "q": "What is the main purpose of IT governance in COBIT?",
-        "code": "",
-        "o": [
-            "To eliminate business risks completely",
-            "To ensure that information and technology support enterprise objectives and deliver value",
-            "To replace organizational management",
-            "To focus exclusively on software programming"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "Quản trị giúp hoạt động thông tin và công nghệ đi cùng mục tiêu doanh nghiệp và tạo giá trị; quản trị rủi ro không đồng nghĩa loại bỏ hoàn toàn rủi ro.",
-        "tip": "Governance outcome → enterprise objectives + value.",
-        "sourceNote": "COBIT, câu 41 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
         "id": "se433cis-076",
         "q": "Which of the following is a key component of a COBIT governance system?",
         "code": "",
@@ -1420,24 +1897,6 @@ const quizData = [
         "explanation": "COBIT tập trung quản trị và quản lý thông tin, công nghệ ở cấp doanh nghiệp; ITIL tập trung thực hành quản lý dịch vụ CNTT. Hai khung có thể bổ trợ nhau.",
         "tip": "COBIT → governance; ITIL → service management.",
         "sourceNote": "COBIT, câu 45 trong bộ 45 câu; đáp án theo phương án in đậm trong Word."
-    },
-    {
-        "id": "se433cis-080",
-        "q": "What is the primary scope and focus of the COBIT 2019 framework?",
-        "code": "",
-        "o": [
-            "Hardware manufacturing and chip design",
-            "Governance and management of enterprise I&T",
-            "End-user software programming and unit testing",
-            "Telecommunications physical cabling standards"
-        ],
-        "a": 1,
-        "correctAnswers": [
-            1
-        ],
-        "explanation": "COBIT 2019 tập trung vào quản trị và quản lý thông tin cùng công nghệ (enterprise I&T) trên phạm vi toàn doanh nghiệp, định hướng tạo ra giá trị kinh doanh.",
-        "tip": "Scope of COBIT 2019 → Governance and management of enterprise I&T.",
-        "sourceNote": "COBIT 2019, câu 3 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     },
     {
         "id": "se433cis-081",
@@ -1548,24 +2007,6 @@ const quizData = [
         "sourceNote": "COBIT 2019, câu 14 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     },
     {
-        "id": "se433cis-087",
-        "q": "In COBIT 2019, what is the core outcome that benefits delivery and IT governance aim to achieve?",
-        "code": "",
-        "o": [
-            "Value from I&T",
-            "Zero technology spending",
-            "Eliminating all software vendors",
-            "Unrestricted software development without controls"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "Mục tiêu hàng đầu của quản trị và chuyển giao lợi ích (EDM02) là tạo ra giá trị từ thông tin và công nghệ (Value from I&T) phục vụ mục tiêu doanh nghiệp.",
-        "tip": "Benefits delivery outcome → Value from I&T.",
-        "sourceNote": "COBIT 2019, câu 15 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
-    },
-    {
         "id": "se433cis-088",
         "q": "Which COBIT 2019 principle requires the governance system to adapt whenever enterprise strategy or context changes?",
         "code": "",
@@ -1674,24 +2115,6 @@ const quizData = [
         "sourceNote": "ISO Standards, câu 21 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     },
     {
-        "id": "se433cis-094",
-        "q": "What type of management systems does the ISO 9001 standard specify requirements for?",
-        "code": "",
-        "o": [
-            "Quality management systems",
-            "Environmental management systems",
-            "Occupational health and safety systems",
-            "Energy performance management systems"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "ISO 9001 là tiêu chuẩn quốc tế quy định các yêu cầu đối với Hệ thống Quản lý Chất lượng (Quality Management System - QMS).",
-        "tip": "ISO 9001 → Quality management systems.",
-        "sourceNote": "ISO Standards, câu 22 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
-    },
-    {
         "id": "se433cis-095",
         "q": "What are the two core objectives consistently emphasized throughout the ISO 9001 standard?",
         "code": "",
@@ -1782,24 +2205,6 @@ const quizData = [
         "sourceNote": "ISO Standards, câu 27 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     },
     {
-        "id": "se433cis-100",
-        "q": "What is the primary purpose of conducting internal audits in an ISO 9001 quality management system?",
-        "code": "",
-        "o": [
-            "Conformity and effectiveness of the management system",
-            "To punish individual software developers for minor code defects",
-            "To determine commercial product pricing for international clients",
-            "To replace external statutory corporate tax filings"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "Đánh giá nội bộ kiểm tra tính phù hợp và hiệu lực của hệ thống quản lý chất lượng (conformity and effectiveness of the management system) so với các yêu cầu đã cam kết.",
-        "tip": "Internal audit purpose → Conformity and effectiveness of the management system.",
-        "sourceNote": "ISO Standards, câu 28 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
-    },
-    {
         "id": "se433cis-101",
         "q": "According to ISO 9000, how is a nonconformity formally defined?",
         "code": "",
@@ -1816,24 +2221,6 @@ const quizData = [
         "explanation": "Theo từ vựng tiêu chuẩn ISO 9000, sự không phù hợp (nonconformity) là sự không đáp ứng hay không thỏa mãn một yêu cầu (failure to fulfill a requirement).",
         "tip": "Nonconformity definition → Failure to fulfill a requirement.",
         "sourceNote": "ISO Standards, câu 29 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
-    },
-    {
-        "id": "se433cis-102",
-        "q": "In an ISO 9001 quality management system, what is the main objective of taking corrective action?",
-        "code": "",
-        "o": [
-            "Eliminate the cause of a nonconformity to prevent recurrence",
-            "Temporarily mask application defects from external end users",
-            "Terminate the employment of engineers involved in the error",
-            "Redeploy the unmodified software package immediately"
-        ],
-        "a": 0,
-        "correctAnswers": [
-            0
-        ],
-        "explanation": "Hành động khắc phục (corrective action) xử lý nguyên nhân gốc rễ để ngăn chặn sự không phù hợp tái diễn (eliminate cause to prevent recurrence).",
-        "tip": "Corrective action objective → Eliminate the cause of a nonconformity to prevent recurrence.",
-        "sourceNote": "ISO Standards, câu 30 trong bảng Answer Key 40 câu; đáp án theo phương án đúng."
     },
     {
         "id": "se433cis-103",
