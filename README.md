@@ -1,15 +1,15 @@
 # CMU SE433CIS — Software Process and Quality Management
 
-Trang ôn tập **136 câu trắc nghiệm** môn **Quy trình phần mềm và quản lý chất lượng**, mã **CMU SE433CIS**.
+Trang ôn tập **45 câu trắc nghiệm** môn **Quy trình phần mềm và quản lý chất lượng**, mã **CMU SE433CIS**.
 
-45 câu đầu theo thứ tự trong PDF SPQM_Multiple_Choice.pdf. 91 câu cũ còn lại nằm dưới mục Câu luyện thêm. Các câu cũ trùng nội dung được thay bằng bản PDF. Xem [bảng đáp án và danh sách đối chiếu](ANSWERS.md).
+Bộ đề gồm đúng 45 câu theo thứ tự trong phần I của PDF QuickStudy. Xem [bảng đáp án](ANSWERS.md).
 
 ## Sử dụng
 
 Mở index.html bằng trình duyệt hoặc Live Server. Không cần backend, cài thư viện hay bước build. questions.js chứa bộ đề; index.html có bản dự phòng tương ứng để vẫn chạy khi tệp dữ liệu không tải được.
 
-- Luyện tập chấm ngay và có giải thích, mẹo nhớ bằng tiếng Việt.
-- Thi thử 60 phút, xáo thứ tự câu hỏi, ẩn lời giải đến khi nộp; chấm trên 136 câu.
+- Luyện tập chấm ngay và có giải thích bằng tiếng Việt.
+- Thi thử 60 phút, xáo thứ tự câu hỏi, ẩn lời giải đến khi nộp; chấm trên 45 câu.
 - Tìm kiếm câu hỏi, danh sách điều hướng, lưu câu ôn tập, lịch sử điểm.
 - Chế độ sáng/tối, âm thanh, sao lưu và khôi phục JSON.
 - Hỗ trợ điện thoại.
